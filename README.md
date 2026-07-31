@@ -51,10 +51,18 @@ Linux/macOS:
 cd code
 python -m pytest -q -p no:cacheprovider          # expect 34 passed
 cd ../data
-python scripts/data_package.py verify --deep      # expect DATA_PACKAGE_VERIFICATION: PASS
+python scripts/data_package.py verify --deep      # byte-exact PASS on Windows; see note below
 python scripts/data_package.py verify-run-inputs \
   ../code/results/controlled_benchmark_v3/confirmation_seed_9680000000/inputs
 ```
+
+**Platform note:** `verify --deep` compares regenerated NPZ files byte-for-byte
+and is scoped to the original Windows build environment. On Linux/macOS every
+contained array regenerates with **zero numerical difference**, but NPZ
+container bytes can differ, so the byte-for-byte step may report FAIL. The
+platform-independent acceptance checks are the 34-test suite,
+`verify-run-inputs`, and `SHA256SUMS.txt` (see the release revision note in
+`README.txt`).
 
 Windows (PowerShell):
 

@@ -47,6 +47,26 @@
     "included": true,
     "purpose": "minimal older synthetic checkpoint/input fixtures required by two current regression tests; not revision-3 evidence"
   },
+  "revision_20260731": {
+    "changes": [
+      "removed superseded internal verifier code/scripts/verify_packaged_artifacts.py (validated a superseded evidence chain absent from this archive)",
+      "platform-scoped the byte-exact deep regeneration claim; Linux array-level regeneration verified with zero numerical difference (8/8 NPZ, worst relative diff 0.0)",
+      "regenerated SHA256SUMS.txt"
+    ],
+    "linux_numeric_regeneration": {
+      "byte_identical_containers": 0,
+      "npz_files": 8,
+      "v3_run_input_identity": "PASS",
+      "worst_relative_array_difference": 0.0
+    },
+    "rescans": {
+      "cache_or_bytecode_entries": 0,
+      "duplicate_case_insensitive_names": 0,
+      "graphical_abstract_entries": 0,
+      "measured_data_entries": 0,
+      "unsafe_paths": 0
+    }
+  },
   "schema_version": "reproducibility_release_verification_v1.0",
   "scope": "synthetic-only release candidate; author licensing/repository approval required",
   "tests": {

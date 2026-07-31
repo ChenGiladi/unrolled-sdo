@@ -33,7 +33,9 @@ Run after extraction:
   python scripts\data_package.py verify-run-inputs ..\code\results\controlled_benchmark_v3\confirmation_seed_9680000000\inputs
 
 Expected results are 34 passing tests, DATA_PACKAGE_VERIFICATION: PASS, and
-V3_RUN_INPUT_IDENTITY: PASS. SHA256SUMS.txt covers every other file entry.
+V3_RUN_INPUT_IDENTITY: PASS.
+Byte-exact --deep regeneration is scoped to the original Windows build
+environment; see the release revision note at the end of this file. SHA256SUMS.txt covers every other file entry.
 VERIFICATION_REPORT.json records the clean extraction, CRC/path/duplicate/hash
 scans, local analyzer confirmation, and exclusion scan used to build this ZIP.
 
@@ -54,3 +56,20 @@ and build products. Minimal older synthetic checkpoint/input fixtures are kept
 only because two current regression tests require them; they are not promoted
 as revision-3 evidence. The safe data release contains no measured arrays. A
 checksum proves identity, not redistribution permission.
+
+Release revision 2026-07-31
+
+- The superseded internal verifier (code/scripts/verify_packaged_artifacts.py)
+  was removed from this release. It validated an earlier, superseded evidence
+  chain whose run directories are intentionally not part of this archive, so
+  it could only fail here. results/CANONICAL_RUN_REGISTRY.json is retained
+  because a regression test reads it.
+- Platform scope for byte-exact checks: "data_package.py verify --deep"
+  regenerates the corpus and compares NPZ files byte-for-byte. Byte identity
+  holds on the original Windows build environment. On other platforms
+  (verified on Linux), every contained array regenerates with zero numerical
+  difference, but the NPZ container bytes can differ, so the byte-for-byte
+  step may report FAIL. "verify-run-inputs", SHA256SUMS.txt, and the 34-test
+  suite are platform-independent and remain the cross-platform acceptance
+  checks.
+- SHA256SUMS.txt and VERIFICATION_REPORT.json were updated for this revision.
