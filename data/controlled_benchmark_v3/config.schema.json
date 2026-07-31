@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "controlled-benchmark-v3-data-config.schema.json",
+  "title": "Controlled benchmark v3 data configuration using the frozen v2 generator interface",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "protocol_name",
+    "benchmark_revision",
+    "protocol_status",
+    "compatibility_note",
+    "protocol_record",
+    "freeze",
+    "splits",
+    "deployment_timing_corpus",
+    "simulator",
+    "regimes",
+    "evaluation_contract"
+  ],
+  "properties": {
+    "schema_version": {"const": "2.0"},
+    "protocol_name": {"const": "controlled_benchmark_v2"},
+    "benchmark_revision": {"const": "controlled_benchmark_v3"},
+    "protocol_status": {"const": "frozen"},
+    "compatibility_note": {"type": "string", "minLength": 1},
+    "protocol_record": {
+      "type": "object",
+      "required": ["path_from_manuscript_root", "sha256", "status"],
+      "additionalProperties": false
+    },
+    "freeze": {
+      "type": "object",
+      "required": [
+        "model_sha256",
+        "iterative_sdo_source_sha256",
+        "classical_adapter_source_sha256",
+        "unrolled_inference_source_sha256",
+        "preprocessing_source_sha256",
+        "scoring_source_sha256",
+        "shared_evaluator_source_sha256",
+        "model_definition_source_sha256",
+        "baseline_source_sha256",
+        "controlled_runner_source_sha256",
+        "analysis_source_sha256",
+        "standalone_input_generator_sha256",
+        "environment_lock_sha256",
+        "frozen_by",
+        "frozen_date",
+        "frozen_utc"
+      ]
+    },
+    "splits": {
+      "type": "object",
+      "required": [
+        "validation_seed",
+        "test_seed",
+        "validation_per_regime",
+        "test_per_regime"
+      ],
+      "additionalProperties": false
+    },
+    "deployment_timing_corpus": {"type": "object"},
+    "simulator": {"type": "object"},
+    "regimes": {"type": "array", "minItems": 4, "maxItems": 4},
+    "evaluation_contract": {"type": "object"}
+  },
+  "additionalProperties": false
+}

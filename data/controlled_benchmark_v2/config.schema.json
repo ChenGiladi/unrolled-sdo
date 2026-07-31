@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "controlled-benchmark-v2-config.schema.json",
+  "title": "Controlled benchmark v2 configuration",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "protocol_name",
+    "protocol_status",
+    "freeze",
+    "splits",
+    "deployment_timing_corpus",
+    "simulator",
+    "regimes",
+    "evaluation_contract"
+  ],
+  "properties": {
+    "schema_version": {"const": "2.0"},
+    "protocol_name": {"const": "controlled_benchmark_v2"},
+    "protocol_status": {
+      "enum": ["draft_not_frozen", "frozen"]
+    },
+    "freeze": {
+      "type": "object",
+      "required": [
+        "model_sha256",
+        "iterative_sdo_source_sha256",
+        "unrolled_inference_source_sha256",
+        "preprocessing_source_sha256",
+        "scoring_source_sha256",
+        "environment_lock_sha256",
+        "frozen_by",
+        "frozen_utc"
+      ]
+    },
+    "splits": {
+      "type": "object",
+      "required": [
+        "validation_seed",
+        "test_seed",
+        "validation_per_regime",
+        "test_per_regime"
+      ],
+      "properties": {
+        "validation_seed": {"type": ["integer", "null"], "minimum": 0},
+        "test_seed": {"type": ["integer", "null"], "minimum": 0},
+        "validation_per_regime": {
+          "type": ["integer", "null"],
+          "minimum": 1
+        },
+        "test_per_regime": {
+          "type": ["integer", "null"],
+          "minimum": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "deployment_timing_corpus": {
+      "type": "object",
+      "required": [
+        "status",
+        "purpose",
+        "seed",
+        "n_traces",
+        "independent_trace_seed_stride",
+        "simulator",
+        "timing_scope"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "seed_withheld_until_protocol_freeze",
+            "frozen"
+          ]
+        },
+        "seed": {"type": ["integer", "null"], "minimum": 0},
+        "n_traces": {"const": 8},
+        "independent_trace_seed_stride": {"type": "integer", "minimum": 1},
+        "simulator": {"type": "object"},
+        "timing_scope": {"type": "object"}
+      }
+    },
+    "simulator": {
+      "type": "object",
+      "required": [
+        "length",
+        "kernel_length",
+        "sample_rate_hz",
+        "mean_events",
+        "empty_probability",
+        "noise_sigma_scaled",
+        "signal_scale_adc",
+        "energy_keV_per_adc",
+        "kappa_mean",
+        "kappa_std",
+        "beta_mean",
+        "beta_std",
+        "max_events",
+        "edge_guard",
+        "right_guard",
+        "minimum_spacing",
+        "energy_mixture"
+      ]
+    },
+    "regimes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "overrides"],
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "overrides": {"type": "object"}
+        },
+        "additionalProperties": false
+      }
+    },
+    "evaluation_contract": {"type": "object"}
+  }
+}

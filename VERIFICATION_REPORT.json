@@ -1,0 +1,66 @@
+{
+  "analysis_verification": {
+    "corrected_audit_builder_recheck": "PASS_BYTE_IDENTICAL",
+    "corrected_audit_sha256": "faa573206f5a6ae13e624e605855506d54ede17c689bf231fca9701e3fdae0fc",
+    "corrective_timing_sha256": "59a38e3cfd2fa0213e8e6e7aaf76b251b710a6ec6fbec63f6cbafa4094c5cad1",
+    "original_analysis_sha256": "0a00670cf6df5469ceb4bd6b1bba1e3a7508571cd6e5db9171a5c6273ef92df5",
+    "original_analyzer_recheck": "PASS_BYTE_IDENTICAL"
+  },
+  "archive_invariants": {
+    "all_file_entries_sha256_covered": true,
+    "crc_scan": "PASS",
+    "duplicate_paths": 0,
+    "expected_file_entries": 164,
+    "posix_relative_paths": true,
+    "sha256sums_excludes_only_itself": true
+  },
+  "corrected_v3_verdict": {
+    "corrective_speed_ratio": 136.3885091210035,
+    "failed_gates": [
+      "nominal/regime gate",
+      "original protocol integrity gate"
+    ],
+    "gates_passed": 4,
+    "gates_total": 6,
+    "overall_status": "FAIL"
+  },
+  "data_deep_verification": {
+    "byte_identical_v3_npz_files": 8,
+    "manifest_files": 40,
+    "measured_arrays_included": false,
+    "regenerated_events": 859,
+    "regenerated_trace_samples": 10000000,
+    "status": "PASS",
+    "v3_short_traces": 3072
+  },
+  "exclusion_scan": {
+    "cache_bytecode_temp_build_paths": 0,
+    "graphical_abstract_material": 0,
+    "legacy_locked_evaluation_derivatives": 0,
+    "measured_injection_artifacts": 0,
+    "measured_waveforms": 0,
+    "reference_sdo_sources": 0,
+    "status": "PASS",
+    "violations": 0
+  },
+  "legacy_test_fixtures": {
+    "included": true,
+    "purpose": "minimal older synthetic checkpoint/input fixtures required by two current regression tests; not revision-3 evidence"
+  },
+  "schema_version": "reproducibility_release_verification_v1.0",
+  "scope": "synthetic-only release candidate; author licensing/repository approval required",
+  "tests": {
+    "bytecode_disabled": true,
+    "cacheprovider_disabled": true,
+    "failed": 0,
+    "passed": 34,
+    "status": "PASS"
+  },
+  "v3_input_identity": {
+    "exact_scientific_arrays": 40,
+    "index_mapped_trace_rows": 3072,
+    "mapped_npz_pairs": 8,
+    "status": "PASS"
+  },
+  "verification_date": "2026-07-12"
+}

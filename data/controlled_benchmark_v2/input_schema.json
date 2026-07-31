@@ -1,0 +1,60 @@
+{
+  "schema_version": "2.0",
+  "container": "NumPy NPZ with allow_pickle=false",
+  "filename_patterns": [
+    "{validation|test}/synthetic_{validation|test}_{regime}.npz",
+    "deployment/synthetic_deployment_nominal.npz"
+  ],
+  "accuracy_corpus": {
+    "samples_per_trace": 256,
+    "kernel_length_samples": 96,
+    "right_guard_samples": 96,
+    "counts": "validation_per_regime and test_per_regime are frozen separately"
+  },
+  "deployment_corpus": {
+    "n_traces": 8,
+    "samples_per_trace": 500000,
+    "sampling_rate_hz": 1000000,
+    "purpose": "Unrolled-SDO streaming throughput and length-scaling only",
+    "classical_sdo_comparison_permitted": false
+  },
+  "arrays": {
+    "trace_ids": {
+      "dtype_kind": "U",
+      "shape": ["n"]
+    },
+    "signal": {
+      "dtype": "float32",
+      "shape": ["n", "length"]
+    },
+    "truth_code": {
+      "dtype": "float32",
+      "shape": ["n", "length"]
+    },
+    "truth_positions": {
+      "dtype": "int64",
+      "shape": ["n", "max_truth_count_at_least_1"],
+      "padding": -1
+    },
+    "truth_energies_keV": {
+      "dtype": "float64",
+      "shape": ["n", "max_truth_count_at_least_1"],
+      "padding": "NaN"
+    },
+    "truth_count": {
+      "dtype": "int64",
+      "shape": ["n"]
+    }
+  },
+  "forbidden_content": [
+    "predictions",
+    "estimated_positions",
+    "estimated_energies",
+    "method_names",
+    "thresholds",
+    "runtimes",
+    "scores",
+    "summary_metrics",
+    "pass_fail_outcomes"
+  ]
+}

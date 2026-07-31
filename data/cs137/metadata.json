@@ -1,0 +1,125 @@
+{
+  "schema_version": "1.0",
+  "description": "Deterministic synthetic Cs-137-like simulator output with simulator-derived event truth",
+  "data_type": "deterministic_simulator_output",
+  "is_measured_data": false,
+  "source_snapshot": {
+    "source_directory": "08_manuscript/codes/data/cs137",
+    "snapshot_date": "2026-07-10",
+    "copy_policy": "explicit allowlist; source directory treated as read-only"
+  },
+  "generation": {
+    "generator_file": "generate_surrogate.py",
+    "seed": 137,
+    "deterministic": true,
+    "verified_exact_float32_trace_regeneration": true,
+    "verified_with": {
+      "python": "3.13.14",
+      "numpy": "2.2.6",
+      "scipy": "1.16.3"
+    }
+  },
+  "trace": {
+    "file": "cs137_trace_10s.npy",
+    "dtype": "float32",
+    "n_samples": 10000000,
+    "duration_s": 10.0,
+    "sampling_rate_hz": 1000000,
+    "sampling_interval_s": 1e-06,
+    "n_events_total": 859,
+    "realized_event_rate_per_s": 85.9
+  },
+  "simulation_parameters": {
+    "requested_event_rate_per_s": 85.0,
+    "noise_sigma_adc": 12.0,
+    "pulse_shape_kappa_mean": 3.2,
+    "pulse_shape_kappa_std": 0.3,
+    "pulse_shape_beta_mean_per_us": 0.12,
+    "pulse_shape_beta_std_per_us": 0.02,
+    "maximum_pulse_length_samples": 1000
+  },
+  "calibration": {
+    "energy_keV_per_adc": 0.089,
+    "status": "simulator amplitude scale; not an experimentally fitted calibration for this synthetic trace"
+  },
+  "energy_gmm": {
+    "weights": [
+      0.15,
+      0.7,
+      0.15
+    ],
+    "means_keV": [
+      58,
+      662,
+      1200
+    ],
+    "stds_keV": [
+      15,
+      20,
+      15
+    ],
+    "status": "input distribution used by the simulator; not an empirical reference spectrum"
+  },
+  "ground_truth": {
+    "origin": "latent event times and energies emitted by the seeded simulator",
+    "human_annotated": false,
+    "manual_labeling_performed": false,
+    "annotation_columns_note": "annotator_1, annotator_2, and consensus are legacy compatibility columns fixed to 1; they do not represent human annotators or an agreement study",
+    "energy_precision_in_csv_keV": 0.01
+  },
+  "annotations": {
+    "single_segment": {
+      "file": "cs137_annotations_segment.csv",
+      "start_sample_inclusive": 250000,
+      "end_sample_exclusive": 750000,
+      "duration_s": 0.5,
+      "n_events": 47,
+      "verified_against_generator_truth": true
+    },
+    "multiwindow": {
+      "file": "cs137_annotations_multiwindow.csv",
+      "windows": [
+        1,
+        2,
+        5,
+        6,
+        10,
+        11,
+        14,
+        15,
+        19,
+        20
+      ],
+      "window_duration_s": 0.5,
+      "window_definition": "window w spans [(w-1)*500000, w*500000) samples",
+      "n_windows": 10,
+      "event_counts_by_window": {
+        "1": 37,
+        "2": 47,
+        "5": 48,
+        "6": 53,
+        "10": 43,
+        "11": 40,
+        "14": 44,
+        "15": 38,
+        "19": 51,
+        "20": 45
+      },
+      "n_events_total": 446,
+      "mean_events_per_window": 44.6,
+      "verified_against_generator_truth": true
+    }
+  },
+  "identifiers_and_rights": {
+    "doi": null,
+    "doi_status": "No valid DOI was verified for this simulator dataset; the legacy DOI claim was intentionally removed.",
+    "license": null,
+    "license_status": "No valid dataset license or redistribution grant was verified; no license claim is made by this metadata."
+  },
+  "checksums_sha256": {
+    "cs137_trace_10s.npy": "ba60b136702d2b50f5798de55286bf2139eed45801032155ad9b557f1926ca55",
+    "cs137_annotations_segment.csv": "f81494edb79c771eda809938f21c0362057c0341584b498ed9c38c20d36e5a36",
+    "cs137_annotations_multiwindow.csv": "ca609bb1ab3db1e520ac7cd4f10e0c26aed579dbc39dda6d707c4d6bfc191fe5",
+    "generate_surrogate.py": "a1bae91cc075a6a77f0f9eb2773e72ce435f8cd5212028401e15f0623497eef9"
+  }
+}

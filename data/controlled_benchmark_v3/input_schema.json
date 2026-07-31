@@ -1,0 +1,77 @@
+{
+  "schema_version": "3.0",
+  "container": "NumPy NPZ with allow_pickle=false",
+  "filename_pattern": "{validation|test}/synthetic_{validation|test}_{regime}.npz",
+  "counts": {
+    "validation_per_regime": 256,
+    "test_per_regime": 512,
+    "regimes": 4,
+    "local_npz_files": 8,
+    "shared_deployment_npz_files": 1
+  },
+  "accuracy_corpus": {
+    "samples_per_trace": 256,
+    "kernel_length_samples": 96,
+    "right_guard_samples": 96,
+    "sampling_rate_hz": 1000000
+  },
+  "arrays": {
+    "trace_ids": {
+      "dtype_kind": "U",
+      "shape": ["n"],
+      "meaning": "stable standalone-generator identifier; mapped to the controlled-run identifier by row index"
+    },
+    "signal": {"dtype": "float32", "shape": ["n", 256]},
+    "truth_code": {"dtype": "float32", "shape": ["n", 256]},
+    "truth_positions": {
+      "dtype": "int64",
+      "shape": ["n", "max_truth_count_at_least_1"],
+      "padding": -1
+    },
+    "truth_energies_keV": {
+      "dtype": "float64",
+      "shape": ["n", "max_truth_count_at_least_1"],
+      "padding": "NaN"
+    },
+    "truth_count": {"dtype": "int64", "shape": ["n"]}
+  },
+  "controlled_run_namespace_mapping": {
+    "regimes": {
+      "nominal": "nominal",
+      "elevated_noise": "noise",
+      "shape_mismatch": "shape_mismatch",
+      "pile_up": "pile_up"
+    },
+    "array_keys": {
+      "signal": "signal",
+      "truth_code": "truth_code",
+      "truth_positions": "truth_positions",
+      "truth_energies_keV": "truth_energies_kev",
+      "truth_count": "truth_count"
+    },
+    "trace_ids": {
+      "standalone": "cbv2_{split}_{standalone_regime}_{index:05d}",
+      "controlled_run": "synthetic_{split}_{run_regime}_{index:05d}",
+      "row_order_must_match": true
+    },
+    "npz_container_byte_identity_claimed": false,
+    "mapped_scientific_array_exact_equality_required": true
+  },
+  "shared_deployment_reference": {
+    "path_from_data_root": "controlled_benchmark_v2/frozen_inputs/deployment/synthetic_deployment_nominal.npz",
+    "sha256": "7124b2e11928243a80304a1e375d1def01b60d0458c8a2513bf1bfd6fca843ae",
+    "duplicated_in_v3": false
+  },
+  "forbidden_content": [
+    "predictions",
+    "estimated_positions",
+    "estimated_energies",
+    "selected_thresholds",
+    "threshold_sweeps",
+    "runtime_measurements",
+    "scores",
+    "summary_metrics",
+    "bootstrap_results",
+    "pass_fail_outcomes"
+  ]
+}

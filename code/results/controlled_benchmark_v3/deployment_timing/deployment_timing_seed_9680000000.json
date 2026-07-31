@@ -1,0 +1,932 @@
+{
+  "benchmark": {
+    "aggregate": {
+      "combined": {
+        "aggregate_throughput_samples_per_second": 1177884.534688199,
+        "all_repeat_median_latency_seconds": 0.4209589,
+        "all_repeat_p95_latency_seconds": 0.485431155,
+        "median_trace_latency_seconds": 0.42113010000000006,
+        "median_trace_throughput_samples_per_second": 1187287.909937274,
+        "slowest_trace": {
+          "latency_seconds": 0.45990820000000004,
+          "throughput_samples_per_second": 1087173.4837517573,
+          "trace_id": "cbv2_deployment_nominal_00003",
+          "trace_index": 3
+        }
+      },
+      "event_counts": {
+        "maximum_per_trace": 60,
+        "median_per_trace": 42.5,
+        "minimum_per_trace": 35,
+        "total": 362
+      },
+      "event_extraction": {
+        "aggregate_throughput_samples_per_second": 946387166.9900155,
+        "all_repeat_median_latency_seconds": 0.0005483,
+        "all_repeat_p95_latency_seconds": 0.0007171749999999999,
+        "median_trace_latency_seconds": 0.00050435,
+        "median_trace_throughput_samples_per_second": 991375280.7635336,
+        "slowest_trace": {
+          "latency_seconds": 0.0005965,
+          "throughput_samples_per_second": 838222967.3093042,
+          "trace_id": "cbv2_deployment_nominal_00007",
+          "trace_index": 7
+        }
+      },
+      "inference": {
+        "aggregate_throughput_samples_per_second": 1179358.1078142645,
+        "all_repeat_median_latency_seconds": 0.42044515000000005,
+        "all_repeat_p95_latency_seconds": 0.48467885,
+        "median_trace_latency_seconds": 0.42053135,
+        "median_trace_throughput_samples_per_second": 1188977.813636086,
+        "slowest_trace": {
+          "latency_seconds": 0.45941800000000005,
+          "throughput_samples_per_second": 1088333.5002111366,
+          "trace_id": "cbv2_deployment_nominal_00003",
+          "trace_index": 3
+        }
+      },
+      "memory": {
+        "maximum_peak_python_traced_bytes": 72533644,
+        "maximum_trace": {
+          "trace_id": "cbv2_deployment_nominal_00000",
+          "trace_index": 0
+        },
+        "median_peak_python_traced_bytes": 72529495.5,
+        "metric": "peak Python-traced allocation from separate untimed tracemalloc probe"
+      },
+      "total_samples": 4000000,
+      "trace_count": 8
+    },
+    "hash_binding": {
+      "input": "deployment NPZ -> INPUT_MANIFEST entry; INPUT_MANIFEST -> benchmark_config SHA-256",
+      "model": "model JSON -> benchmark_config.freeze.model_sha256"
+    },
+    "input_loading_seconds_excluded_from_timing": 0.1131642,
+    "method": "unrolled_sdo_numpy",
+    "minimum_event_distance_samples": 1,
+    "per_trace": [
+      {
+        "measurements": [
+          {
+            "combined_seconds": 0.442881,
+            "event_count": 60,
+            "event_extraction_seconds": 0.0006387000000000001,
+            "inference_seconds": 0.4422415,
+            "repeat": 1
+          },
+          {
+            "combined_seconds": 0.3924824,
+            "event_count": 60,
+            "event_extraction_seconds": 0.00046840000000000006,
+            "inference_seconds": 0.3920133,
+            "repeat": 2
+          },
+          {
+            "combined_seconds": 0.41962780000000005,
+            "event_count": 60,
+            "event_extraction_seconds": 0.0004686,
+            "inference_seconds": 0.4191578,
+            "repeat": 3
+          },
+          {
+            "combined_seconds": 0.4560829,
+            "event_count": 60,
+            "event_extraction_seconds": 0.0004973,
+            "inference_seconds": 0.455585,
+            "repeat": 4
+          },
+          {
+            "combined_seconds": 0.4401177,
+            "event_count": 60,
+            "event_extraction_seconds": 0.0004964,
+            "inference_seconds": 0.43962060000000003,
+            "repeat": 5
+          }
+        ],
+        "memory_probe": {
+          "included_in_timing": false,
+          "peak_python_traced_bytes": 72533644,
+          "process_memory_after": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 158986240,
+            "source": "psutil.Process.memory_info"
+          },
+          "process_memory_before": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 132792320,
+            "source": "psutil.Process.memory_info"
+          },
+          "scope": "one additional inference plus find_events call",
+          "tracemalloc_interpretation": "peak Python-traced allocation; not total process memory"
+        },
+        "n_samples": 500000,
+        "summary": {
+          "combined": {
+            "maximum_latency_seconds": 0.4560829,
+            "median_latency_seconds": 0.4401177,
+            "minimum_latency_seconds": 0.3924824,
+            "throughput_samples_per_second_from_median": 1136059.740383084
+          },
+          "event_count": 60,
+          "event_extraction": {
+            "maximum_latency_seconds": 0.0006387000000000001,
+            "median_latency_seconds": 0.0004964,
+            "minimum_latency_seconds": 0.00046840000000000006,
+            "throughput_samples_per_second_from_median": 1007252215.954875
+          },
+          "inference": {
+            "maximum_latency_seconds": 0.455585,
+            "median_latency_seconds": 0.43962060000000003,
+            "minimum_latency_seconds": 0.3920133,
+            "throughput_samples_per_second_from_median": 1137344.3373672662
+          }
+        },
+        "trace_id": "cbv2_deployment_nominal_00000",
+        "trace_index": 0,
+        "warmup_event_count": 60,
+        "warmup_runs": 1
+      },
+      {
+        "measurements": [
+          {
+            "combined_seconds": 0.4420096,
+            "event_count": 55,
+            "event_extraction_seconds": 0.0005799000000000001,
+            "inference_seconds": 0.4414291,
+            "repeat": 1
+          },
+          {
+            "combined_seconds": 0.4244626,
+            "event_count": 55,
+            "event_extraction_seconds": 0.00046380000000000005,
+            "inference_seconds": 0.4239987,
+            "repeat": 2
+          },
+          {
+            "combined_seconds": 0.376143,
+            "event_count": 55,
+            "event_extraction_seconds": 0.0004062,
+            "inference_seconds": 0.37573650000000003,
+            "repeat": 3
+          },
+          {
+            "combined_seconds": 0.3984973,
+            "event_count": 55,
+            "event_extraction_seconds": 0.0004927,
+            "inference_seconds": 0.3980039,
+            "repeat": 4
+          },
+          {
+            "combined_seconds": 0.41524750000000005,
+            "event_count": 55,
+            "event_extraction_seconds": 0.0006285,
+            "inference_seconds": 0.41461840000000005,
+            "repeat": 5
+          }
+        ],
+        "memory_probe": {
+          "included_in_timing": false,
+          "peak_python_traced_bytes": 72529700,
+          "process_memory_after": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 158990336,
+            "source": "psutil.Process.memory_info"
+          },
+          "process_memory_before": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 142974976,
+            "source": "psutil.Process.memory_info"
+          },
+          "scope": "one additional inference plus find_events call",
+          "tracemalloc_interpretation": "peak Python-traced allocation; not total process memory"
+        },
+        "n_samples": 500000,
+        "summary": {
+          "combined": {
+            "maximum_latency_seconds": 0.4420096,
+            "median_latency_seconds": 0.41524750000000005,
+            "minimum_latency_seconds": 0.376143,
+            "throughput_samples_per_second_from_median": 1204101.168580184
+          },
+          "event_count": 55,
+          "event_extraction": {
+            "maximum_latency_seconds": 0.0006285,
+            "median_latency_seconds": 0.0004927,
+            "minimum_latency_seconds": 0.0004062,
+            "throughput_samples_per_second_from_median": 1014816318.2463974
+          },
+          "inference": {
+            "maximum_latency_seconds": 0.4414291,
+            "median_latency_seconds": 0.41461840000000005,
+            "minimum_latency_seconds": 0.37573650000000003,
+            "throughput_samples_per_second_from_median": 1205928.1498360902
+          }
+        },
+        "trace_id": "cbv2_deployment_nominal_00001",
+        "trace_index": 1,
+        "warmup_event_count": 55,
+        "warmup_runs": 1
+      },
+      {
+        "measurements": [
+          {
+            "combined_seconds": 0.4092351,
+            "event_count": 41,
+            "event_extraction_seconds": 0.0005743,
+            "inference_seconds": 0.40866040000000003,
+            "repeat": 1
+          },
+          {
+            "combined_seconds": 0.42849370000000003,
+            "event_count": 41,
+            "event_extraction_seconds": 0.0005431,
+            "inference_seconds": 0.42794990000000005,
+            "repeat": 2
+          },
+          {
+            "combined_seconds": 0.46875350000000005,
+            "event_count": 41,
+            "event_extraction_seconds": 0.0006204,
+            "inference_seconds": 0.4681192,
+            "repeat": 3
+          },
+          {
+            "combined_seconds": 0.42210440000000005,
+            "event_count": 41,
+            "event_extraction_seconds": 0.0006426,
+            "inference_seconds": 0.42146130000000004,
+            "repeat": 4
+          },
+          {
+            "combined_seconds": 0.4145856,
+            "event_count": 41,
+            "event_extraction_seconds": 0.0005568,
+            "inference_seconds": 0.4140284,
+            "repeat": 5
+          }
+        ],
+        "memory_probe": {
+          "included_in_timing": false,
+          "peak_python_traced_bytes": 72529519,
+          "process_memory_after": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 158973952,
+            "source": "psutil.Process.memory_info"
+          },
+          "process_memory_before": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 142954496,
+            "source": "psutil.Process.memory_info"
+          },
+          "scope": "one additional inference plus find_events call",
+          "tracemalloc_interpretation": "peak Python-traced allocation; not total process memory"
+        },
+        "n_samples": 500000,
+        "summary": {
+          "combined": {
+            "maximum_latency_seconds": 0.46875350000000005,
+            "median_latency_seconds": 0.42210440000000005,
+            "minimum_latency_seconds": 0.4092351,
+            "throughput_samples_per_second_from_median": 1184541.0756201546
+          },
+          "event_count": 41,
+          "event_extraction": {
+            "maximum_latency_seconds": 0.0006426,
+            "median_latency_seconds": 0.0005743,
+            "minimum_latency_seconds": 0.0005431,
+            "throughput_samples_per_second_from_median": 870625108.8281386
+          },
+          "inference": {
+            "maximum_latency_seconds": 0.4681192,
+            "median_latency_seconds": 0.42146130000000004,
+            "minimum_latency_seconds": 0.40866040000000003,
+            "throughput_samples_per_second_from_median": 1186348.544931646
+          }
+        },
+        "trace_id": "cbv2_deployment_nominal_00002",
+        "trace_index": 2,
+        "warmup_event_count": 41,
+        "warmup_runs": 1
+      },
+      {
+        "measurements": [
+          {
+            "combined_seconds": 0.45990820000000004,
+            "event_count": 35,
+            "event_extraction_seconds": 0.0004898,
+            "inference_seconds": 0.45941800000000005,
+            "repeat": 1
+          },
+          {
+            "combined_seconds": 0.48437880000000005,
+            "event_count": 35,
+            "event_extraction_seconds": 0.0007604,
+            "inference_seconds": 0.48361740000000003,
+            "repeat": 2
+          },
+          {
+            "combined_seconds": 0.4172311,
+            "event_count": 35,
+            "event_extraction_seconds": 0.00048520000000000003,
+            "inference_seconds": 0.41674530000000004,
+            "repeat": 3
+          },
+          {
+            "combined_seconds": 0.5208233,
+            "event_count": 35,
+            "event_extraction_seconds": 0.0009156,
+            "inference_seconds": 0.5199071000000001,
+            "repeat": 4
+          },
+          {
+            "combined_seconds": 0.433613,
+            "event_count": 35,
+            "event_extraction_seconds": 0.0004419,
+            "inference_seconds": 0.4331707,
+            "repeat": 5
+          }
+        ],
+        "memory_probe": {
+          "included_in_timing": false,
+          "peak_python_traced_bytes": 72529563,
+          "process_memory_after": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 159068160,
+            "source": "psutil.Process.memory_info"
+          },
+          "process_memory_before": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 142389248,
+            "source": "psutil.Process.memory_info"
+          },
+          "scope": "one additional inference plus find_events call",
+          "tracemalloc_interpretation": "peak Python-traced allocation; not total process memory"
+        },
+        "n_samples": 500000,
+        "summary": {
+          "combined": {
+            "maximum_latency_seconds": 0.5208233,
+            "median_latency_seconds": 0.45990820000000004,
+            "minimum_latency_seconds": 0.4172311,
+            "throughput_samples_per_second_from_median": 1087173.4837517573
+          },
+          "event_count": 35,
+          "event_extraction": {
+            "maximum_latency_seconds": 0.0009156,
+            "median_latency_seconds": 0.0004898,
+            "minimum_latency_seconds": 0.0004419,
+            "throughput_samples_per_second_from_median": 1020824826.4597795
+          },
+          "inference": {
+            "maximum_latency_seconds": 0.5199071000000001,
+            "median_latency_seconds": 0.45941800000000005,
+            "minimum_latency_seconds": 0.41674530000000004,
+            "throughput_samples_per_second_from_median": 1088333.5002111366
+          }
+        },
+        "trace_id": "cbv2_deployment_nominal_00003",
+        "trace_index": 3,
+        "warmup_event_count": 35,
+        "warmup_runs": 1
+      },
+      {
+        "measurements": [
+          {
+            "combined_seconds": 0.3834129,
+            "event_count": 46,
+            "event_extraction_seconds": 0.0005787,
+            "inference_seconds": 0.3828337,
+            "repeat": 1
+          },
+          {
+            "combined_seconds": 0.39003390000000004,
+            "event_count": 46,
+            "event_extraction_seconds": 0.00043710000000000005,
+            "inference_seconds": 0.3895963,
+            "repeat": 2
+          },
+          {
+            "combined_seconds": 0.37957230000000003,
+            "event_count": 46,
+            "event_extraction_seconds": 0.0005046,
+            "inference_seconds": 0.37906700000000004,
+            "repeat": 3
+          },
+          {
+            "combined_seconds": 0.46260670000000004,
+            "event_count": 46,
+            "event_extraction_seconds": 0.0006184000000000001,
+            "inference_seconds": 0.46198760000000005,
+            "repeat": 4
+          },
+          {
+            "combined_seconds": 0.421762,
+            "event_count": 46,
+            "event_extraction_seconds": 0.00047260000000000005,
+            "inference_seconds": 0.4212889,
+            "repeat": 5
+          }
+        ],
+        "memory_probe": {
+          "included_in_timing": false,
+          "peak_python_traced_bytes": 72529427,
+          "process_memory_after": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 159068160,
+            "source": "psutil.Process.memory_info"
+          },
+          "process_memory_before": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 143011840,
+            "source": "psutil.Process.memory_info"
+          },
+          "scope": "one additional inference plus find_events call",
+          "tracemalloc_interpretation": "peak Python-traced allocation; not total process memory"
+        },
+        "n_samples": 500000,
+        "summary": {
+          "combined": {
+            "maximum_latency_seconds": 0.46260670000000004,
+            "median_latency_seconds": 0.39003390000000004,
+            "minimum_latency_seconds": 0.37957230000000003,
+            "throughput_samples_per_second_from_median": 1281939.8518949249
+          },
+          "event_count": 46,
+          "event_extraction": {
+            "maximum_latency_seconds": 0.0006184000000000001,
+            "median_latency_seconds": 0.0005046,
+            "minimum_latency_seconds": 0.00043710000000000005,
+            "throughput_samples_per_second_from_median": 990883868.4106222
+          },
+          "inference": {
+            "maximum_latency_seconds": 0.46198760000000005,
+            "median_latency_seconds": 0.3895963,
+            "minimum_latency_seconds": 0.37906700000000004,
+            "throughput_samples_per_second_from_median": 1283379.7446228315
+          }
+        },
+        "trace_id": "cbv2_deployment_nominal_00004",
+        "trace_index": 4,
+        "warmup_event_count": 46,
+        "warmup_runs": 1
+      },
+      {
+        "measurements": [
+          {
+            "combined_seconds": 0.4181416,
+            "event_count": 40,
+            "event_extraction_seconds": 0.0005041000000000001,
+            "inference_seconds": 0.41763710000000004,
+            "repeat": 1
+          },
+          {
+            "combined_seconds": 0.39784420000000004,
+            "event_count": 40,
+            "event_extraction_seconds": 0.0006152,
+            "inference_seconds": 0.39722830000000003,
+            "repeat": 2
+          },
+          {
+            "combined_seconds": 0.38586180000000003,
+            "event_count": 40,
+            "event_extraction_seconds": 0.0004958,
+            "inference_seconds": 0.385365,
+            "repeat": 3
+          },
+          {
+            "combined_seconds": 0.44374220000000003,
+            "event_count": 40,
+            "event_extraction_seconds": 0.0006215000000000001,
+            "inference_seconds": 0.4431201,
+            "repeat": 4
+          },
+          {
+            "combined_seconds": 0.4169355,
+            "event_count": 40,
+            "event_extraction_seconds": 0.00047230000000000004,
+            "inference_seconds": 0.4164621,
+            "repeat": 5
+          }
+        ],
+        "memory_probe": {
+          "included_in_timing": false,
+          "peak_python_traced_bytes": 72529472,
+          "process_memory_after": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 159002624,
+            "source": "psutil.Process.memory_info"
+          },
+          "process_memory_before": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 142999552,
+            "source": "psutil.Process.memory_info"
+          },
+          "scope": "one additional inference plus find_events call",
+          "tracemalloc_interpretation": "peak Python-traced allocation; not total process memory"
+        },
+        "n_samples": 500000,
+        "summary": {
+          "combined": {
+            "maximum_latency_seconds": 0.44374220000000003,
+            "median_latency_seconds": 0.4169355,
+            "minimum_latency_seconds": 0.38586180000000003,
+            "throughput_samples_per_second_from_median": 1199226.2592175528
+          },
+          "event_count": 40,
+          "event_extraction": {
+            "maximum_latency_seconds": 0.0006215000000000001,
+            "median_latency_seconds": 0.0005041000000000001,
+            "minimum_latency_seconds": 0.00047230000000000004,
+            "throughput_samples_per_second_from_median": 991866693.1164451
+          },
+          "inference": {
+            "maximum_latency_seconds": 0.4431201,
+            "median_latency_seconds": 0.4164621,
+            "minimum_latency_seconds": 0.385365,
+            "throughput_samples_per_second_from_median": 1200589.4413921458
+          }
+        },
+        "trace_id": "cbv2_deployment_nominal_00005",
+        "trace_index": 5,
+        "warmup_event_count": 40,
+        "warmup_runs": 1
+      },
+      {
+        "measurements": [
+          {
+            "combined_seconds": 0.4286727,
+            "event_count": 44,
+            "event_extraction_seconds": 0.00045620000000000003,
+            "inference_seconds": 0.42821610000000004,
+            "repeat": 1
+          },
+          {
+            "combined_seconds": 0.41767350000000003,
+            "event_count": 44,
+            "event_extraction_seconds": 0.0005687,
+            "inference_seconds": 0.4171039,
+            "repeat": 2
+          },
+          {
+            "combined_seconds": 0.4201558,
+            "event_count": 44,
+            "event_extraction_seconds": 0.0005535000000000001,
+            "inference_seconds": 0.4196014,
+            "repeat": 3
+          },
+          {
+            "combined_seconds": 0.40399430000000003,
+            "event_count": 44,
+            "event_extraction_seconds": 0.0005682,
+            "inference_seconds": 0.40342530000000004,
+            "repeat": 4
+          },
+          {
+            "combined_seconds": 0.5054259,
+            "event_count": 44,
+            "event_extraction_seconds": 0.0005788000000000001,
+            "inference_seconds": 0.5048464,
+            "repeat": 5
+          }
+        ],
+        "memory_probe": {
+          "included_in_timing": false,
+          "peak_python_traced_bytes": 72529335,
+          "process_memory_after": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 159014912,
+            "source": "psutil.Process.memory_info"
+          },
+          "process_memory_before": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 142991360,
+            "source": "psutil.Process.memory_info"
+          },
+          "scope": "one additional inference plus find_events call",
+          "tracemalloc_interpretation": "peak Python-traced allocation; not total process memory"
+        },
+        "n_samples": 500000,
+        "summary": {
+          "combined": {
+            "maximum_latency_seconds": 0.5054259,
+            "median_latency_seconds": 0.4201558,
+            "minimum_latency_seconds": 0.40399430000000003,
+            "throughput_samples_per_second_from_median": 1190034.7442543933
+          },
+          "event_count": 44,
+          "event_extraction": {
+            "maximum_latency_seconds": 0.0005788000000000001,
+            "median_latency_seconds": 0.0005682,
+            "minimum_latency_seconds": 0.00045620000000000003,
+            "throughput_samples_per_second_from_median": 879971840.9010911
+          },
+          "inference": {
+            "maximum_latency_seconds": 0.5048464,
+            "median_latency_seconds": 0.4196014,
+            "minimum_latency_seconds": 0.40342530000000004,
+            "throughput_samples_per_second_from_median": 1191607.082340526
+          }
+        },
+        "trace_id": "cbv2_deployment_nominal_00006",
+        "trace_index": 6,
+        "warmup_event_count": 44,
+        "warmup_runs": 1
+      },
+      {
+        "measurements": [
+          {
+            "combined_seconds": 0.467054,
+            "event_count": 41,
+            "event_extraction_seconds": 0.0005965,
+            "inference_seconds": 0.4664569,
+            "repeat": 1
+          },
+          {
+            "combined_seconds": 0.39349730000000005,
+            "event_count": 41,
+            "event_extraction_seconds": 0.0005195,
+            "inference_seconds": 0.3929772,
+            "repeat": 2
+          },
+          {
+            "combined_seconds": 0.4314156,
+            "event_count": 41,
+            "event_extraction_seconds": 0.0005175000000000001,
+            "inference_seconds": 0.43089740000000004,
+            "repeat": 3
+          },
+          {
+            "combined_seconds": 0.411538,
+            "event_count": 41,
+            "event_extraction_seconds": 0.0007149000000000001,
+            "inference_seconds": 0.41082230000000003,
+            "repeat": 4
+          },
+          {
+            "combined_seconds": 0.47804500000000005,
+            "event_count": 41,
+            "event_extraction_seconds": 0.0006503,
+            "inference_seconds": 0.4773932,
+            "repeat": 5
+          }
+        ],
+        "memory_probe": {
+          "included_in_timing": false,
+          "peak_python_traced_bytes": 72529335,
+          "process_memory_after": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 159080448,
+            "source": "psutil.Process.memory_info"
+          },
+          "process_memory_before": {
+            "available": true,
+            "os_thread_count": 39,
+            "process_lifetime_peak_working_set_bytes": 201457664,
+            "rss_bytes": 142999552,
+            "source": "psutil.Process.memory_info"
+          },
+          "scope": "one additional inference plus find_events call",
+          "tracemalloc_interpretation": "peak Python-traced allocation; not total process memory"
+        },
+        "n_samples": 500000,
+        "summary": {
+          "combined": {
+            "maximum_latency_seconds": 0.47804500000000005,
+            "median_latency_seconds": 0.4314156,
+            "minimum_latency_seconds": 0.39349730000000005,
+            "throughput_samples_per_second_from_median": 1158975.2433616216
+          },
+          "event_count": 41,
+          "event_extraction": {
+            "maximum_latency_seconds": 0.0007149000000000001,
+            "median_latency_seconds": 0.0005965,
+            "minimum_latency_seconds": 0.0005175000000000001,
+            "throughput_samples_per_second_from_median": 838222967.3093042
+          },
+          "inference": {
+            "maximum_latency_seconds": 0.4773932,
+            "median_latency_seconds": 0.43089740000000004,
+            "minimum_latency_seconds": 0.3929772,
+            "throughput_samples_per_second_from_median": 1160369.034484775
+          }
+        },
+        "trace_id": "cbv2_deployment_nominal_00007",
+        "trace_index": 7,
+        "warmup_event_count": 41,
+        "warmup_runs": 1
+      }
+    ],
+    "thread_control": {
+      "mechanism": "threadpoolctl.threadpool_limits",
+      "native_thread_pools_during_benchmark": [
+        {
+          "architecture": "SkylakeX",
+          "filepath": "C:\\Users\\admin\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.29"
+        },
+        {
+          "architecture": "SkylakeX",
+          "filepath": "C:\\Users\\admin\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\scipy.libs\\libscipy_openblas-48c358d105077551cc9cc3ba79387ed5.dll",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "prefix": "libscipy_openblas",
+          "threading_layer": "pthreads",
+          "user_api": "blas",
+          "version": "0.3.29.dev"
+        }
+      ],
+      "requested_threads": 1
+    },
+    "threshold": 0.3976330149478708,
+    "threshold_provenance": {
+      "criterion": "lowest threshold within 0.02 absolute of maximum pooled nominal-validation micro-F1 and with precision >= 0.80; if no near-optimal candidate reaches 0.80 precision, use the lowest threshold within 0.02 of maximum micro-F1",
+      "forbidden_test_or_cs137_statistics_used": false,
+      "run_directory": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\confirmation_seed_9680000000",
+      "selection_regimes": [
+        "nominal"
+      ],
+      "selection_split": "synthetic_validation",
+      "threshold_json": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\confirmation_seed_9680000000\\selected_thresholds.json",
+      "threshold_json_sha256": "7332294ab206d942ecbfad3fb1698b280574920579aa8ca8236ef9d474512b8d"
+    },
+    "timing_contract": {
+      "combined": "single outer interval around infer_numpy followed by find_events",
+      "event_extraction": "common find_events only",
+      "excluded": [
+        "file loading",
+        "warm-up",
+        "memory probe",
+        "JSON serialization"
+      ],
+      "frozen_default_repeats": 5,
+      "inference": "infer_numpy only; includes its input dtype conversion",
+      "measured_repeats_per_trace": 5,
+      "uses_frozen_default_repeats": true,
+      "warmup_runs_per_trace": 1
+    }
+  },
+  "completed_utc": "2026-07-12T07:45:49.664788Z",
+  "environment": {
+    "logical_cpu_count": 16,
+    "machine": "AMD64",
+    "native_thread_pools": [
+      {
+        "architecture": "SkylakeX",
+        "filepath": "C:\\Users\\admin\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\numpy.libs\\libscipy_openblas64_-13e2df515630b4a41f92893938845698.dll",
+        "internal_api": "openblas",
+        "num_threads": 16,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.29"
+      },
+      {
+        "architecture": "SkylakeX",
+        "filepath": "C:\\Users\\admin\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python313\\site-packages\\scipy.libs\\libscipy_openblas-48c358d105077551cc9cc3ba79387ed5.dll",
+        "internal_api": "openblas",
+        "num_threads": 16,
+        "prefix": "libscipy_openblas",
+        "threading_layer": "pthreads",
+        "user_api": "blas",
+        "version": "0.3.29.dev"
+      }
+    ],
+    "numpy": "2.2.6",
+    "os_thread_count": 39,
+    "platform": "Windows-11-10.0.26200-SP0",
+    "process_id": 74688,
+    "processor": "Intel64 Family 6 Model 167 Stepping 1, GenuineIntel",
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "python_executable": "C:\\Users\\admin\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+    "python_thread_count": 1,
+    "scipy": "1.16.3",
+    "thread_environment": {
+      "MKL_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null,
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "VECLIB_MAXIMUM_THREADS": null
+    },
+    "timer": "time.perf_counter_ns"
+  },
+  "hash_checks": [
+    {
+      "actual_sha256": "abf34580563c90f291feecdfba6ea2b200f260e6cf58adf11c82c5cd6b0bd8c3",
+      "expected_sha256": "abf34580563c90f291feecdfba6ea2b200f260e6cf58adf11c82c5cd6b0bd8c3",
+      "label": "benchmark_config",
+      "matches": true,
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\data\\controlled_benchmark_v2\\benchmark_config.json"
+    },
+    {
+      "actual_sha256": "3adac93a0bfc72d2b771beb205cb51c815d671f2c76e68d9c24c78b51b4f8ddd",
+      "expected_sha256": "3adac93a0bfc72d2b771beb205cb51c815d671f2c76e68d9c24c78b51b4f8ddd",
+      "label": "model_json",
+      "matches": true,
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v2\\model\\unrolled_sdo_v2_parameters.json"
+    },
+    {
+      "actual_sha256": "7332294ab206d942ecbfad3fb1698b280574920579aa8ca8236ef9d474512b8d",
+      "expected_sha256": "7332294ab206d942ecbfad3fb1698b280574920579aa8ca8236ef9d474512b8d",
+      "label": "threshold_run/selected_thresholds.json",
+      "matches": true,
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\confirmation_seed_9680000000\\selected_thresholds.json"
+    },
+    {
+      "actual_sha256": "93233346995d0f682af70cfc306e24370bf75e441052b289081e2749fcb486be",
+      "expected_sha256": "93233346995d0f682af70cfc306e24370bf75e441052b289081e2749fcb486be",
+      "label": "threshold_run/run_metadata.json",
+      "matches": true,
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\confirmation_seed_9680000000\\run_metadata.json"
+    },
+    {
+      "actual_sha256": "4f9bae27cb56e1cbdaae42833eb2564854386395b25ba9714bf48d0451c65203",
+      "expected_sha256": "4f9bae27cb56e1cbdaae42833eb2564854386395b25ba9714bf48d0451c65203",
+      "label": "threshold_run/evaluation_summary.json",
+      "matches": true,
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\confirmation_seed_9680000000\\evaluation_summary.json"
+    },
+    {
+      "actual_sha256": "7124b2e11928243a80304a1e375d1def01b60d0458c8a2513bf1bfd6fca843ae",
+      "expected_sha256": "7124b2e11928243a80304a1e375d1def01b60d0458c8a2513bf1bfd6fca843ae",
+      "label": "deployment_npz",
+      "matches": true,
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\data\\controlled_benchmark_v2\\frozen_inputs\\deployment\\synthetic_deployment_nominal.npz"
+    },
+    {
+      "actual_sha256": "5fee89af3805559277ac62d88c91069bc9c58b088a5b9aae16f8b0c2d0d16fa8",
+      "expected_sha256": "5fee89af3805559277ac62d88c91069bc9c58b088a5b9aae16f8b0c2d0d16fa8",
+      "label": "deployment_npz/signal",
+      "matches": true
+    },
+    {
+      "actual_sha256": "1c3a88848a2a58016317768b7cf8e800a9f2ee25c3332f826f7050101d31ca07",
+      "expected_sha256": "1c3a88848a2a58016317768b7cf8e800a9f2ee25c3332f826f7050101d31ca07",
+      "label": "deployment_npz/trace_ids",
+      "matches": true
+    },
+    {
+      "actual_sha256": "4f00b3aa7eef9bd9eb56be33b0b5e06daa9956516fb94ee4b7562a6f7b7fc57a",
+      "expected_sha256": "4f00b3aa7eef9bd9eb56be33b0b5e06daa9956516fb94ee4b7562a6f7b7fc57a",
+      "label": "deployment_npz/truth_code",
+      "matches": true
+    },
+    {
+      "actual_sha256": "b125523535734c0afdc2a4b2386e3dfa48e1df4b1367ab844a26f1c841852e53",
+      "expected_sha256": "b125523535734c0afdc2a4b2386e3dfa48e1df4b1367ab844a26f1c841852e53",
+      "label": "deployment_npz/truth_count",
+      "matches": true
+    },
+    {
+      "actual_sha256": "1650c269daac77c0d1b12f963bd5b11720dcad0b53b3fb7be2ad253581609a10",
+      "expected_sha256": "1650c269daac77c0d1b12f963bd5b11720dcad0b53b3fb7be2ad253581609a10",
+      "label": "deployment_npz/truth_energies_keV",
+      "matches": true
+    },
+    {
+      "actual_sha256": "688e6d05203969456f6bdb4e64ea278e39c79bf6a2270e06e1d318d2685e2f8d",
+      "expected_sha256": "688e6d05203969456f6bdb4e64ea278e39c79bf6a2270e06e1d318d2685e2f8d",
+      "label": "deployment_npz/truth_positions",
+      "matches": true
+    }
+  ],
+  "output_path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\deployment_timing\\deployment_timing_seed_9680000000.json",
+  "schema_version": "deployment_benchmark_v2.0",
+  "started_utc": "2026-07-12T07:45:24.666041Z",
+  "status": "PASS"
+}

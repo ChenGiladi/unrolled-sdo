@@ -1,0 +1,564 @@
+{
+  "analysis_label": "CONTROLLED_BENCHMARK_PROTOCOL_V3",
+  "benchmark_directory": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\confirmation_seed_9680000000",
+  "benchmark_manifest": {
+    "status": "PASS",
+    "verified_bytes": 12834729,
+    "verified_files": 41
+  },
+  "deployment_timing": {
+    "aggregate_throughput_samples_per_second": 1177884.534688199,
+    "hash_checks_pass": true,
+    "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\deployment_timing\\deployment_timing_seed_9680000000.json",
+    "peak_python_traced_bytes": 72533644.0,
+    "provided": true,
+    "report_status": "PASS",
+    "sha256": "cb5da8ecdc51d7b5939c3691926015329e6981d7c7a4b233ea58a7db812579e3",
+    "slowest_trace_throughput_samples_per_second": 1087173.4837517573
+  },
+  "descriptive_endpoint_notice": "energy MAPE, reconstruction NMSE, and end-to-end timing are descriptive, not gates",
+  "gates": {
+    "gate_1_macro_f1": {
+      "bootstrap_lower": 0.1824154611032694,
+      "difference": 0.19757937096628686,
+      "minimum_difference": 0.1,
+      "pass": true,
+      "status": "PASS"
+    },
+    "gate_2_regime_f1_and_pile_recall": {
+      "checks": {
+        "noise_f1_at_least_0.78": true,
+        "nominal_f1_at_least_0.88": false,
+        "pile_up_f1_at_least_0.38": true,
+        "pile_up_recall_at_least_0.30": true,
+        "shape_f1_at_least_0.82": true
+      },
+      "pass": false,
+      "status": "FAIL"
+    },
+    "gate_3_calibrated_rate_head": {
+      "checks": {
+        "noise": true,
+        "nominal": true,
+        "pile_up": true,
+        "shape_mismatch": true
+      },
+      "errors_percent": {
+        "noise": 2.9933220436283454,
+        "nominal": 0.9611105530284872,
+        "pile_up": 0.633560852342364,
+        "shape_mismatch": 2.5222138123532054
+      },
+      "pass": true,
+      "status": "PASS"
+    },
+    "gate_4_controlled_inference_speed": {
+      "classical_over_unrolled_ratio": 137.9847155902381,
+      "minimum_ratio": 20.0,
+      "pass": true,
+      "status": "PASS"
+    },
+    "gate_5_deployment_throughput": {
+      "evidence": {
+        "aggregate_throughput_samples_per_second": 1177884.534688199,
+        "hash_checks_pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\deployment_timing\\deployment_timing_seed_9680000000.json",
+        "peak_python_traced_bytes": 72533644.0,
+        "provided": true,
+        "report_status": "PASS",
+        "sha256": "cb5da8ecdc51d7b5939c3691926015329e6981d7c7a4b233ea58a7db812579e3",
+        "slowest_trace_throughput_samples_per_second": 1087173.4837517573
+      },
+      "pass": true,
+      "status": "PASS"
+    },
+    "gate_6_integrity_and_frozen_evidence": {
+      "checks": {
+        "artifact_manifest": true,
+        "memory_evidence_recorded": true,
+        "nominal_validation_thresholds_frozen": true,
+        "paired_finite_trace_rows": true,
+        "protocol_conformance": true,
+        "recorded_and_frozen_source_hashes": true,
+        "saved_inputs_and_predictions": true
+      },
+      "pass": true,
+      "protocol_issues": [],
+      "status": "PASS"
+    }
+  },
+  "macro_f1": {
+    "classical_sdo": 0.5622344251278574,
+    "full_sdo_unroll": 0.7598137960941442
+  },
+  "macro_f1_difference_unrolled_minus_classical": 0.19757937096628686,
+  "memory": {
+    "classical_sdo": {
+      "median_bytes": null,
+      "peak_bytes": null,
+      "recorded_traces": 0
+    },
+    "complete": false,
+    "expected_trace_records": 4096,
+    "full_sdo_unroll": {
+      "median_bytes": null,
+      "peak_bytes": null,
+      "recorded_traces": 0
+    },
+    "recorded_trace_records": 0
+  },
+  "methods": {
+    "classical_sdo": {
+      "noise": {
+        "energy": {
+          "bias_kev": -534.7375226822834,
+          "coverage": 0.029940119760479042,
+          "mae_kev": 535.2090916224552,
+          "mape_percent": 44.25400439402676,
+          "matched_events": 15,
+          "rmse_kev": 604.3994816398631
+        },
+        "event_reconstruction_nmse": 0.9116070781057034,
+        "f1": 0.05660377358490566,
+        "fn": 486,
+        "fp": 14,
+        "n_traces": 512,
+        "precision": 0.5172413793103449,
+        "predicted_events": 29,
+        "rate_head_or_native_error_percent": 89.9680985587479,
+        "rate_head_or_native_rate_cps": 383.4520433095788,
+        "raw_occurrence_error_percent": null,
+        "raw_occurrence_rate_cps": null,
+        "raw_output_nmse": 0.9848948017994124,
+        "recall": 0.029940119760479042,
+        "threshold_count_error_percent": 94.21157684630738,
+        "threshold_count_rate_cps": 221.25244140625,
+        "tp": 15,
+        "true_events": 501,
+        "true_rate_cps": 3822.32666015625
+      },
+      "nominal": {
+        "energy": {
+          "bias_kev": -314.4350916150776,
+          "coverage": 0.7131313131313132,
+          "mae_kev": 316.12365647684294,
+          "mape_percent": 39.85220169255389,
+          "matched_events": 353,
+          "rmse_kev": 390.9311547828639
+        },
+        "event_reconstruction_nmse": 0.175981771990295,
+        "f1": 0.6512915129151291,
+        "fn": 142,
+        "fp": 236,
+        "n_traces": 512,
+        "precision": 0.599320882852292,
+        "predicted_events": 589,
+        "rate_head_or_native_error_percent": 132.75638398991754,
+        "rate_head_or_native_rate_cps": 8790.1619014747,
+        "raw_occurrence_error_percent": null,
+        "raw_occurrence_rate_cps": null,
+        "raw_output_nmse": 1.080820009116655,
+        "recall": 0.7131313131313132,
+        "threshold_count_error_percent": 18.98989898989899,
+        "threshold_count_rate_cps": 4493.71337890625,
+        "tp": 353,
+        "true_events": 495,
+        "true_rate_cps": 3776.55029296875
+      },
+      "pile_up": {
+        "energy": {
+          "bias_kev": -237.54449890171466,
+          "coverage": 0.7494941319303926,
+          "mae_kev": 371.9130987428318,
+          "mape_percent": 77.71208079764683,
+          "matched_events": 1852,
+          "rmse_kev": 461.12785139102436
+        },
+        "event_reconstruction_nmse": 0.0745524379301052,
+        "f1": 0.6838995568685377,
+        "fn": 619,
+        "fp": 1093,
+        "n_traces": 512,
+        "precision": 0.6288624787775892,
+        "predicted_events": 2945,
+        "rate_head_or_native_error_percent": 129.85110854594126,
+        "rate_head_or_native_rate_cps": 43332.06857429664,
+        "raw_occurrence_error_percent": null,
+        "raw_occurrence_rate_cps": null,
+        "raw_output_nmse": 0.4897328139616913,
+        "recall": 0.7494941319303926,
+        "threshold_count_error_percent": 19.18251719951437,
+        "threshold_count_rate_cps": 22468.56689453125,
+        "tp": 1852,
+        "true_events": 2471,
+        "true_rate_cps": 18852.23388671875
+      },
+      "shape_mismatch": {
+        "energy": {
+          "bias_kev": -323.9180132594151,
+          "coverage": 0.824847250509165,
+          "mae_kev": 324.81238689312386,
+          "mape_percent": 42.12116645577601,
+          "matched_events": 405,
+          "rmse_kev": 373.3685810375574
+        },
+        "event_reconstruction_nmse": 0.22653131380484956,
+        "f1": 0.8571428571428571,
+        "fn": 86,
+        "fp": 49,
+        "n_traces": 512,
+        "precision": 0.8920704845814978,
+        "predicted_events": 454,
+        "rate_head_or_native_error_percent": 76.2355627004739,
+        "rate_head_or_native_rate_cps": 6601.841833948722,
+        "raw_occurrence_error_percent": null,
+        "raw_occurrence_rate_cps": null,
+        "raw_output_nmse": 0.8590041549378813,
+        "recall": 0.824847250509165,
+        "threshold_count_error_percent": 7.535641547861507,
+        "threshold_count_rate_cps": 3463.7451171875,
+        "tp": 405,
+        "true_events": 491,
+        "true_rate_cps": 3746.03271484375
+      }
+    },
+    "full_sdo_unroll": {
+      "noise": {
+        "energy": {
+          "bias_kev": -47.238606482720876,
+          "coverage": 0.8862275449101796,
+          "mae_kev": 166.2100772977413,
+          "mape_percent": 17.9202034896126,
+          "matched_events": 444,
+          "rmse_kev": 303.7085152965804
+        },
+        "event_reconstruction_nmse": 0.7452538217957377,
+        "f1": 0.8401135288552507,
+        "fn": 57,
+        "fp": 112,
+        "n_traces": 512,
+        "precision": 0.7985611510791367,
+        "predicted_events": 556,
+        "rate_head_or_native_error_percent": 2.9933220436283454,
+        "rate_head_or_native_rate_cps": 3936.74120665419,
+        "raw_occurrence_error_percent": 128.74229871989533,
+        "raw_occurrence_rate_cps": 8743.277867024808,
+        "raw_output_nmse": 0.4499909537268347,
+        "recall": 0.8862275449101796,
+        "threshold_count_error_percent": 10.978043912175648,
+        "threshold_count_rate_cps": 4241.943359375,
+        "tp": 444,
+        "true_events": 501,
+        "true_rate_cps": 3822.32666015625
+      },
+      "nominal": {
+        "energy": {
+          "bias_kev": -27.936214848814082,
+          "coverage": 0.898989898989899,
+          "mae_kev": 134.35049343570694,
+          "mape_percent": 15.002807865572768,
+          "matched_events": 445,
+          "rmse_kev": 283.77063394346925
+        },
+        "event_reconstruction_nmse": 0.6018075438755575,
+        "f1": 0.8768472906403941,
+        "fn": 50,
+        "fp": 75,
+        "n_traces": 512,
+        "precision": 0.8557692307692307,
+        "predicted_events": 520,
+        "rate_head_or_native_error_percent": 0.9611105530284872,
+        "rate_head_or_native_rate_cps": 3740.253469562599,
+        "raw_occurrence_error_percent": 37.95451926456194,
+        "raw_occurrence_rate_cps": 5209.9218014494445,
+        "raw_output_nmse": 0.3350918648966941,
+        "recall": 0.898989898989899,
+        "threshold_count_error_percent": 5.05050505050505,
+        "threshold_count_rate_cps": 3967.28515625,
+        "tp": 445,
+        "true_events": 495,
+        "true_rate_cps": 3776.55029296875
+      },
+      "pile_up": {
+        "energy": {
+          "bias_kev": 474.3392563352966,
+          "coverage": 0.37191420477539455,
+          "mae_kev": 693.7512539398246,
+          "mape_percent": 181.02793653133713,
+          "matched_events": 919,
+          "rmse_kev": 1017.2554168583796
+        },
+        "event_reconstruction_nmse": 2.200682916611047,
+        "f1": 0.4406617118197075,
+        "fn": 1552,
+        "fp": 781,
+        "n_traces": 512,
+        "precision": 0.5405882352941176,
+        "predicted_events": 1700,
+        "rate_head_or_native_error_percent": 0.633560852342364,
+        "rate_head_or_native_rate_cps": 18971.67426041702,
+        "raw_occurrence_error_percent": 625.5890322821762,
+        "raw_occurrence_rate_cps": 136789.74142221507,
+        "raw_output_nmse": 0.9646698030953956,
+        "recall": 0.37191420477539455,
+        "threshold_count_error_percent": 31.201942533387292,
+        "threshold_count_rate_cps": 12969.970703125,
+        "tp": 919,
+        "true_events": 2471,
+        "true_rate_cps": 18852.23388671875
+      },
+      "shape_mismatch": {
+        "energy": {
+          "bias_kev": 99.54205403467033,
+          "coverage": 0.879837067209776,
+          "mae_kev": 118.11124670594099,
+          "mape_percent": 11.695851540582783,
+          "matched_events": 432,
+          "rmse_kev": 334.222326842896
+        },
+        "event_reconstruction_nmse": 0.6339656879801525,
+        "f1": 0.8816326530612245,
+        "fn": 59,
+        "fp": 57,
+        "n_traces": 512,
+        "precision": 0.8834355828220859,
+        "predicted_events": 489,
+        "rate_head_or_native_error_percent": 2.5222138123532054,
+        "rate_head_or_native_rate_cps": 3840.515669392809,
+        "raw_occurrence_error_percent": 25.951982792942708,
+        "raw_occurrence_rate_cps": 4718.202480418005,
+        "raw_output_nmse": 0.3664304504993919,
+        "recall": 0.879837067209776,
+        "threshold_count_error_percent": 0.4073319755600815,
+        "threshold_count_rate_cps": 3730.77392578125,
+        "tp": 432,
+        "true_events": 491,
+        "true_rate_cps": 3746.03271484375
+      }
+    }
+  },
+  "overall_verdict": "FAIL",
+  "paired_bootstrap": {
+    "bootstrap_mean": 0.19759416799924565,
+    "confidence_level": 0.95,
+    "difference_definition": "macro-F1(full_sdo_unroll) - macro-F1(classical_sdo)",
+    "lower": 0.1824154611032694,
+    "method": "trace-stratified paired nonparametric bootstrap",
+    "resamples": 10000,
+    "seed": 9683000000,
+    "upper": 0.21272552367157363
+  },
+  "protocol": {
+    "frozen_hashes": {
+      "analysis source": "55a8e017a32e5fdd3437fdf9284c57b36f2988f248495f9c755bbbbb0ad9ec4f",
+      "classical adapter": "6f199cf51784d13bfa2572499fd93762a841f66cf594e2217afcb6a41abe949f",
+      "classical reference sdo": "29de9f43bf37eab26bf677a8a1aa8fb5c1d465b4afc0848ec54500e9a13017c1",
+      "controlled runner": "343fe48a2a528878a35604f07e3569a296e0d5b0667bbca455dca09046018554",
+      "deployment model json": "3adac93a0bfc72d2b771beb205cb51c815d671f2c76e68d9c24c78b51b4f8ddd",
+      "environment lock": "bae2dcd4209c6300055c0e8d1758c1abcacc4a50aa1cf02a411a240bf70b1302",
+      "one-to-one matcher": "d6215e49262bf6ff8ad19dfd470b15c098ff875427db688ddb5cb4f38da5524a",
+      "shared evaluator": "3a16036d768285eb6dc5d567569cc3e04fafb3f243387997fd22c7c5ea4c532f",
+      "standalone input generator": "504789b915d0b1ce867b03c03bd52d7d56fb3e1de2da91d1e059285010570249",
+      "synthetic generator": "67aabf26166e2ed79d50afece28dc1b167293e1580a60ac34166b7db179416c5",
+      "unrolled numpy inference": "115d107bb6c286ba5fceb0cd67c66023b36c4a247c1944cb6c1746db288e2e61"
+    },
+    "length": 256,
+    "minimum_distance": 1,
+    "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\CONTROLLED_BENCHMARK_PROTOCOL_V3.md",
+    "runtime_repeats": 5,
+    "sha256": "f86fef4334150efcacca8d2aa0f1a3dafc409d647adfaa83d01f6d03ed6a3f6a",
+    "short_trace_peak_memory_required": false,
+    "test_per_regime": 512,
+    "tolerance": 5,
+    "validation_per_regime": 256,
+    "warmup_required": true
+  },
+  "protocol_conformance": {
+    "expected": {
+      "length": 256,
+      "minimum_distance": 1,
+      "runtime_repeats": 5,
+      "test_generated": true,
+      "test_per_regime": 512,
+      "tolerance": 5,
+      "validation_per_regime": 256
+    },
+    "issues": [],
+    "observed": {
+      "length": 256,
+      "minimum_distance": 1,
+      "runtime_repeats": 5,
+      "test_generated": true,
+      "test_per_regime": 512,
+      "tolerance": 5,
+      "validation_per_regime": 256,
+      "warmup": "none"
+    },
+    "pass": true
+  },
+  "saved_array_checks": {
+    "input_archives_checked": 8,
+    "prediction_archives_checked": 16
+  },
+  "schema_version": 1,
+  "source_integrity": {
+    "all_frozen_match": true,
+    "frozen_checks": {
+      "analysis source": {
+        "actual_sha256": "55a8e017a32e5fdd3437fdf9284c57b36f2988f248495f9c755bbbbb0ad9ec4f",
+        "expected_sha256": "55a8e017a32e5fdd3437fdf9284c57b36f2988f248495f9c755bbbbb0ad9ec4f",
+        "pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\scripts\\analyze_controlled_benchmark_v2.py"
+      },
+      "classical adapter": {
+        "actual_sha256": "6f199cf51784d13bfa2572499fd93762a841f66cf594e2217afcb6a41abe949f",
+        "expected_sha256": "6f199cf51784d13bfa2572499fd93762a841f66cf594e2217afcb6a41abe949f",
+        "pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\classical_sdo.py"
+      },
+      "classical reference sdo": {
+        "actual_sha256": "29de9f43bf37eab26bf677a8a1aa8fb5c1d465b4afc0848ec54500e9a13017c1",
+        "expected_sha256": "29de9f43bf37eab26bf677a8a1aa8fb5c1d465b4afc0848ec54500e9a13017c1",
+        "pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\reference_sdo\\sdo.py"
+      },
+      "controlled runner": {
+        "actual_sha256": "343fe48a2a528878a35604f07e3569a296e0d5b0667bbca455dca09046018554",
+        "expected_sha256": "343fe48a2a528878a35604f07e3569a296e0d5b0667bbca455dca09046018554",
+        "pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\scripts\\controlled_benchmark_v3.py"
+      },
+      "deployment model json": {
+        "actual_sha256": "3adac93a0bfc72d2b771beb205cb51c815d671f2c76e68d9c24c78b51b4f8ddd",
+        "expected_sha256": "3adac93a0bfc72d2b771beb205cb51c815d671f2c76e68d9c24c78b51b4f8ddd",
+        "pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v2\\model\\unrolled_sdo_v2_parameters.json"
+      },
+      "environment lock": {
+        "actual_sha256": "bae2dcd4209c6300055c0e8d1758c1abcacc4a50aa1cf02a411a240bf70b1302",
+        "expected_sha256": "bae2dcd4209c6300055c0e8d1758c1abcacc4a50aa1cf02a411a240bf70b1302",
+        "pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\requirements-lock.txt"
+      },
+      "one-to-one matcher": {
+        "actual_sha256": "d6215e49262bf6ff8ad19dfd470b15c098ff875427db688ddb5cb4f38da5524a",
+        "expected_sha256": "d6215e49262bf6ff8ad19dfd470b15c098ff875427db688ddb5cb4f38da5524a",
+        "pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\metrics.py"
+      },
+      "shared evaluator": {
+        "actual_sha256": "3a16036d768285eb6dc5d567569cc3e04fafb3f243387997fd22c7c5ea4c532f",
+        "expected_sha256": "3a16036d768285eb6dc5d567569cc3e04fafb3f243387997fd22c7c5ea4c532f",
+        "pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\scripts\\evaluate.py"
+      },
+      "standalone input generator": {
+        "actual_sha256": "504789b915d0b1ce867b03c03bd52d7d56fb3e1de2da91d1e059285010570249",
+        "expected_sha256": "504789b915d0b1ce867b03c03bd52d7d56fb3e1de2da91d1e059285010570249",
+        "pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\data\\controlled_benchmark_v2\\generate_inputs.py"
+      },
+      "synthetic generator": {
+        "actual_sha256": "67aabf26166e2ed79d50afece28dc1b167293e1580a60ac34166b7db179416c5",
+        "expected_sha256": "67aabf26166e2ed79d50afece28dc1b167293e1580a60ac34166b7db179416c5",
+        "pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\data.py"
+      },
+      "unrolled numpy inference": {
+        "actual_sha256": "115d107bb6c286ba5fceb0cd67c66023b36c4a247c1944cb6c1746db288e2e61",
+        "expected_sha256": "115d107bb6c286ba5fceb0cd67c66023b36c4a247c1944cb6c1746db288e2e61",
+        "pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\inference.py"
+      }
+    },
+    "recorded_sources_verified": {
+      "baselines": {
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\baselines.py",
+        "sha256": "b22d33912ffd7b0d7e0d04d8259941edce44947a9f2ba9d32fae68377aae9b36"
+      },
+      "classical_adapter": {
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\classical_sdo.py",
+        "sha256": "6f199cf51784d13bfa2572499fd93762a841f66cf594e2217afcb6a41abe949f"
+      },
+      "data_generator": {
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\data.py",
+        "sha256": "67aabf26166e2ed79d50afece28dc1b167293e1580a60ac34166b7db179416c5"
+      },
+      "evaluate": {
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\scripts\\evaluate.py",
+        "sha256": "3a16036d768285eb6dc5d567569cc3e04fafb3f243387997fd22c7c5ea4c532f"
+      },
+      "metrics": {
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\metrics.py",
+        "sha256": "d6215e49262bf6ff8ad19dfd470b15c098ff875427db688ddb5cb4f38da5524a"
+      },
+      "model_definition": {
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\model.py",
+        "sha256": "4a4b3f2938b6bdfb8c4b50e768b5d61b52fcf988684f5acb03df185ff7ded364"
+      },
+      "numpy_inference": {
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\inference.py",
+        "sha256": "115d107bb6c286ba5fceb0cd67c66023b36c4a247c1944cb6c1746db288e2e61"
+      },
+      "reference_sdo": {
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\reference_sdo\\sdo.py",
+        "sha256": "29de9f43bf37eab26bf677a8a1aa8fb5c1d465b4afc0848ec54500e9a13017c1"
+      },
+      "runner": {
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\scripts\\controlled_benchmark_v3.py",
+        "sha256": "343fe48a2a528878a35604f07e3569a296e0d5b0667bbca455dca09046018554"
+      }
+    }
+  },
+  "threshold_integrity": {
+    "stable_rule": {
+      "f1_slack": 0.02,
+      "methods": {
+        "classical_sdo": {
+          "maximum_validation_f1": 0.7027027027027026,
+          "precision_floor_fallback_used": true,
+          "selected_threshold": 0.7911210271490567,
+          "selected_validation_f1": 0.6827309236947791,
+          "selected_validation_precision": 0.6390977443609023,
+          "selected_validation_recall": 0.7327586206896551
+        },
+        "full_sdo_unroll": {
+          "maximum_validation_f1": 0.91415313225058,
+          "precision_floor_fallback_used": false,
+          "selected_threshold": 0.3976330149478708,
+          "selected_validation_f1": 0.9008620689655172,
+          "selected_validation_precision": 0.9008620689655172,
+          "selected_validation_recall": 0.9008620689655172
+        }
+      },
+      "minimum_precision": 0.8
+    },
+    "status": "PASS",
+    "thresholds": {
+      "classical_sdo": 0.7911210271490567,
+      "full_sdo_unroll": 0.3976330149478708
+    }
+  },
+  "timing": {
+    "classical_sdo": {
+      "end_to_end_seconds": 386.05131990000007,
+      "end_to_end_throughput_samples_per_second": 1358.0785065980547,
+      "event_extraction_seconds": 0.054753100000000006,
+      "inference_seconds": 385.99656680000004,
+      "inference_throughput_samples_per_second": 1358.2711482292902,
+      "samples": 524288
+    },
+    "full_sdo_unroll": {
+      "end_to_end_seconds": 2.8477034000000003,
+      "end_to_end_throughput_samples_per_second": 184109.06135800516,
+      "event_extraction_seconds": 0.050317,
+      "inference_seconds": 2.7973864,
+      "inference_throughput_samples_per_second": 187420.65808284475,
+      "samples": 524288
+    },
+    "speed_ratios": {
+      "controlled_inference_classical_over_unrolled": 137.9847155902381,
+      "end_to_end_classical_over_unrolled": 135.56584576188658
+    }
+  }
+}

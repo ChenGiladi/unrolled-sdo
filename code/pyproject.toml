@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=70"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sdo-unroll-spectroscopy"
+version = "1.0.0"
+description = "Physics-constrained unrolling of Sparse Double Optimization"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=2.0,<3",
+  "scipy>=1.14,<2",
+]
+
+[project.optional-dependencies]
+training = ["torch>=2.5,<3"]
+plotting = ["matplotlib>=3.9,<4"]
+test = ["pytest>=8,<10"]
+full = ["torch>=2.5,<3", "matplotlib>=3.9,<4", "pytest>=8,<10"]
+
+[tool.setuptools]
+packages = ["sdo_unroll"]

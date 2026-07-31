@@ -1,0 +1,520 @@
+{
+  "benchmark_revision": "controlled_benchmark_v3",
+  "config_path": "benchmark_config.json",
+  "config_sha256": "bff974fb2dff9bec01f4f0ad727a7c553589bf21c573fdc96c0135089977d8aa",
+  "contains_algorithm_outcomes": false,
+  "files": [
+    {
+      "arrays": {
+        "signal": {
+          "dtype": "float32",
+          "sha256": "c75b57c06780ff465818440eee3663dab92802b647485433293fa08635d8f615",
+          "shape": [
+            256,
+            256
+          ]
+        },
+        "trace_ids": {
+          "dtype": "<U29",
+          "sha256": "a4269a368e88d692a2678d15d5b5f07404eb6df3257dddaa26fae1ce09b8af4b",
+          "shape": [
+            256
+          ]
+        },
+        "truth_code": {
+          "dtype": "float32",
+          "sha256": "39213241a508a67a96697714247a62bc0df98c222a76c7d92252c637b8adb0c9",
+          "shape": [
+            256,
+            256
+          ]
+        },
+        "truth_count": {
+          "dtype": "int64",
+          "sha256": "891addb361c8be6eba86206b2a1cf5d7b8744a2fb95cf11abdf3db92a32eed64",
+          "shape": [
+            256
+          ]
+        },
+        "truth_energies_keV": {
+          "dtype": "float64",
+          "sha256": "46ae572c1092f72758aceabe3ca638bd1f7ee58d8675382e7d03e2342ed7968a",
+          "shape": [
+            256,
+            2
+          ]
+        },
+        "truth_positions": {
+          "dtype": "int64",
+          "sha256": "5eb4adb4762d701dacb5f99b74b0430fd4c7e20c7d9b55de89422b9828697694",
+          "shape": [
+            256,
+            2
+          ]
+        }
+      },
+      "bytes": 251501,
+      "path": "validation/synthetic_validation_nominal.npz",
+      "sha256": "77924b81c545aa1e5d42eba8f5fffe0cdd68325528dbe07355aa943265a2d090"
+    },
+    {
+      "arrays": {
+        "signal": {
+          "dtype": "float32",
+          "sha256": "4bf73f32a5bfa510ca7ad2afe54452b0fa62363052a172a9db1df359ec02849a",
+          "shape": [
+            256,
+            256
+          ]
+        },
+        "trace_ids": {
+          "dtype": "<U36",
+          "sha256": "83db0232bdaa9a9e03d89ca4a74f07fbd2c9da7927f71a085e8fb80223b4e262",
+          "shape": [
+            256
+          ]
+        },
+        "truth_code": {
+          "dtype": "float32",
+          "sha256": "9d97205240b936538b76590fa49e28da41928f2a9bebee4d21d8735815eb3de3",
+          "shape": [
+            256,
+            256
+          ]
+        },
+        "truth_count": {
+          "dtype": "int64",
+          "sha256": "ce7671430bc44995ea031ffa97d4c312ca0bf4057a00b949ec444773adb60199",
+          "shape": [
+            256
+          ]
+        },
+        "truth_energies_keV": {
+          "dtype": "float64",
+          "sha256": "212c5bff3ceb1ef102e8bb70cc18770610942d482a56049f2a6519296190c96b",
+          "shape": [
+            256,
+            2
+          ]
+        },
+        "truth_positions": {
+          "dtype": "int64",
+          "sha256": "d55c812268f6a56c374a2d286b520eca78795cb0f01f6c7d430917382e94acad",
+          "shape": [
+            256,
+            2
+          ]
+        }
+      },
+      "bytes": 251365,
+      "path": "validation/synthetic_validation_elevated_noise.npz",
+      "sha256": "f7cbdc3f627b30bb534e93c78adab81f2c8a06e152c61c56e8ef602d01912033"
+    },
+    {
+      "arrays": {
+        "signal": {
+          "dtype": "float32",
+          "sha256": "5a93db35d44c8f85af91303886f453e8025d130886963b15163e11c551edcae9",
+          "shape": [
+            256,
+            256
+          ]
+        },
+        "trace_ids": {
+          "dtype": "<U36",
+          "sha256": "69dd40b803ac604ff8c2ade08641020443f1fe25ed66eab65b26fc0a149a05fe",
+          "shape": [
+            256
+          ]
+        },
+        "truth_code": {
+          "dtype": "float32",
+          "sha256": "3a8382ee1e021982e6a1dba7706b1d9a87e4d11adadbf34fb35c7b79216c3bef",
+          "shape": [
+            256,
+            256
+          ]
+        },
+        "truth_count": {
+          "dtype": "int64",
+          "sha256": "75431ef5e2c56334249870467c6ed3dee1ceed7b858a37052afa21df1502defe",
+          "shape": [
+            256
+          ]
+        },
+        "truth_energies_keV": {
+          "dtype": "float64",
+          "sha256": "93e04cd1d1d741237750e37fc1dc657dfae685602fd54c2867343f411f1779ec",
+          "shape": [
+            256,
+            2
+          ]
+        },
+        "truth_positions": {
+          "dtype": "int64",
+          "sha256": "0b48239b8cece61ee2d863d87a49ba0afa316da8ab52d83ae8b4f1b610309a3d",
+          "shape": [
+            256,
+            2
+          ]
+        }
+      },
+      "bytes": 251840,
+      "path": "validation/synthetic_validation_shape_mismatch.npz",
+      "sha256": "e33deb7e0b23a992b0f39545b6cb6052323711c3b69d8c64fea790fbc7810c63"
+    },
+    {
+      "arrays": {
+        "signal": {
+          "dtype": "float32",
+          "sha256": "8265cc971c0d9af62e381d5522aa2f851d0348d300a2f617dbc675bac0502e85",
+          "shape": [
+            256,
+            256
+          ]
+        },
+        "trace_ids": {
+          "dtype": "<U29",
+          "sha256": "73589f30def2dfa0e5365910678d2c4a1cbe4771c60174b812faed0c8bff8278",
+          "shape": [
+            256
+          ]
+        },
+        "truth_code": {
+          "dtype": "float32",
+          "sha256": "940c8c85c4dc89df87c1a7dcd7761630e24b1f6d89c5aa87985533eb424ae157",
+          "shape": [
+            256,
+            256
+          ]
+        },
+        "truth_count": {
+          "dtype": "int64",
+          "sha256": "c4c04061d6b25db4dd9fea1f858fb99eeeb4dfc84b7e84fe38f74b60075a0a50",
+          "shape": [
+            256
+          ]
+        },
+        "truth_energies_keV": {
+          "dtype": "float64",
+          "sha256": "715cafcf10421b22fece399f5e3e7eba7c53752d8dc0650f73b45e2560ec8b1b",
+          "shape": [
+            256,
+            10
+          ]
+        },
+        "truth_positions": {
+          "dtype": "int64",
+          "sha256": "8fe5e217b7d949b84ee146bbfa964041f40bbdfc14969323479bb6978b925083",
+          "shape": [
+            256,
+            10
+          ]
+        }
+      },
+      "bytes": 266386,
+      "path": "validation/synthetic_validation_pile_up.npz",
+      "sha256": "95c82d7eefd020301a27fd0d13dd0ec12753e2d6a6b995ee88d24bf9f3e8e156"
+    },
+    {
+      "arrays": {
+        "signal": {
+          "dtype": "float32",
+          "sha256": "d3c7f643d34a417ab80151de5aaf2827111009b419d3f726596711be17819bfc",
+          "shape": [
+            512,
+            256
+          ]
+        },
+        "trace_ids": {
+          "dtype": "<U23",
+          "sha256": "2bfb00f85c36a43a978ffc84bd482d262c6e4df1c2f96d151814fbdace0033fe",
+          "shape": [
+            512
+          ]
+        },
+        "truth_code": {
+          "dtype": "float32",
+          "sha256": "9694b3796783b033679ee273a705af0e97e1f4fd02f7743481baefd3c6c63a88",
+          "shape": [
+            512,
+            256
+          ]
+        },
+        "truth_count": {
+          "dtype": "int64",
+          "sha256": "3f61aaafba9ebfc35236a64345bd8da83e77715a376e47eeef8d408ce7222c48",
+          "shape": [
+            512
+          ]
+        },
+        "truth_energies_keV": {
+          "dtype": "float64",
+          "sha256": "5526b222aa86f72585efc1ad9918281fe698fc97879e3c5ee802f20a3e720581",
+          "shape": [
+            512,
+            2
+          ]
+        },
+        "truth_positions": {
+          "dtype": "int64",
+          "sha256": "479ada8ef9d4b92d0c06c82b811f21d266a4b0fc8474f26d661ecfe1d3476ae1",
+          "shape": [
+            512,
+            2
+          ]
+        }
+      },
+      "bytes": 501800,
+      "path": "test/synthetic_test_nominal.npz",
+      "sha256": "0cde0b9b31df606fb8c774aaf68b6e2d030d835ba8bf9eb4ec9c274e0c480cd6"
+    },
+    {
+      "arrays": {
+        "signal": {
+          "dtype": "float32",
+          "sha256": "3ed5b37a811f9d6411dc2c5ffa2e071e1f59389e629eca07386e2aff131c0f8d",
+          "shape": [
+            512,
+            256
+          ]
+        },
+        "trace_ids": {
+          "dtype": "<U30",
+          "sha256": "e5e53997fa07a58eee11fb97078c87c7dc45260241585a6cabbdc5817c39c5de",
+          "shape": [
+            512
+          ]
+        },
+        "truth_code": {
+          "dtype": "float32",
+          "sha256": "cf5add472276983c66173ccc5cb5f7a954766fc07a6b3a6b1cbbe7537fb5866b",
+          "shape": [
+            512,
+            256
+          ]
+        },
+        "truth_count": {
+          "dtype": "int64",
+          "sha256": "e7a95934291435b08a32719b50de264ce07f3731528ef4d4ce3b5e4c047cd6b4",
+          "shape": [
+            512
+          ]
+        },
+        "truth_energies_keV": {
+          "dtype": "float64",
+          "sha256": "808d66413c3bdab80267261ceb891bb5558faab2673ad1abb255a8d9bd4e81d8",
+          "shape": [
+            512,
+            2
+          ]
+        },
+        "truth_positions": {
+          "dtype": "int64",
+          "sha256": "a4941d1b82eb047a5b267c2980ea838bc378b00f87029386031fee79b1dc7e71",
+          "shape": [
+            512,
+            2
+          ]
+        }
+      },
+      "bytes": 501277,
+      "path": "test/synthetic_test_elevated_noise.npz",
+      "sha256": "99cecc1c7b5a9fa4bc0cd63af2cdbbb5d8eef15389a9c47c5b77bd72ab90f99d"
+    },
+    {
+      "arrays": {
+        "signal": {
+          "dtype": "float32",
+          "sha256": "566099bcf9bb0faf63eba3716cb0b814c204de053d38401bb142fc6cf5f9bf7b",
+          "shape": [
+            512,
+            256
+          ]
+        },
+        "trace_ids": {
+          "dtype": "<U30",
+          "sha256": "17e986e8928eaec94c017d025d7d678a4dbdb4751e9ae3ccf7267c00890092de",
+          "shape": [
+            512
+          ]
+        },
+        "truth_code": {
+          "dtype": "float32",
+          "sha256": "3ea37556439ed158f181e3ede2cc7c5eddcddde2a9e76d2e7c05a8fbcca697b2",
+          "shape": [
+            512,
+            256
+          ]
+        },
+        "truth_count": {
+          "dtype": "int64",
+          "sha256": "a7eed108b8507e849811350eef71c82a625ad9bda86a0a52668a3f97357d8dcc",
+          "shape": [
+            512
+          ]
+        },
+        "truth_energies_keV": {
+          "dtype": "float64",
+          "sha256": "70f8ad3226444b3a93f7e440a2109977152cd0b7e0308546d9e212d5c9f5c7ab",
+          "shape": [
+            512,
+            2
+          ]
+        },
+        "truth_positions": {
+          "dtype": "int64",
+          "sha256": "b9c33e044f037516b9019880307fad6670191dbb1ecf5327e6425fe3d1364f26",
+          "shape": [
+            512,
+            2
+          ]
+        }
+      },
+      "bytes": 501769,
+      "path": "test/synthetic_test_shape_mismatch.npz",
+      "sha256": "380166c8126d00eb71d2deb404398fe4930f238376c96e2ab099298cd2d9cac9"
+    },
+    {
+      "arrays": {
+        "signal": {
+          "dtype": "float32",
+          "sha256": "e8cc56b0124157798513301e8441abe4666769d04548ca5c84b3ffa75d7c6ace",
+          "shape": [
+            512,
+            256
+          ]
+        },
+        "trace_ids": {
+          "dtype": "<U23",
+          "sha256": "c61717edf7a0357437ccb6435ec777cf7814fa43c22f6ef1f3a28f2628dd3ea3",
+          "shape": [
+            512
+          ]
+        },
+        "truth_code": {
+          "dtype": "float32",
+          "sha256": "2230ba9ef806a7959b54dee34a0fd54e272ee91ede6e88585ec91454fe3ee889",
+          "shape": [
+            512,
+            256
+          ]
+        },
+        "truth_count": {
+          "dtype": "int64",
+          "sha256": "4f8ae51d9cf3818a5c7a1f20c539659c2b38e058fefce092ccf33de417689315",
+          "shape": [
+            512
+          ]
+        },
+        "truth_energies_keV": {
+          "dtype": "float64",
+          "sha256": "4f1855eee481c876a553283bc51dd6bd23d7e4707217dbd7c1238657ff8d59d6",
+          "shape": [
+            512,
+            10
+          ]
+        },
+        "truth_positions": {
+          "dtype": "int64",
+          "sha256": "767e2bc3b3a10be02391d819bcd37bc918935e967d9be58649e16668bca22121",
+          "shape": [
+            512,
+            10
+          ]
+        }
+      },
+      "bytes": 531691,
+      "path": "test/synthetic_test_pile_up.npz",
+      "sha256": "7f626731282ea2c313e045ebfb8d89ee2646560345d04fb1cc3909e6bb8fd032"
+    }
+  ],
+  "generator_path_from_data_root": "controlled_benchmark_v2/generate_inputs.py",
+  "generator_sha256": "504789b915d0b1ce867b03c03bd52d7d56fb3e1de2da91d1e059285010570249",
+  "numpy": "2.2.6",
+  "python": "3.13.14",
+  "regime_seeds": {
+    "test": {
+      "elevated_noise": 9680021009,
+      "nominal": 9680020000,
+      "pile_up": 9680023027,
+      "shape_mismatch": 9680022018
+    },
+    "validation": {
+      "elevated_noise": 9680011009,
+      "nominal": 9680010000,
+      "pile_up": 9680013027,
+      "shape_mismatch": 9680012018
+    }
+  },
+  "schema_version": "3.0",
+  "shared_deployment_reference": {
+    "arrays": {
+      "signal": {
+        "dtype": "float32",
+        "sha256": "5fee89af3805559277ac62d88c91069bc9c58b088a5b9aae16f8b0c2d0d16fa8",
+        "shape": [
+          8,
+          500000
+        ]
+      },
+      "trace_ids": {
+        "dtype": "<U29",
+        "sha256": "1c3a88848a2a58016317768b7cf8e800a9f2ee25c3332f826f7050101d31ca07",
+        "shape": [
+          8
+        ]
+      },
+      "truth_code": {
+        "dtype": "float32",
+        "sha256": "4f00b3aa7eef9bd9eb56be33b0b5e06daa9956516fb94ee4b7562a6f7b7fc57a",
+        "shape": [
+          8,
+          500000
+        ]
+      },
+      "truth_count": {
+        "dtype": "int64",
+        "sha256": "b125523535734c0afdc2a4b2386e3dfa48e1df4b1367ab844a26f1c841852e53",
+        "shape": [
+          8
+        ]
+      },
+      "truth_energies_keV": {
+        "dtype": "float64",
+        "sha256": "1650c269daac77c0d1b12f963bd5b11720dcad0b53b3fb7be2ad253581609a10",
+        "shape": [
+          8,
+          51
+        ]
+      },
+      "truth_positions": {
+        "dtype": "int64",
+        "sha256": "688e6d05203969456f6bdb4e64ea278e39c79bf6a2270e06e1d318d2685e2f8d",
+        "shape": [
+          8,
+          51
+        ]
+      }
+    },
+    "bytes": 14846100,
+    "classical_sdo_comparison_permitted": false,
+    "duplicated_in_v3": false,
+    "path_from_data_root": "controlled_benchmark_v2/frozen_inputs/deployment/synthetic_deployment_nominal.npz",
+    "purpose": "Unrolled-SDO streaming throughput and length-scaling only",
+    "sha256": "7124b2e11928243a80304a1e375d1def01b60d0458c8a2513bf1bfd6fca843ae",
+    "trace_seeds": [
+      9382000000,
+      9383000003,
+      9384000006,
+      9385000009,
+      9386000012,
+      9387000015,
+      9388000018,
+      9389000021
+    ]
+  },
+  "status": "frozen_benchmark_inputs",
+  "test_per_regime": 512,
+  "validation_per_regime": 256
+}

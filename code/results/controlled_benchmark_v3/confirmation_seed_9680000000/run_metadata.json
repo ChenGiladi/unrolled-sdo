@@ -1,0 +1,279 @@
+{
+  "classical_sdo": {
+    "coefficient_conversion": "reference dictionary coefficient times discrete Gamma-kernel sum gives raw-ADC area; area divided by signal_scale_adc and common L2-kernel sum gives the common coefficient",
+    "config": {
+      "alpha_threshold": 0.05,
+      "beta_bounds": [
+        0.06,
+        0.22
+      ],
+      "beta_prior_variance": 0.0004,
+      "energy_prior_scale": 1.0,
+      "init_beta": 0.12,
+      "init_kappa": 3.2,
+      "kappa_bounds": [
+        1.5,
+        5.5
+      ],
+      "kappa_prior_variance": 0.09,
+      "lam_init_per_second": 4000.0,
+      "n_inner_refine": 10,
+      "n_iterations_fast": 300,
+      "n_outer_refine": 5,
+      "sigma_floor_raw_adc": 1e-06,
+      "sparsity_scale": 30.0,
+      "step_alpha": 0.01,
+      "step_energy": 200.0,
+      "step_theta": 0.001,
+      "theta_learning_rate": 0.01,
+      "theta_prior_scale": 1.0
+    },
+    "input_units": "scaled signal multiplied by signal_scale_adc before inference",
+    "noise": "per-trace first-difference MAD in raw-ADC units",
+    "solver_seed": "sha256(trace_id) offset plus base seed, reduced to uint32"
+  },
+  "command": [
+    "scripts\\controlled_benchmark_v3.py",
+    "--model-json",
+    "results\\controlled_benchmark_v2\\model\\unrolled_sdo_v2_parameters.json",
+    "--output-dir",
+    "results\\controlled_benchmark_v3\\confirmation_seed_9680000000",
+    "--seed",
+    "9680000000",
+    "--validation-per-regime",
+    "256",
+    "--test-per-regime",
+    "512",
+    "--length",
+    "256",
+    "--sample-rate-hz",
+    "1000000",
+    "--signal-scale-adc",
+    "200",
+    "--energy-kev-per-adc",
+    "0.089",
+    "--threshold-grid-size",
+    "96",
+    "--minimum-distance",
+    "1",
+    "--tolerance",
+    "5",
+    "--runtime-repeats",
+    "5"
+  ],
+  "effective_settings": {
+    "length": 256,
+    "runtime_repeats": 5,
+    "smoke": false,
+    "test_per_regime": 512,
+    "threshold_grid_size": 96,
+    "validation_per_regime": 256
+  },
+  "environment": {
+    "logical_cpu_count": 16,
+    "numpy": "2.2.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "methods": [
+    "classical_sdo",
+    "full_sdo_unroll"
+  ],
+  "metrics": {
+    "energy_and_count_implementation": "scripts.evaluate.process_group/aggregate_predictions",
+    "matcher": "common maximum-cardinality one-to-one matcher",
+    "minimum_distance_samples": 1,
+    "tolerance_samples": 5
+  },
+  "model": {
+    "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v2\\model\\unrolled_sdo_v2_parameters.json",
+    "sha256": "3adac93a0bfc72d2b771beb205cb51c815d671f2c76e68d9c24c78b51b4f8ddd",
+    "training_metadata": null
+  },
+  "regime_configs": {
+    "noise": {
+      "beta_mean": 0.12,
+      "beta_std": 0.02,
+      "edge_guard": 8,
+      "empty_probability": 0.12,
+      "energy_keV_per_adc": 0.089,
+      "kappa_mean": 3.2,
+      "kappa_std": 0.3,
+      "kernel_length": 96,
+      "length": 256,
+      "max_events": 2,
+      "mean_events": 0.6,
+      "minimum_spacing": 96,
+      "noise_sigma_scaled": 0.15,
+      "right_guard": 0,
+      "signal_scale_adc": 200.0
+    },
+    "nominal": {
+      "beta_mean": 0.12,
+      "beta_std": 0.02,
+      "edge_guard": 8,
+      "empty_probability": 0.12,
+      "energy_keV_per_adc": 0.089,
+      "kappa_mean": 3.2,
+      "kappa_std": 0.3,
+      "kernel_length": 96,
+      "length": 256,
+      "max_events": 2,
+      "mean_events": 0.6,
+      "minimum_spacing": 96,
+      "noise_sigma_scaled": 0.06,
+      "right_guard": 0,
+      "signal_scale_adc": 200.0
+    },
+    "pile_up": {
+      "beta_mean": 0.12,
+      "beta_std": 0.02,
+      "edge_guard": 8,
+      "empty_probability": 0.02,
+      "energy_keV_per_adc": 0.089,
+      "kappa_mean": 3.2,
+      "kappa_std": 0.3,
+      "kernel_length": 96,
+      "length": 256,
+      "max_events": 10,
+      "mean_events": 5.0,
+      "minimum_spacing": 1,
+      "noise_sigma_scaled": 0.06,
+      "right_guard": 0,
+      "signal_scale_adc": 200.0
+    },
+    "shape_mismatch": {
+      "beta_mean": 0.16,
+      "beta_std": 0.012,
+      "edge_guard": 8,
+      "empty_probability": 0.12,
+      "energy_keV_per_adc": 0.089,
+      "kappa_mean": 4.4,
+      "kappa_std": 0.22,
+      "kernel_length": 96,
+      "length": 256,
+      "max_events": 2,
+      "mean_events": 0.6,
+      "minimum_spacing": 96,
+      "noise_sigma_scaled": 0.06,
+      "right_guard": 0,
+      "signal_scale_adc": 200.0
+    }
+  },
+  "requested_arguments": {
+    "energy_kev_per_adc": 0.089,
+    "length": 256,
+    "minimum_distance": 1,
+    "model_json": "results\\controlled_benchmark_v2\\model\\unrolled_sdo_v2_parameters.json",
+    "output_dir": "results\\controlled_benchmark_v3\\confirmation_seed_9680000000",
+    "runtime_repeats": 5,
+    "sample_rate_hz": 1000000.0,
+    "seed": 9680000000,
+    "signal_scale_adc": 200.0,
+    "smoke": false,
+    "test_per_regime": 512,
+    "threshold_grid_size": 96,
+    "tolerance": 5,
+    "validation_only": false,
+    "validation_per_regime": 256
+  },
+  "result_policy": "all tables and raw predictions derive from saved shared inputs",
+  "runtime_seconds_total": 3319.5359636999783,
+  "same_input_policy": "each method receives the same in-memory TraceRecord and raw signal array for a trace",
+  "source_code": {
+    "baselines": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\baselines.py",
+      "sha256": "b22d33912ffd7b0d7e0d04d8259941edce44947a9f2ba9d32fae68377aae9b36"
+    },
+    "classical_adapter": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\classical_sdo.py",
+      "sha256": "6f199cf51784d13bfa2572499fd93762a841f66cf594e2217afcb6a41abe949f"
+    },
+    "data_generator": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\data.py",
+      "sha256": "67aabf26166e2ed79d50afece28dc1b167293e1580a60ac34166b7db179416c5"
+    },
+    "evaluate": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\scripts\\evaluate.py",
+      "sha256": "3a16036d768285eb6dc5d567569cc3e04fafb3f243387997fd22c7c5ea4c532f"
+    },
+    "metrics": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\metrics.py",
+      "sha256": "d6215e49262bf6ff8ad19dfd470b15c098ff875427db688ddb5cb4f38da5524a"
+    },
+    "model_definition": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\model.py",
+      "sha256": "4a4b3f2938b6bdfb8c4b50e768b5d61b52fcf988684f5acb03df185ff7ded364"
+    },
+    "numpy_inference": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\inference.py",
+      "sha256": "115d107bb6c286ba5fceb0cd67c66023b36c4a247c1944cb6c1746db288e2e61"
+    },
+    "reference_sdo": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\reference_sdo\\sdo.py",
+      "sha256": "29de9f43bf37eab26bf677a8a1aa8fb5c1d465b4afc0848ec54500e9a13017c1"
+    },
+    "runner": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\scripts\\controlled_benchmark_v3.py",
+      "sha256": "343fe48a2a528878a35604f07e3569a296e0d5b0667bbca455dca09046018554"
+    }
+  },
+  "split_policy": "validation generated first; both stable nominal-validation thresholds frozen before optional test generation; validation-only bypasses the test generator",
+  "test_generated": true,
+  "test_seeds": {
+    "noise": 9680021009,
+    "nominal": 9680020000,
+    "pile_up": 9680023027,
+    "shape_mismatch": 9680022018
+  },
+  "threshold_policy": {
+    "criterion": "lowest threshold within 0.02 absolute of maximum validation micro-F1 subject to precision >= 0.80, with a predeclared no-precision-floor fallback",
+    "f1_slack": 0.02,
+    "minimum_precision": 0.8,
+    "one_threshold_per_method": true,
+    "selected": {
+      "classical_sdo": 0.7911210271490567,
+      "full_sdo_unroll": 0.3976330149478708
+    },
+    "selection_details": {
+      "classical_sdo": {
+        "eligible_candidate_count": 15,
+        "f1_slack": 0.02,
+        "maximum_validation_f1": 0.7027027027027026,
+        "minimum_precision": 0.8,
+        "precision_floor_fallback_used": true,
+        "selected_validation_f1": 0.6827309236947791,
+        "selected_validation_precision": 0.6390977443609023,
+        "selected_validation_recall": 0.7327586206896551
+      },
+      "full_sdo_unroll": {
+        "eligible_candidate_count": 9,
+        "f1_slack": 0.02,
+        "maximum_validation_f1": 0.91415313225058,
+        "minimum_precision": 0.8,
+        "precision_floor_fallback_used": false,
+        "selected_validation_f1": 0.9008620689655172,
+        "selected_validation_precision": 0.9008620689655172,
+        "selected_validation_recall": 0.9008620689655172
+      }
+    },
+    "selection_regimes": [
+      "nominal"
+    ],
+    "selection_split": "validation",
+    "test_tuning": false
+  },
+  "timing": {
+    "event_extraction": "same find_events call timed separately once per trace",
+    "file_io_metrics_matching": "excluded from both inference timers",
+    "inference": "method core only; classical timer encloses fit_hybrid only and unrolled timer encloses infer_numpy only",
+    "repeats": 5,
+    "warmup": "none"
+  },
+  "validation_seeds": {
+    "noise": 9680011009,
+    "nominal": 9680010000,
+    "pile_up": 9680013027,
+    "shape_mismatch": 9680012018
+  }
+}

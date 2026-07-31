@@ -1,0 +1,40 @@
+{
+  "classical_sdo": {
+    "criterion": "lowest threshold within 0.02 absolute of maximum pooled nominal-validation micro-F1 and with precision >= 0.80; if no near-optimal candidate reaches 0.80 precision, use the lowest threshold within 0.02 of maximum micro-F1",
+    "selection_details": {
+      "eligible_candidate_count": 15,
+      "f1_slack": 0.02,
+      "maximum_validation_f1": 0.7027027027027026,
+      "minimum_precision": 0.8,
+      "precision_floor_fallback_used": true,
+      "selected_validation_f1": 0.6827309236947791,
+      "selected_validation_precision": 0.6390977443609023,
+      "selected_validation_recall": 0.7327586206896551
+    },
+    "selection_regimes": [
+      "nominal"
+    ],
+    "selection_split": "synthetic_validation",
+    "test_statistics_used": false,
+    "threshold": 0.7911210271490567
+  },
+  "full_sdo_unroll": {
+    "criterion": "lowest threshold within 0.02 absolute of maximum pooled nominal-validation micro-F1 and with precision >= 0.80; if no near-optimal candidate reaches 0.80 precision, use the lowest threshold within 0.02 of maximum micro-F1",
+    "selection_details": {
+      "eligible_candidate_count": 9,
+      "f1_slack": 0.02,
+      "maximum_validation_f1": 0.91415313225058,
+      "minimum_precision": 0.8,
+      "precision_floor_fallback_used": false,
+      "selected_validation_f1": 0.9008620689655172,
+      "selected_validation_precision": 0.9008620689655172,
+      "selected_validation_recall": 0.9008620689655172
+    },
+    "selection_regimes": [
+      "nominal"
+    ],
+    "selection_split": "synthetic_validation",
+    "test_statistics_used": false,
+    "threshold": 0.3976330149478708
+  }
+}

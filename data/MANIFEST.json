@@ -1,0 +1,289 @@
+{
+  "author_rights_review_required": true,
+  "files": [
+    {
+      "bytes": 5217,
+      "classification": "documentation_publication_candidate",
+      "path": "README.md",
+      "role": "standalone package overview",
+      "sha256": "5cf99f728528fe499544701af1c376ef9d11e77b8fcc3e0d7f3877d7fd369244"
+    },
+    {
+      "bytes": 4315,
+      "classification": "documentation_publication_candidate",
+      "path": "DATA_DICTIONARY.md",
+      "role": "array, CSV, units, and sentinel definitions",
+      "sha256": "52593d890486dcc02ce679988fa54e4bc56bc04377c546194eb3f5ea068c486c"
+    },
+    {
+      "bytes": 2227,
+      "classification": "documentation_publication_candidate",
+      "path": "RIGHTS_AND_RELEASE.md",
+      "role": "rights boundaries and author gates",
+      "sha256": "aedeba814dd3cfb300f09f4b695d458e41dee131f606318b12a6a9bed3c8a9c3"
+    },
+    {
+      "bytes": 2302,
+      "classification": "documentation_publication_candidate",
+      "path": "RELEASE_ALLOWLIST.txt",
+      "role": "fail-closed synthetic-only release inventory",
+      "sha256": "a42b74255d61799ef30ca00b2cc91572fe8ea557a813c165370b90e905324cb6"
+    },
+    {
+      "bytes": 40000128,
+      "classification": "synthetic_publication_candidate",
+      "path": "cs137/cs137_trace_10s.npy",
+      "role": "deterministic 10 s synthetic waveform",
+      "sha256": "ba60b136702d2b50f5798de55286bf2139eed45801032155ad9b557f1926ca55"
+    },
+    {
+      "bytes": 1047,
+      "classification": "synthetic_publication_candidate",
+      "path": "cs137/cs137_annotations_segment.csv",
+      "role": "47-event simulator truth for one segment",
+      "sha256": "f81494edb79c771eda809938f21c0362057c0341584b498ed9c38c20d36e5a36"
+    },
+    {
+      "bytes": 10940,
+      "classification": "synthetic_publication_candidate",
+      "path": "cs137/cs137_annotations_multiwindow.csv",
+      "role": "446-event simulator truth for ten windows",
+      "sha256": "ca609bb1ab3db1e520ac7cd4f10e0c26aed579dbc39dda6d707c4d6bfc191fe5"
+    },
+    {
+      "bytes": 9269,
+      "classification": "software_publication_candidate",
+      "path": "cs137/generate_surrogate.py",
+      "role": "preserved synthetic-data generator",
+      "sha256": "a1bae91cc075a6a77f0f9eb2773e72ce435f8cd5212028401e15f0623497eef9"
+    },
+    {
+      "bytes": 3814,
+      "classification": "synthetic_publication_candidate",
+      "path": "cs137/metadata.json",
+      "role": "synthetic trace provenance and schema",
+      "sha256": "dc192ce01cf3bd92fe75bb16ead3df328d9d5e6a44a9f81246df9a9f1aa85634"
+    },
+    {
+      "bytes": 4246,
+      "classification": "documentation_publication_candidate",
+      "path": "controlled_benchmark_v2/README.md",
+      "role": "benchmark freeze and use instructions",
+      "sha256": "b6a1c993784a5657ca5f0828579e662cc66d00ea46c60ecb50e205f4fb5b2f00"
+    },
+    {
+      "bytes": 2114,
+      "classification": "documentation_publication_candidate",
+      "path": "controlled_benchmark_v2/PROVENANCE.md",
+      "role": "benchmark provenance and independence statement",
+      "sha256": "6f578aba71f7feda661ca8a21008cda2e89e5b66be01d1a212eb3bc368b98c3c"
+    },
+    {
+      "bytes": 4397,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v2/benchmark_config.json",
+      "role": "frozen controlled-comparison configuration",
+      "sha256": "abf34580563c90f291feecdfba6ea2b200f260e6cf58adf11c82c5cd6b0bd8c3"
+    },
+    {
+      "bytes": 3095,
+      "classification": "documentation_publication_candidate",
+      "path": "controlled_benchmark_v2/config.schema.json",
+      "role": "configuration schema",
+      "sha256": "83c95e10a1572c3a52a0d7f95436335ab04070134deb97423e9bba117b2ae70c"
+    },
+    {
+      "bytes": 14981,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v2/frozen_inputs/INPUT_MANIFEST.json",
+      "role": "frozen benchmark file and array integrity manifest without outcomes",
+      "sha256": "6e436bb6a98291456fdd6da25995ddb505d47d097ebbc4f8a11dd299d9b8bcc6"
+    },
+    {
+      "bytes": 14846100,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v2/frozen_inputs/deployment/synthetic_deployment_nominal.npz",
+      "role": "frozen eight-trace synthetic Unrolled-SDO deployment timing input/truth corpus",
+      "sha256": "7124b2e11928243a80304a1e375d1def01b60d0458c8a2513bf1bfd6fca843ae"
+    },
+    {
+      "bytes": 501300,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v2/frozen_inputs/test/synthetic_test_elevated_noise.npz",
+      "role": "frozen 512-trace elevated-noise synthetic test input/truth corpus",
+      "sha256": "465f5f7555bca10e2fd118e9d1d6eb0a9ccb15919fc6a5d361b46b76a1845617"
+    },
+    {
+      "bytes": 501918,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v2/frozen_inputs/test/synthetic_test_nominal.npz",
+      "role": "frozen 512-trace nominal synthetic test input/truth corpus",
+      "sha256": "4a947bb4d31b7b4672e066350b0ad2430ee2162d486d190b8d791273e8c35db5"
+    },
+    {
+      "bytes": 532648,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v2/frozen_inputs/test/synthetic_test_pile_up.npz",
+      "role": "frozen 512-trace pile-up synthetic test input/truth corpus",
+      "sha256": "aae360e17d45485b73995072d2ffb027939cd80b8ca416cdf6720ab75175f541"
+    },
+    {
+      "bytes": 501820,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v2/frozen_inputs/test/synthetic_test_shape_mismatch.npz",
+      "role": "frozen 512-trace shape-mismatch synthetic test input/truth corpus",
+      "sha256": "c0ffb7a4bfee4cf38bad8aa9410fb62d7c0bf87cfa21a443b32ddc27f554ec36"
+    },
+    {
+      "bytes": 251541,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v2/frozen_inputs/validation/synthetic_validation_elevated_noise.npz",
+      "role": "frozen 256-trace elevated-noise synthetic validation input/truth corpus",
+      "sha256": "69eb12cc69b7dac5fcef553f77c225e70b614fbf8a00d4147973c707fa2952d2"
+    },
+    {
+      "bytes": 251687,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v2/frozen_inputs/validation/synthetic_validation_nominal.npz",
+      "role": "frozen 256-trace nominal synthetic validation input/truth corpus",
+      "sha256": "b70e530dc9741fd9409fd2422f875706059387f455fa690b5e8f3de732eb37fb"
+    },
+    {
+      "bytes": 266763,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v2/frozen_inputs/validation/synthetic_validation_pile_up.npz",
+      "role": "frozen 256-trace pile-up synthetic validation input/truth corpus",
+      "sha256": "3abbc1f643b18a3b3ae3342a64d13495da62d46642301b4572fc6fd1d6ac7788"
+    },
+    {
+      "bytes": 251502,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v2/frozen_inputs/validation/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen 256-trace shape-mismatch synthetic validation input/truth corpus",
+      "sha256": "f433811f4ed5ed7c967163caa6263137850ee847fd4df47a10b9b0dd0529e4ec"
+    },
+    {
+      "bytes": 1478,
+      "classification": "documentation_publication_candidate",
+      "path": "controlled_benchmark_v2/input_schema.json",
+      "role": "generated NPZ schema and outcome-exclusion contract",
+      "sha256": "9faab0f99fe9b5a82298e409a724842e1274c1e9c94abb8f66b7fdba2cb761a5"
+    },
+    {
+      "bytes": 20103,
+      "classification": "software_publication_candidate",
+      "path": "controlled_benchmark_v2/generate_inputs.py",
+      "role": "standalone deterministic benchmark-input generator",
+      "sha256": "504789b915d0b1ce867b03c03bd52d7d56fb3e1de2da91d1e059285010570249"
+    },
+    {
+      "bytes": 3932,
+      "classification": "documentation_publication_candidate",
+      "path": "controlled_benchmark_v3/README.md",
+      "role": "revision-3 standalone input-package overview",
+      "sha256": "e453ef0ce1ceea8d0eaac8291bf251c8699d8344ce5379441748e4d0b11cdde7"
+    },
+    {
+      "bytes": 2262,
+      "classification": "documentation_publication_candidate",
+      "path": "controlled_benchmark_v3/PROVENANCE.md",
+      "role": "prospective freeze, generator, seed, and data/result-boundary provenance",
+      "sha256": "212fa698511d978b6f2dd53fcd9dc60a248cab4068ba12ac4ed2340f611cfd5f"
+    },
+    {
+      "bytes": 6251,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v3/benchmark_config.json",
+      "role": "frozen revision-3 input configuration and protocol/source hash bindings",
+      "sha256": "bff974fb2dff9bec01f4f0ad727a7c553589bf21c573fdc96c0135089977d8aa"
+    },
+    {
+      "bytes": 2062,
+      "classification": "documentation_publication_candidate",
+      "path": "controlled_benchmark_v3/config.schema.json",
+      "role": "closed revision-3 data-configuration schema",
+      "sha256": "e1b14bb4dfda69cbf5ca150f4c1d0b93d538b82caedb193dceff70f3c2ddd6fe"
+    },
+    {
+      "bytes": 14551,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v3/frozen_inputs/INPUT_MANIFEST.json",
+      "role": "revision-3 file/array integrity manifest and shared-deployment reference without outcomes",
+      "sha256": "64f1d720b22714dde1b8b5cedbb5142643333ae2a79699dff82be35eb8af9b3e"
+    },
+    {
+      "bytes": 501277,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v3/frozen_inputs/test/synthetic_test_elevated_noise.npz",
+      "role": "frozen 512-trace revision-3 elevated-noise test input/truth corpus",
+      "sha256": "99cecc1c7b5a9fa4bc0cd63af2cdbbb5d8eef15389a9c47c5b77bd72ab90f99d"
+    },
+    {
+      "bytes": 501800,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v3/frozen_inputs/test/synthetic_test_nominal.npz",
+      "role": "frozen 512-trace revision-3 nominal test input/truth corpus",
+      "sha256": "0cde0b9b31df606fb8c774aaf68b6e2d030d835ba8bf9eb4ec9c274e0c480cd6"
+    },
+    {
+      "bytes": 531691,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v3/frozen_inputs/test/synthetic_test_pile_up.npz",
+      "role": "frozen 512-trace revision-3 pile-up test input/truth corpus",
+      "sha256": "7f626731282ea2c313e045ebfb8d89ee2646560345d04fb1cc3909e6bb8fd032"
+    },
+    {
+      "bytes": 501769,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v3/frozen_inputs/test/synthetic_test_shape_mismatch.npz",
+      "role": "frozen 512-trace revision-3 shape-mismatch test input/truth corpus",
+      "sha256": "380166c8126d00eb71d2deb404398fe4930f238376c96e2ab099298cd2d9cac9"
+    },
+    {
+      "bytes": 251365,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v3/frozen_inputs/validation/synthetic_validation_elevated_noise.npz",
+      "role": "frozen 256-trace revision-3 elevated-noise validation input/truth corpus",
+      "sha256": "f7cbdc3f627b30bb534e93c78adab81f2c8a06e152c61c56e8ef602d01912033"
+    },
+    {
+      "bytes": 251501,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v3/frozen_inputs/validation/synthetic_validation_nominal.npz",
+      "role": "frozen 256-trace revision-3 nominal validation input/truth corpus",
+      "sha256": "77924b81c545aa1e5d42eba8f5fffe0cdd68325528dbe07355aa943265a2d090"
+    },
+    {
+      "bytes": 266386,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v3/frozen_inputs/validation/synthetic_validation_pile_up.npz",
+      "role": "frozen 256-trace revision-3 pile-up validation input/truth corpus",
+      "sha256": "95c82d7eefd020301a27fd0d13dd0ec12753e2d6a6b995ee88d24bf9f3e8e156"
+    },
+    {
+      "bytes": 251840,
+      "classification": "synthetic_publication_candidate",
+      "path": "controlled_benchmark_v3/frozen_inputs/validation/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen 256-trace revision-3 shape-mismatch validation input/truth corpus",
+      "sha256": "e33deb7e0b23a992b0f39545b6cb6052323711c3b69d8c64fea790fbc7810c63"
+    },
+    {
+      "bytes": 2378,
+      "classification": "documentation_publication_candidate",
+      "path": "controlled_benchmark_v3/input_schema.json",
+      "role": "revision-3 NPZ schema and controlled-run namespace mapping",
+      "sha256": "ac0ca950bc1d7eb2a4d21871046053b56080660ca9e37503ffe992a53c6fda63"
+    },
+    {
+      "bytes": 63055,
+      "classification": "software_publication_candidate",
+      "path": "scripts/data_package.py",
+      "role": "package verifier and safe-release builder",
+      "sha256": "a65722c9886fe2c1b88aef913d48f18bb1d7f229ef7ee954b5de8661392a4cdf"
+    }
+  ],
+  "measured_arrays_included": false,
+  "package": "unrolled_sdo_synthetic_data_release_candidate",
+  "package_mode": "synthetic_release_candidate",
+  "schema_version": "1.0"
+}

@@ -1,0 +1,7 @@
+# Recorded top-level package versions for the canonical 2026-07-10 CPU run.
+# This file is not a complete transitive lock of every installed dependency.
+numpy==2.2.6
+scipy==1.16.3
+matplotlib==3.10.8
+torch==2.10.0
+pytest==9.1.0

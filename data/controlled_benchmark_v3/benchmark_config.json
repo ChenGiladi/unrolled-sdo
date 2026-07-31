@@ -1,0 +1,161 @@
+{
+  "schema_version": "2.0",
+  "protocol_name": "controlled_benchmark_v2",
+  "benchmark_revision": "controlled_benchmark_v3",
+  "protocol_status": "frozen",
+  "compatibility_note": "schema_version and protocol_name preserve the byte-frozen standalone generator interface; benchmark_revision and protocol_record identify the prospective v3 benchmark",
+  "protocol_record": {
+    "path_from_manuscript_root": "code/results/controlled_benchmark_v3/CONTROLLED_BENCHMARK_PROTOCOL_V3.md",
+    "sha256": "f86fef4334150efcacca8d2aa0f1a3dafc409d647adfaa83d01f6d03ed6a3f6a",
+    "status": "frozen_before_9680000000_namespace_generation"
+  },
+  "freeze": {
+    "model_sha256": "3adac93a0bfc72d2b771beb205cb51c815d671f2c76e68d9c24c78b51b4f8ddd",
+    "iterative_sdo_source_sha256": "29de9f43bf37eab26bf677a8a1aa8fb5c1d465b4afc0848ec54500e9a13017c1",
+    "classical_adapter_source_sha256": "6f199cf51784d13bfa2572499fd93762a841f66cf594e2217afcb6a41abe949f",
+    "unrolled_inference_source_sha256": "115d107bb6c286ba5fceb0cd67c66023b36c4a247c1944cb6c1746db288e2e61",
+    "preprocessing_source_sha256": "67aabf26166e2ed79d50afece28dc1b167293e1580a60ac34166b7db179416c5",
+    "scoring_source_sha256": "d6215e49262bf6ff8ad19dfd470b15c098ff875427db688ddb5cb4f38da5524a",
+    "shared_evaluator_source_sha256": "3a16036d768285eb6dc5d567569cc3e04fafb3f243387997fd22c7c5ea4c532f",
+    "model_definition_source_sha256": "4a4b3f2938b6bdfb8c4b50e768b5d61b52fcf988684f5acb03df185ff7ded364",
+    "baseline_source_sha256": "b22d33912ffd7b0d7e0d04d8259941edce44947a9f2ba9d32fae68377aae9b36",
+    "controlled_runner_source_sha256": "343fe48a2a528878a35604f07e3569a296e0d5b0667bbca455dca09046018554",
+    "analysis_source_sha256": "55a8e017a32e5fdd3437fdf9284c57b36f2988f248495f9c755bbbbb0ad9ec4f",
+    "standalone_input_generator_sha256": "504789b915d0b1ce867b03c03bd52d7d56fb3e1de2da91d1e059285010570249",
+    "environment_lock_sha256": "bae2dcd4209c6300055c0e8d1758c1abcacc4a50aa1cf02a411a240bf70b1302",
+    "frozen_by": "Codex controlled-benchmark supervisor under author instruction",
+    "frozen_date": "2026-07-12",
+    "frozen_utc": "2026-07-12T06:49:20Z"
+  },
+  "splits": {
+    "validation_seed": 9680010000,
+    "test_seed": 9680020000,
+    "validation_per_regime": 256,
+    "test_per_regime": 512
+  },
+  "deployment_timing_corpus": {
+    "status": "frozen",
+    "purpose": "Unrolled-SDO streaming throughput and length-scaling only; not a classical-SDO comparison corpus",
+    "seed": 9382000000,
+    "n_traces": 8,
+    "independent_trace_seed_stride": 1000003,
+    "shared_input_reference": {
+      "path_from_data_root": "controlled_benchmark_v2/frozen_inputs/deployment/synthetic_deployment_nominal.npz",
+      "sha256": "7124b2e11928243a80304a1e375d1def01b60d0458c8a2513bf1bfd6fca843ae",
+      "duplicated_in_v3": false
+    },
+    "simulator": {
+      "length": 500000,
+      "kernel_length": 96,
+      "sample_rate_hz": 1000000.0,
+      "mean_events": 42.5,
+      "empty_probability": 0.0,
+      "noise_sigma_scaled": 0.06,
+      "signal_scale_adc": 200.0,
+      "energy_keV_per_adc": 0.089,
+      "kappa_mean": 3.2,
+      "kappa_std": 0.3,
+      "beta_mean": 0.12,
+      "beta_std": 0.02,
+      "max_events": 80,
+      "edge_guard": 8,
+      "right_guard": 96,
+      "minimum_spacing": 96,
+      "energy_mixture": {
+        "weights": [0.15, 0.7, 0.15],
+        "means_keV": [58.0, 662.0, 1200.0],
+        "stds_keV": [15.0, 20.0, 15.0]
+      }
+    },
+    "timing_scope": {
+      "methods": ["unrolled_sdo_streaming"],
+      "reported_metrics": [
+        "throughput_samples_per_second",
+        "latency_seconds_per_trace",
+        "peak_memory_bytes"
+      ],
+      "classical_sdo_comparison_permitted": false,
+      "headline_speedup_permitted": false
+    }
+  },
+  "simulator": {
+    "length": 256,
+    "kernel_length": 96,
+    "sample_rate_hz": 1000000.0,
+    "mean_events": 0.6,
+    "empty_probability": 0.12,
+    "noise_sigma_scaled": 0.06,
+    "signal_scale_adc": 200.0,
+    "energy_keV_per_adc": 0.089,
+    "kappa_mean": 3.2,
+    "kappa_std": 0.3,
+    "beta_mean": 0.12,
+    "beta_std": 0.02,
+    "max_events": 2,
+    "edge_guard": 8,
+    "right_guard": 96,
+    "minimum_spacing": 96,
+    "energy_mixture": {
+      "weights": [0.15, 0.7, 0.15],
+      "means_keV": [58.0, 662.0, 1200.0],
+      "stds_keV": [15.0, 20.0, 15.0]
+    }
+  },
+  "regimes": [
+    {
+      "name": "nominal",
+      "overrides": {}
+    },
+    {
+      "name": "elevated_noise",
+      "overrides": {
+        "noise_sigma_scaled": 0.15
+      }
+    },
+    {
+      "name": "shape_mismatch",
+      "overrides": {
+        "kappa_mean": 4.4,
+        "kappa_std": 0.22,
+        "beta_mean": 0.16,
+        "beta_std": 0.012
+      }
+    },
+    {
+      "name": "pile_up",
+      "overrides": {
+        "mean_events": 5.0,
+        "empty_probability": 0.02,
+        "max_events": 10,
+        "minimum_spacing": 1
+      }
+    }
+  ],
+  "evaluation_contract": {
+    "classical_sdo_scope": "accuracy and runtime comparison uses the shared short-trace validation/test corpus only",
+    "preprocessing": "identical unmodified signal array for every method",
+    "threshold_selection": {
+      "split": "validation",
+      "regimes": ["nominal"],
+      "candidate_grid_size": 96,
+      "one_threshold_per_method": true,
+      "f1_slack": 0.02,
+      "minimum_precision": 0.8,
+      "rule": "retain candidates with pooled nominal-validation micro-F1 at least maximum F1 minus 0.02 and precision at least 0.80, then choose the lowest threshold; if none meets the precision floor, choose the lowest threshold within the F1 slack",
+      "test_tuning": false,
+      "selected_thresholds_in_data": false
+    },
+    "event_matching": {
+      "assignment": "maximum-cardinality minimum-total-absolute-distance one-to-one",
+      "maximum_distance_samples": 5,
+      "minimum_event_distance_samples": 1
+    },
+    "energy_calibration": "single frozen simulator energy_keV_per_adc convention for every method",
+    "runtime_boundary": "common preprocessing plus method inference plus common event extraction; report loading separately",
+    "runtime_repeats": 5,
+    "warmup_runs": 0,
+    "cpu_threads": 1,
+    "result_location": "../../code/results/controlled_benchmark_v3/",
+    "results_in_data_tree": false
+  }
+}

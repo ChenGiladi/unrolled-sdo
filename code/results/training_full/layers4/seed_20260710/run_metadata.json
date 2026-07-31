@@ -1,0 +1,42 @@
+{
+  "command": ".\\03_manuscript\\_build\\code\\scripts\\train.py --output-dir .\\03_manuscript\\_build\\code\\results\\training_full\\layers4\\seed_20260710 --seed 20260710 --train-examples 5000 --validation-examples 1000 --length 256 --kernel-length 96 --layers 4 --epochs 15 --batch-size 64 --threads 8 --learning-rate 0.003 --patience 5",
+  "arguments": {
+    "output_dir": "03_manuscript\\_build\\code\\results\\training_full\\layers4\\seed_20260710",
+    "seed": 20260710,
+    "train_examples": 5000,
+    "validation_examples": 1000,
+    "length": 256,
+    "kernel_length": 96,
+    "layers": 4,
+    "epochs": 15,
+    "batch_size": 64,
+    "learning_rate": 0.003,
+    "patience": 5,
+    "threads": 8
+  },
+  "synthetic_config": {
+    "length": 256,
+    "kernel_length": 96,
+    "mean_events": 0.6,
+    "empty_probability": 0.12,
+    "noise_sigma_scaled": 0.06,
+    "signal_scale_adc": 200.0,
+    "energy_keV_per_adc": 0.089,
+    "kappa_mean": 3.2,
+    "kappa_std": 0.3,
+    "beta_mean": 0.12,
+    "beta_std": 0.02,
+    "max_events": 2,
+    "edge_guard": 8,
+    "right_guard": 0,
+    "minimum_spacing": 96
+  },
+  "training_seconds": 63.61966769999708,
+  "best_validation_loss": 0.605351006379351,
+  "epochs_completed": 15,
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.2.6",
+  "torch": "2.10.0+cpu",
+  "torch_threads": 8
+}

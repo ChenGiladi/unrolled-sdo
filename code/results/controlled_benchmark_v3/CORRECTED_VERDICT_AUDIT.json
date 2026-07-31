@@ -1,0 +1,141 @@
+{
+  "audit_defect": "The original analyzer used a substring test for the required warm-up; because `none` contains the letters `one`, it incorrectly marked the nonconforming run as protocol-conformant. The run also lacked enforced or recorded one-thread control.",
+  "corrective_timing_status": "PASS",
+  "frozen_evidence_unchanged": true,
+  "gates": {
+    "gate_1_macro_f1": {
+      "bootstrap_lower": 0.1824154611032694,
+      "difference": 0.19757937096628686,
+      "minimum_difference": 0.1,
+      "pass": true,
+      "status": "PASS"
+    },
+    "gate_2_regime_f1_and_pile_recall": {
+      "checks": {
+        "noise_f1_at_least_0.78": true,
+        "nominal_f1_at_least_0.88": false,
+        "pile_up_f1_at_least_0.38": true,
+        "pile_up_recall_at_least_0.30": true,
+        "shape_f1_at_least_0.82": true
+      },
+      "pass": false,
+      "status": "FAIL"
+    },
+    "gate_3_calibrated_rate_head": {
+      "checks": {
+        "noise": true,
+        "nominal": true,
+        "pile_up": true,
+        "shape_mismatch": true
+      },
+      "errors_percent": {
+        "noise": 2.9933220436283454,
+        "nominal": 0.9611105530284872,
+        "pile_up": 0.633560852342364,
+        "shape_mismatch": 2.5222138123532054
+      },
+      "pass": true,
+      "status": "PASS"
+    },
+    "gate_4_controlled_inference_speed": {
+      "classical_over_unrolled_ratio": 136.3885091210035,
+      "evidence": "post-confirmation corrective timing under the frozen corrective protocol",
+      "minimum_ratio": 20.0,
+      "original_timing_evidence_valid": false,
+      "pass": true,
+      "status": "PASS"
+    },
+    "gate_5_deployment_throughput": {
+      "evidence": {
+        "aggregate_throughput_samples_per_second": 1177884.534688199,
+        "hash_checks_pass": true,
+        "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\deployment_timing\\deployment_timing_seed_9680000000.json",
+        "peak_python_traced_bytes": 72533644.0,
+        "provided": true,
+        "report_status": "PASS",
+        "sha256": "cb5da8ecdc51d7b5939c3691926015329e6981d7c7a4b233ea58a7db812579e3",
+        "slowest_trace_throughput_samples_per_second": 1087173.4837517573
+      },
+      "pass": true,
+      "status": "PASS"
+    },
+    "gate_6_integrity_and_frozen_evidence": {
+      "checks": {
+        "artifact_manifest": true,
+        "memory_evidence_recorded": true,
+        "nominal_validation_thresholds_frozen": true,
+        "original_short_trace_timing_contract": false,
+        "paired_finite_trace_rows": true,
+        "protocol_conformance": false,
+        "recorded_and_frozen_source_hashes": true,
+        "saved_inputs_and_predictions": true
+      },
+      "pass": false,
+      "protocol_issues": [
+        "the frozen run recorded no warm-up although one was required",
+        "one-thread execution was neither enforced nor recorded for the frozen run",
+        "the analyzer's substring test treated `none` as satisfying the required `one` warm-up"
+      ],
+      "status": "FAIL"
+    }
+  },
+  "gates_passed": 4,
+  "gates_total": 6,
+  "original_reported_verdict": {
+    "gate_4": {
+      "classical_over_unrolled_ratio": 137.9847155902381,
+      "minimum_ratio": 20.0,
+      "pass": true,
+      "status": "PASS"
+    },
+    "gate_6": {
+      "checks": {
+        "artifact_manifest": true,
+        "memory_evidence_recorded": true,
+        "nominal_validation_thresholds_frozen": true,
+        "paired_finite_trace_rows": true,
+        "protocol_conformance": true,
+        "recorded_and_frozen_source_hashes": true,
+        "saved_inputs_and_predictions": true
+      },
+      "pass": true,
+      "protocol_issues": [],
+      "status": "PASS"
+    },
+    "overall_verdict": "FAIL"
+  },
+  "overall_status": "FAIL",
+  "protocol_issues": [
+    "the frozen run recorded no warm-up although one was required",
+    "one-thread execution was neither enforced nor recorded for the frozen run",
+    "the analyzer's substring test treated `none` as satisfying the required `one` warm-up"
+  ],
+  "schema_version": "corrected_v3_verdict_audit_v1.0",
+  "sources": {
+    "audit_builder": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\scripts\\build_corrected_v3_audit.py",
+      "sha256": "10b1db0c88815c3217601bcc338464c481b9e924f3e6afa0961ded5be6d82262"
+    },
+    "corrective_protocol": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\CORRECTIVE_TIMING_PROTOCOL.md",
+      "sha256": "1f75f5753e8eb667df7a0fb0ffb6e8960f089ae38cdd273bd53f2742d7b82c7d"
+    },
+    "corrective_timing": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\corrective_timing\\corrective_timing_v1.json",
+      "sha256": "59a38e3cfd2fa0213e8e6e7aaf76b251b710a6ec6fbec63f6cbafa4094c5cad1"
+    },
+    "original_analysis": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\confirmation_seed_9680000000\\analysis\\controlled_benchmark_v3_analysis.json",
+      "sha256": "0a00670cf6df5469ceb4bd6b1bba1e3a7508571cd6e5db9171a5c6273ef92df5"
+    },
+    "original_analyzer": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\scripts\\analyze_controlled_benchmark_v2.py",
+      "sha256": "55a8e017a32e5fdd3437fdf9284c57b36f2988f248495f9c755bbbbb0ad9ec4f"
+    },
+    "original_run_metadata": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\controlled_benchmark_v3\\confirmation_seed_9680000000\\run_metadata.json",
+      "sha256": "93233346995d0f682af70cfc306e24370bf75e441052b289081e2749fcb486be"
+    }
+  },
+  "timing_boundary": "classical fit_hybrid core after adapter setup versus Unrolled infer_numpy core; this preserves the original method-specific core boundary and is favorable to classical SDO"
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 2,
+  "description": "Releasable canonical synthetic confirmation runs for the sparse-code readout revision",
+  "synthetic_runs": [
+    {
+      "id": "primary_alpha_control",
+      "model_json": "results/training_full/layers4/seed_20260710/sdo_unroll_parameters.json",
+      "model_sha256": "e2e78ba288ec72b6521fe0a362a10910996a5c203cadfa939ea3310940cc574b",
+      "evaluation_dir": "results/evaluation_confirmation_9170000000/primary_alpha_control",
+      "run_metadata_sha256": "b22e9e024c2332d5a571652cc1c64cd8a67bad57db22c32d1ff56e1733ba82b4",
+      "artifact_manifest_sha256": "bc0b858a820969a6a26667548b52c2c836e12fca2dcda978012853f4d6fa8578",
+      "score_mode": "alpha",
+      "validation_traces_per_regime": 256,
+      "test_traces_per_regime": 1024
+    },
+    {
+      "id": "primary_code_candidate",
+      "model_json": "results/training_full/layers4/seed_20260710/sdo_unroll_parameters.json",
+      "model_sha256": "e2e78ba288ec72b6521fe0a362a10910996a5c203cadfa939ea3310940cc574b",
+      "evaluation_dir": "results/evaluation_confirmation_9170000000/primary_code_candidate",
+      "run_metadata_sha256": "9daea428aa614530a60dbb03d6828bf8e52e87f930d724bbf06b1973300bc806",
+      "artifact_manifest_sha256": "449e463d7217d4de8af368917c0ac2e7eace086b93834651b49204429eb1fd47",
+      "score_mode": "code",
+      "validation_traces_per_regime": 256,
+      "test_traces_per_regime": 1024
+    },
+    {
+      "id": "seed_20260711_code",
+      "model_json": "results/training_full/layers4/seed_20260711/sdo_unroll_parameters.json",
+      "model_sha256": "ccb1ac568ec308b85abbddbf0f03aedea6e1d0b6ebb7b28fb180d5c8f17ecc8f",
+      "evaluation_dir": "results/evaluation_confirmation_9170000000/seed_20260711_code",
+      "run_metadata_sha256": "d30ad7255341780d03c68b1d5210965940171ab7cfb6c3ad4e2887a7b438284b",
+      "artifact_manifest_sha256": "378b94b26ed86d2745020256234857a369a9e102d142f8c359618dd3d62e3a94",
+      "score_mode": "code",
+      "validation_traces_per_regime": 256,
+      "test_traces_per_regime": 1024
+    },
+    {
+      "id": "seed_20260712_code",
+      "model_json": "results/training_full/layers4/seed_20260712/sdo_unroll_parameters.json",
+      "model_sha256": "a6f9bf225340933f26e8780b48930325dd08da519c3df544ed5b6fb1d3462368",
+      "evaluation_dir": "results/evaluation_confirmation_9170000000/seed_20260712_code",
+      "run_metadata_sha256": "504d339eabfe301af5dc5f0e0a749c898b2f3007a2c81e4ef9f48460029e9bd8",
+      "artifact_manifest_sha256": "725cc3fe0273c947623e29d6b0126e48071c50310a63afcbf9fe43a806f187cf",
+      "score_mode": "code",
+      "validation_traces_per_regime": 256,
+      "test_traces_per_regime": 1024
+    }
+  ]
+}

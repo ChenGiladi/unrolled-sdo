@@ -1,0 +1,278 @@
+{
+  "code_root": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code",
+  "command": [
+    "C:\\Users\\admin\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.13_qbz5n2kfra8p0\\python.exe",
+    "scripts/evaluate.py",
+    "--model-json",
+    "results/training_full/layers4/seed_20260710/sdo_unroll_parameters.json",
+    "--output-dir",
+    "../tmp/confirmation_9170000000/primary_code_candidate",
+    "--seed",
+    "9170000000",
+    "--validation-per-regime",
+    "256",
+    "--test-per-regime",
+    "1024",
+    "--length",
+    "256",
+    "--threshold-grid-size",
+    "96",
+    "--ista-iterations",
+    "80",
+    "--runtime-repeats",
+    "3",
+    "--threshold-selection-regimes",
+    "nominal",
+    "--full-sdo-score",
+    "code"
+  ],
+  "cs137": null,
+  "effective_arguments": {
+    "cs137_data_dir": null,
+    "energy_kev_per_adc": 0.089,
+    "full_sdo_score": "code",
+    "ista_iterations": 80,
+    "ista_lambda_factor": 1.0,
+    "ista_step_safety": 0.98,
+    "length": 256,
+    "minimum_distance": 5,
+    "model_json": "results\\training_full\\layers4\\seed_20260710\\sdo_unroll_parameters.json",
+    "output_dir": "..\\tmp\\confirmation_9170000000\\primary_code_candidate",
+    "runtime_repeats": 3,
+    "sample_rate_hz": 1000000.0,
+    "seed": 9170000000,
+    "signal_scale_adc": 200.0,
+    "smoke": false,
+    "test_per_regime": 1024,
+    "threshold_grid_size": 96,
+    "threshold_selection_regimes": [
+      "nominal"
+    ],
+    "tolerance": 5,
+    "validation_only": false,
+    "validation_per_regime": 256
+  },
+  "effective_settings": {
+    "energy_kev_per_adc": 0.089,
+    "ista_iterations": 80,
+    "length": 256,
+    "runtime_repeats": 3,
+    "signal_scale_adc": 200.0,
+    "smoke": false,
+    "test_per_regime": 1024,
+    "threshold_grid_size": 96,
+    "validation_per_regime": 256
+  },
+  "environment": {
+    "logical_cpu_count": 16,
+    "numpy": "2.2.6",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 167 Stepping 1, GenuineIntel",
+    "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+    "scipy": "1.16.3",
+    "thread_environment": {
+      "MKL_NUM_THREADS": null,
+      "NUMEXPR_NUM_THREADS": null,
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null
+    }
+  },
+  "metrics": {
+    "energy_conversion": "coefficient * signal_scale_adc * energy_keV_per_adc * sum(final per-trace L2-normalised kernel)",
+    "energy_error_population": "temporally matched events only",
+    "energy_recall_bands_kev": [
+      "<200",
+      "200--900",
+      ">900"
+    ],
+    "event_coefficient": "sum of the detected peak's contiguous positive code component, bounded by neighbor midpoints and one kernel length; single-sample sparse codes are unchanged",
+    "event_matching": "maximum-cardinality one-to-one matching",
+    "minimum_detection_distance_samples": 5,
+    "rate_error": "absolute pooled count-rate error divided by pooled true count rate",
+    "raw_output_nmse": "unthresholded method-output reconstruction SSE / signal energy",
+    "reconstruction_nmse": "thresholded event-code reconstruction SSE / signal energy",
+    "tolerance_samples": 5
+  },
+  "model": {
+    "adjacent_training_metadata": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\training_full\\layers4\\seed_20260710\\run_metadata.json",
+    "adjacent_training_metadata_sha256": "1037314b471d779eab6b13237fa2ddc5e144dd60dee48e21c778d8af019f730b",
+    "format_version": 1,
+    "kernel_length": 96,
+    "model": "FullSDOUnroll",
+    "n_layers": 4,
+    "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\results\\training_full\\layers4\\seed_20260710\\sdo_unroll_parameters.json",
+    "sha256": "e2e78ba288ec72b6521fe0a362a10910996a5c203cadfa939ea3310940cc574b",
+    "variant": "alpha_energy_poisson"
+  },
+  "path_convention": "defaults are anchored to code_root; user-supplied relative paths are resolved against the invoking process working directory",
+  "requested_arguments": {
+    "cs137_data_dir": null,
+    "energy_kev_per_adc": null,
+    "full_sdo_score": "code",
+    "ista_iterations": 80,
+    "ista_lambda_factor": 1.0,
+    "ista_step_safety": 0.98,
+    "length": 256,
+    "minimum_distance": 5,
+    "model_json": "results\\training_full\\layers4\\seed_20260710\\sdo_unroll_parameters.json",
+    "output_dir": "..\\tmp\\confirmation_9170000000\\primary_code_candidate",
+    "runtime_repeats": 3,
+    "sample_rate_hz": 1000000.0,
+    "seed": 9170000000,
+    "signal_scale_adc": null,
+    "smoke": false,
+    "test_per_regime": 1024,
+    "threshold_grid_size": 96,
+    "threshold_selection_regimes": [
+      "nominal"
+    ],
+    "tolerance": 5,
+    "validation_only": false,
+    "validation_per_regime": 256
+  },
+  "result_policy": "all reported numbers are computed from saved predictions; none are hand-entered",
+  "runtime_seconds_total": 86.59713150002062,
+  "source_code": {
+    "baselines": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\baselines.py",
+      "sha256": "b22d33912ffd7b0d7e0d04d8259941edce44947a9f2ba9d32fae68377aae9b36"
+    },
+    "data_generator": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\data.py",
+      "sha256": "67aabf26166e2ed79d50afece28dc1b167293e1580a60ac34166b7db179416c5"
+    },
+    "evaluate": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\scripts\\evaluate.py",
+      "sha256": "634a7c0faeb98c6176b974c522ffec1c1d0029c07480b8c04a811f3a963f4835"
+    },
+    "metrics": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\metrics.py",
+      "sha256": "d6215e49262bf6ff8ad19dfd470b15c098ff875427db688ddb5cb4f38da5524a"
+    },
+    "model_definition": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\model.py",
+      "sha256": "b7739e121dac059268f7a3d329f209dbf316f554d80b28fe90228b502cd0117c"
+    },
+    "numpy_inference": {
+      "path": "L:\\work\\SCE\\Research\\RD\\SCE_Unrolling_for_spectroscopy\\03_manuscript\\code\\sdo_unroll\\inference.py",
+      "sha256": "1877bd2e7284d0abec575440a9e64783bb6e50595a87ca3b2bceefea8b44b41a"
+    }
+  },
+  "synthetic": {
+    "generator": "sdo_unroll.data.simulate_example",
+    "nominal_source": "adjacent training run_metadata.json synthetic_config",
+    "regime_configs": {
+      "noise": {
+        "beta_mean": 0.12,
+        "beta_std": 0.02,
+        "edge_guard": 8,
+        "empty_probability": 0.12,
+        "energy_keV_per_adc": 0.089,
+        "kappa_mean": 3.2,
+        "kappa_std": 0.3,
+        "kernel_length": 96,
+        "length": 256,
+        "max_events": 2,
+        "mean_events": 0.6,
+        "minimum_spacing": 96,
+        "noise_sigma_scaled": 0.15,
+        "right_guard": 0,
+        "signal_scale_adc": 200.0
+      },
+      "nominal": {
+        "beta_mean": 0.12,
+        "beta_std": 0.02,
+        "edge_guard": 8,
+        "empty_probability": 0.12,
+        "energy_keV_per_adc": 0.089,
+        "kappa_mean": 3.2,
+        "kappa_std": 0.3,
+        "kernel_length": 96,
+        "length": 256,
+        "max_events": 2,
+        "mean_events": 0.6,
+        "minimum_spacing": 96,
+        "noise_sigma_scaled": 0.06,
+        "right_guard": 0,
+        "signal_scale_adc": 200.0
+      },
+      "pile_up": {
+        "beta_mean": 0.12,
+        "beta_std": 0.02,
+        "edge_guard": 8,
+        "empty_probability": 0.02,
+        "energy_keV_per_adc": 0.089,
+        "kappa_mean": 3.2,
+        "kappa_std": 0.3,
+        "kernel_length": 96,
+        "length": 256,
+        "max_events": 10,
+        "mean_events": 5.0,
+        "minimum_spacing": 1,
+        "noise_sigma_scaled": 0.06,
+        "right_guard": 0,
+        "signal_scale_adc": 200.0
+      },
+      "shape_mismatch": {
+        "beta_mean": 0.16,
+        "beta_std": 0.012,
+        "edge_guard": 8,
+        "empty_probability": 0.12,
+        "energy_keV_per_adc": 0.089,
+        "kappa_mean": 4.4,
+        "kappa_std": 0.22,
+        "kernel_length": 96,
+        "length": 256,
+        "max_events": 2,
+        "mean_events": 0.6,
+        "minimum_spacing": 96,
+        "noise_sigma_scaled": 0.06,
+        "right_guard": 0,
+        "signal_scale_adc": 200.0
+      }
+    },
+    "regime_order": [
+      "nominal",
+      "noise",
+      "shape_mismatch",
+      "pile_up"
+    ],
+    "split_policy": "validation and test use disjoint Generator instances and seed ranges; test generation occurs after threshold freezing",
+    "statistical_unit": "independently generated trace",
+    "test_seeds": {
+      "noise": 9170021009,
+      "nominal": 9170020000,
+      "pile_up": 9170023027,
+      "shape_mismatch": 9170022018
+    },
+    "validation_seeds": {
+      "noise": 9170011009,
+      "nominal": 9170010000,
+      "pile_up": 9170013027,
+      "shape_mismatch": 9170012018
+    }
+  },
+  "threshold_policy": {
+    "criterion": "micro-F1, then recall, then lower threshold",
+    "cs137_tuning": false,
+    "full_sdo_unroll_score": "nonnegative sparse coefficient alpha * energy",
+    "one_global_threshold_per_method": true,
+    "selected": {
+      "full_sdo_unroll": 0.26752940967083555,
+      "matched_filter": 0.24334815591286094,
+      "nonnegative_ista": 0.013268886048989651
+    },
+    "selection_data": [
+      "nominal"
+    ],
+    "test_tuning": false
+  },
+  "timing": {
+    "execution": "sequential, batch size one, NumPy/SciPy CPU",
+    "per_trace_statistic": "median wall-clock time via perf_counter_ns",
+    "scope": "inference only; excludes file I/O, event extraction, matching, and metrics",
+    "test_and_locked_repetitions": 3,
+    "validation_repetitions": 1,
+    "warmup": "one untimed call per method and signal length"
+  }
+}
