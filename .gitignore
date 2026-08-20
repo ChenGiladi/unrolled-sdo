@@ -7,3 +7,13 @@ build/
 dist/
 .DS_Store
 Thumbs.db
+
+# rerun outputs (reference copies are tracked as *.reference.json)
+experiments/**/metrics.json
+experiments/**/run.log
+experiments/**/exp20_repo_run.log
+experiments/**/block_sizing.json
+experiments/**/bootstrap_stability.json
+experiments/**/functional_check.json
+code/results/controlled_benchmark_v4/rerun*/
+code/reference_sdo/sdo.py

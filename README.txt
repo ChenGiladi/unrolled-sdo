@@ -1,75 +1,45 @@
-RELEASABLE_reproducibility_code.zip is a synthetic-only, fail-closed release
-candidate. Author licensing and repository approval are still required.
+Unrolled-SDO release notes (plain-text twin of README.md)
+==========================================================
 
-Archive layout:
-- code/: current new source, scripts, 34-test suite, requirements, exported
-  seven-layer model, frozen v3 controlled result/predictions/analysis, and
-  hash-bound long-trace deployment report;
-- data/: the explicit standalone synthetic allowlist, including v2 and v3
-  frozen benchmark inputs and the simulator-generated Cs-137 corpus; and
-- README.txt, VERIFICATION_REPORT.json, and SHA256SUMS.txt at archive root.
+Revision 2026-08-20: corrected-comparator release.
 
-The included Cs-137 trace is deterministic simulator output with simulator
-truth. It is not a measured acquisition, independent measured annotation, or
-natural event truth.
+WHAT CHANGED
+- Headline results now come from the revision-4 benchmark, in which the
+  classical SDO comparator scales its sparsity constant with its own noise
+  estimate: s = clip(30*(12/sigma_hat)^2, 1, 30). The earlier revision-3
+  fixed-sparsity headline (macro F1 0.7598 vs 0.5622) is superseded and
+  retained under code/results/controlled_benchmark_v3/ for provenance.
+- Added the revision-4 confirmation corpus (seed 9780000000) under
+  code/results/controlled_benchmark_v4/confirmation_seed_9780000000/.
+- Added experiments/ with the audited scripts EXP-14, EXP-16, EXP-17,
+  EXP-19, EXP-20 and their reference outputs (*.reference.json). Paths
+  resolve from the repository root; scripts run from a fresh clone.
+- Added scripts/controlled_benchmark_v4.py and refreshed figure scripts.
 
-The revision-3 result is an OVERALL FAIL (four of six gates passed): nominal
-Unrolled-SDO F1 was 0.87685 versus the frozen 0.88000 gate, and the original
-run violated its warm-up/thread timing contract. Four-regime
-macro-F1 was 0.7598 versus 0.5622 for classical SDO, with difference 0.1976
-and 95% paired-bootstrap CI [0.1824, 0.2127]. A separately frozen one-warm-up,
-five-repeat, one-thread corrective audit measured 136.39x higher method-core
-throughput; it establishes the speed gate but cannot repair the original
-integrity failure. Classical SDO remained better in severe pile-up (F1 0.6839
-versus 0.4407). Independent long-trace throughput was 1.1779 MSamples/s
-aggregate, and the slowest per-trace median was 1.0872 MSamples/s.
+KEY NUMBERS (revision 4, per-regime event F1, classical vs unrolled)
+  nominal        0.6888 vs 0.8714  (+0.1826)
+  elevated noise 0.6361 vs 0.7754  (+0.1393)
+  shape mismatch 0.8526 vs 0.8484  (-0.0043)
+  severe pile-up 0.6907 vs 0.4456  (-0.2451)
+  macro          0.7171 vs 0.7352  (+0.0181)
+Dictionary-mismatch sweep (EXP-20): fixed-dictionary untrained ISTA falls
+0.9492 -> 0.1603 detection AP; oracle-dictionary variant retains 0.8903;
+the unrolled estimator falls 0.9478 -> 0.1514 because its response
+refinement saturates (recovered kappa ~3.10 across true 2.60-6.20).
+Median forward latency: unrolled(7) 1.32 ms; ISTA 0.52 ms (3 it.),
+1.58 ms (15 it.).
 
-Run after extraction:
+CLASSICAL REFERENCE SOLVER
+The original reference SDO source is not redistributed. Co-authors place it
+at code/reference_sdo/sdo.py (see README_PLACEMENT.txt there); EXP-17 and
+all shipped results work without it.
 
-  cd code
-  python -m pytest -q -p no:cacheprovider
-  cd ..\data
-  python scripts\data_package.py verify --deep
-  python scripts\data_package.py verify-run-inputs ..\code\results\controlled_benchmark_v3\confirmation_seed_9680000000\inputs
+REPRODUCTION
+See README.md section "Reproducing the reported numbers" for the exact
+commands (benchmark ~11 min; EXP-20 ~8 min; EXP-19 ~30 min; 34 unit tests).
 
-Expected results are 34 passing tests, DATA_PACKAGE_VERIFICATION: PASS, and
-V3_RUN_INPUT_IDENTITY: PASS.
-Byte-exact --deep regeneration is scoped to the original Windows build
-environment; see the release revision note at the end of this file. SHA256SUMS.txt covers every other file entry.
-VERIFICATION_REPORT.json records the clean extraction, CRC/path/duplicate/hash
-scans, local analyzer confirmation, and exclusion scan used to build this ZIP.
-
-The historical reference-SDO source is deliberately excluded because no
-redistribution license has been verified. Consequently, a complete classical
-rerun is rights-gated. Supply the cleared source separately at
-code/reference_sdo/sdo.py only if authorized; its required SHA-256 is
-29de9f43bf37eab26bf677a8a1aa8fb5c1d465b4afc0848ec54500e9a13017c1.
-The frozen classical predictions, thresholds, timing records, per-trace rows,
-artifact manifest, and independent analysis remain included and checksum-
-auditable without redistributing that source.
-
-Excluded material includes all measured waveform arrays, measured-injection
-artifacts and measured-derived visuals, rights-gated legacy locked-evaluation
-predictions/derivatives, reference_sdo/, internal graphical abstracts and their
-provenance, obsolete prediction trees, caches, bytecode, temporary directories,
-and build products. Minimal older synthetic checkpoint/input fixtures are kept
-only because two current regression tests require them; they are not promoted
-as revision-3 evidence. The safe data release contains no measured arrays. A
-checksum proves identity, not redistribution permission.
-
-Release revision 2026-07-31
-
-- The superseded internal verifier (code/scripts/verify_packaged_artifacts.py)
-  was removed from this release. It validated an earlier, superseded evidence
-  chain whose run directories are intentionally not part of this archive, so
-  it could only fail here. results/CANONICAL_RUN_REGISTRY.json is retained
-  because a regression test reads it.
-- Platform scope for byte-exact checks: "data_package.py verify --deep"
-  regenerates the corpus and compares NPZ files byte-for-byte. Byte identity
-  holds on the original Windows build environment. On other platforms
-  (verified on Linux), every contained array regenerates with zero numerical
-  difference, but the NPZ container bytes can differ, so the byte-for-byte
-  step may report FAIL. "verify-run-inputs", SHA256SUMS.txt, and the 34-test
-  suite are platform-independent and remain the cross-platform acceptance
-  checks.
-- SHA256SUMS.txt and VERIFICATION_REPORT.json were updated for this revision.
+PAPERS
+- Journal manuscript in preparation for Radiation Measurements.
+- EUSIPCO 2027 submission: "Unrolled Sparse Double Optimization for
+  Time-Domain Gamma Spectroscopy: Regime-Level Gains and the Price of the
+  Dictionary" (Sepulcre, Giladi, Trigano).

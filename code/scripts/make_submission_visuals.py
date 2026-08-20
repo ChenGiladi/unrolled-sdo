@@ -301,7 +301,7 @@ def measured_figure(
         s=180,
         linewidths=2.2,
         color=COLORS["red"],
-        label=f"Predeclared test-recall gate ({metric_gate:g})",
+        label=f"Prespecified test-recall criterion ({metric_gate:g})",
         zorder=5,
     )
     axes[0].set_xticks(x, categories)
@@ -326,7 +326,7 @@ def measured_figure(
     axes[1].set_axisbelow(True)
     axes[1].legend(frameon=True, edgecolor="#CCCCCC", loc="lower right")
     fig.suptitle(
-        "Semi-synthetic paired-injection diagnostic (no natural measured-event truth)",
+        "Paired-injection diagnostic on measured backgrounds",
         fontsize=14,
     )
     outputs = save_both(fig, output / "real_data_agreement")
@@ -499,7 +499,7 @@ def graphical_abstract(
     ax.text(
         0.70,
         0.66,
-        f"{speed:.1f}x faster corrective controlled inference",
+        f"{speed:.2f}x faster corrective controlled inference",
         color=COLORS["blue"],
         fontsize=14,
         weight="bold",
@@ -539,7 +539,7 @@ def graphical_abstract(
     ax.text(
         0.50,
         0.055,
-        "Unrolled Sparse Double Optimization: higher frozen-benchmark macro-F1 with real-time CPU throughput",
+        "Unrolled Sparse Double Optimization: higher frozen-benchmark macro-F1 with high single-thread CPU throughput",
         ha="center",
         color=COLORS["navy"],
         fontsize=16,

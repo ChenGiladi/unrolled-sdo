@@ -1,86 +1,26 @@
 {
-  "analysis_verification": {
-    "corrected_audit_builder_recheck": "PASS_BYTE_IDENTICAL",
-    "corrected_audit_sha256": "faa573206f5a6ae13e624e605855506d54ede17c689bf231fca9701e3fdae0fc",
-    "corrective_timing_sha256": "59a38e3cfd2fa0213e8e6e7aaf76b251b710a6ec6fbec63f6cbafa4094c5cad1",
-    "original_analysis_sha256": "0a00670cf6df5469ceb4bd6b1bba1e3a7508571cd6e5db9171a5c6273ef92df5",
-    "original_analyzer_recheck": "PASS_BYTE_IDENTICAL"
-  },
-  "archive_invariants": {
-    "all_file_entries_sha256_covered": true,
-    "crc_scan": "PASS",
-    "duplicate_paths": 0,
-    "expected_file_entries": 164,
-    "posix_relative_paths": true,
-    "sha256sums_excludes_only_itself": true
-  },
-  "corrected_v3_verdict": {
-    "corrective_speed_ratio": 136.3885091210035,
-    "failed_gates": [
-      "nominal/regime gate",
-      "original protocol integrity gate"
-    ],
-    "gates_passed": 4,
-    "gates_total": 6,
-    "overall_status": "FAIL"
-  },
-  "data_deep_verification": {
-    "byte_identical_v3_npz_files": 8,
-    "manifest_files": 40,
-    "measured_arrays_included": false,
-    "regenerated_events": 859,
-    "regenerated_trace_samples": 10000000,
-    "status": "PASS",
-    "v3_short_traces": 3072
-  },
-  "exclusion_scan": {
-    "cache_bytecode_temp_build_paths": 0,
-    "graphical_abstract_material": 0,
-    "legacy_locked_evaluation_derivatives": 0,
-    "measured_injection_artifacts": 0,
-    "measured_waveforms": 0,
-    "reference_sdo_sources": 0,
-    "status": "PASS",
-    "violations": 0
-  },
-  "legacy_test_fixtures": {
-    "included": true,
-    "purpose": "minimal older synthetic checkpoint/input fixtures required by two current regression tests; not revision-3 evidence"
-  },
-  "revision_20260731": {
-    "changes": [
-      "removed superseded internal verifier code/scripts/verify_packaged_artifacts.py (validated a superseded evidence chain absent from this archive)",
-      "platform-scoped the byte-exact deep regeneration claim; Linux array-level regeneration verified with zero numerical difference (8/8 NPZ, worst relative diff 0.0)",
-      "regenerated SHA256SUMS.txt"
-    ],
-    "linux_numeric_regeneration": {
-      "byte_identical_containers": 0,
-      "npz_files": 8,
-      "v3_run_input_identity": "PASS",
-      "worst_relative_array_difference": 0.0
+  "release": "corrected-comparator release, revision 4",
+  "date": "2026-08-20",
+  "verified_on": "WSL2 Linux, Python 3.12, repo working tree at commit time",
+  "checks": {
+    "unit_tests": "34 passed / 34 (code/tests, pytest)",
+    "exp20_in_repo_reproduction": {
+      "command": "python experiments/EXP-20/exp20_dictionary_mismatch.py",
+      "result": "all non-timing fields byte-equal to experiments/EXP-20/metrics.reference.json",
+      "instrumented_forward_max_abs_deviation": 0.0,
+      "latency_medians_within_of_reference": "~1%",
+      "timing_fields_excluded_by_design": [
+        "wallclock_seconds",
+        "latency"
+      ]
     },
-    "rescans": {
-      "cache_or_bytecode_entries": 0,
-      "duplicate_case_insensitive_names": 0,
-      "graphical_abstract_entries": 0,
-      "measured_data_entries": 0,
-      "unsafe_paths": 0
-    }
+    "experiment_scripts": "EXP-14/16/17/19/20 compile (py_compile); absolute paths replaced by a repo-root resolver; no /mnt paths remain",
+    "v4_confirmation_corpus": "shipped complete under code/results/controlled_benchmark_v4/confirmation_seed_9780000000/ (evaluation summary, inputs, raw predictions, classical state, thresholds, run metadata)"
   },
-  "schema_version": "reproducibility_release_verification_v1.0",
-  "scope": "synthetic-only release candidate; author licensing/repository approval required",
-  "tests": {
-    "bytecode_disabled": true,
-    "cacheprovider_disabled": true,
-    "failed": 0,
-    "passed": 34,
-    "status": "PASS"
+  "policy": {
+    "reference_sdo_solver": "not redistributed pending rights; drop-in point code/reference_sdo/sdo.py (gitignored), see README_PLACEMENT.txt; EXP-17 and shipped results need no solver",
+    "measured_data": "excluded; all shipped data are synthetic simulator output"
   },
-  "v3_input_identity": {
-    "exact_scientific_arrays": 40,
-    "index_mapped_trace_rows": 3072,
-    "mapped_npz_pairs": 8,
-    "status": "PASS"
-  },
-  "verification_date": "2026-07-12"
+  "file_manifest": "SHA256SUMS.txt (tracked files, excludes itself)",
+  "checksummed_files": 224
 }

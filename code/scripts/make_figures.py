@@ -413,7 +413,7 @@ def plot_performance_by_regime(
                 s=145,
                 linewidths=2.0,
                 color="#A61B1B",
-                label="Predeclared Unrolled gate",
+                label="Prespecified criterion",
                 zorder=5,
             )
             for regime, value in zip(REGIME_ORDER, gate_values, strict=True):
@@ -428,7 +428,7 @@ def plot_performance_by_regime(
                     }
                 )
     handles, labels = axes[0].get_legend_handles_labels()
-    fig.suptitle("Frozen v3 comparison on independent synthetic test traces", fontsize=15, y=0.99)
+    fig.suptitle("Fixed-sparsity comparison on independent synthetic test traces", fontsize=15, y=0.99)
     fig.legend(handles, labels, frameon=True, framealpha=0.95, edgecolor="#CCCCCC", fontsize=11,
                loc="upper center", bbox_to_anchor=(0.5, 0.925), ncol=len(labels))
     fig.tight_layout(rect=(0.0, 0.0, 1.0, 0.86))
@@ -620,7 +620,7 @@ def plot_example_trace(
     for position in truth_positions:
         axes[0].axvline(position, color="#0B3C49", linestyle="--", linewidth=1.4, alpha=0.95)
     axes[0].set_ylabel("Scaled trace")
-    axes[0].set_title("First nonempty nominal v3 test trace in saved order")
+    axes[0].set_title("Representative nominal test trace")
     figure_data: list[dict[str, Any]] = [
         {"trace_id": trace_id, "trace_index": trace_index, "truth_events": int(counts[trace_index])}
     ]
