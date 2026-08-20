@@ -17,3 +17,4 @@ experiments/**/bootstrap_stability.json
 experiments/**/functional_check.json
 code/results/controlled_benchmark_v4/rerun*/
 code/reference_sdo/sdo.py
+experiments/**/*_repo_run.log
