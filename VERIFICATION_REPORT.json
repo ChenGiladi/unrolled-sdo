@@ -15,7 +15,17 @@
       ]
     },
     "experiment_scripts": "EXP-14/16/17/19/20 compile (py_compile); absolute paths replaced by a repo-root resolver; no /mnt paths remain",
-    "v4_confirmation_corpus": "shipped complete under code/results/controlled_benchmark_v4/confirmation_seed_9780000000/ (evaluation summary, inputs, raw predictions, classical state, thresholds, run metadata)"
+    "v4_confirmation_corpus": "shipped complete under code/results/controlled_benchmark_v4/confirmation_seed_9780000000/ (evaluation summary, inputs, raw predictions, classical state, thresholds, run metadata)",
+    "exp19_in_repo_reproduction": {
+      "command": "python experiments/EXP-19/exp19_terminal_confirmation.py",
+      "result": "all science fields byte-equal to experiments/EXP-19/metrics.reference.json (primary delta -0.005774, hierarchical-bootstrap LCB -0.009238, PASS)",
+      "timing_fields_excluded_by_design": [
+        "wallclock_seconds",
+        "latency",
+        "latency_reproduces",
+        "memory"
+      ]
+    }
   },
   "policy": {
     "reference_sdo_solver": "not redistributed pending rights; drop-in point code/reference_sdo/sdo.py (gitignored), see README_PLACEMENT.txt; EXP-17 and shipped results need no solver",
