@@ -43,6 +43,17 @@ alongside the fixed-dictionary solver (0.9478 to 0.1514) because its
 trace-global response refinement saturates near its initialization
 (recovered kappa ~= 3.10 across true 2.60-6.20).
 
+Where each method is stronger (the division of labour the EUSIPCO 2027 paper
+draws from these results): the unrolled estimator owns the regimes its training
+covered — nominal and elevated noise — and owns latency; the classical solver
+owns severe pile-up and response mismatch beyond the network's projection box
+Theta, where its Gamma refinement moves and the network's does not; the two tie
+under shape mismatch. On the same v4 test corpus the benchmark's common timer
+(method core only, input/output and matching excluded) gives a nominal-regime
+median of 170.4 ms per trace for classical SDO against 2.3 ms for the unrolled
+estimator (74x), from
+`code/results/controlled_benchmark_v4/confirmation_seed_9780000000/evaluation_summary.json`.
+
 Median per-trace forward latency (interleaved harness, one thread):
 unrolled 7-layer 1.32 ms; untrained ISTA 0.52 ms (3 iterations) and 1.58 ms
 (15 iterations).
