@@ -147,6 +147,15 @@ to the printed 4-decimal precision across platforms.
 The conference paper's LaTeX pulls every empirical number from these outputs
 through a generated macro file; no number is typed by hand.
 
+5. Conference-paper audit numbers (EUSIPCO 2027 paper: Table I bootstrap
+   intervals and the classical solver's refined-response statistics), from the
+   shipped v4 corpus, seconds each:
+
+   ```bash
+   python experiments/conference_audit/bootstrap_f1_ci.py
+   python experiments/conference_audit/classical_theta_stats.py
+   ```
+
 ## Rights and licensing
 
 All shipped data are synthetic simulator output (`data/*/metadata.json`
