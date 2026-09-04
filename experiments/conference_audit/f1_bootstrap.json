@@ -1,0 +1,89 @@
+{
+  "cells": {
+    "classical_sdo|noise": {
+      "ci95_hi": 0.6661079237930289,
+      "ci95_lo": 0.6104399202159809,
+      "f1_point": 0.6361323155216284,
+      "half_width": 0.027834001788523965,
+      "n_traces": 512
+    },
+    "classical_sdo|nominal": {
+      "ci95_hi": 0.71712299956486,
+      "ci95_lo": 0.6612018115128377,
+      "f1_point": 0.6887892376681615,
+      "half_width": 0.027960594026011143,
+      "n_traces": 512
+    },
+    "classical_sdo|pile_up": {
+      "ci95_hi": 0.7025943520930678,
+      "ci95_lo": 0.6776871628176109,
+      "f1_point": 0.6906632559839211,
+      "half_width": 0.012453594637728438,
+      "n_traces": 512
+    },
+    "classical_sdo|shape_mismatch": {
+      "ci95_hi": 0.8767130096135515,
+      "ci95_lo": 0.8266078831713418,
+      "f1_point": 0.8526315789473684,
+      "half_width": 0.02505256322110483,
+      "n_traces": 512
+    },
+    "full_sdo_unroll|noise": {
+      "ci95_hi": 0.8027335935630091,
+      "ci95_lo": 0.745935288387418,
+      "f1_point": 0.7754056362083689,
+      "half_width": 0.028399152587795573,
+      "n_traces": 512
+    },
+    "full_sdo_unroll|nominal": {
+      "ci95_hi": 0.8932986686340044,
+      "ci95_lo": 0.8494586831639416,
+      "f1_point": 0.8714153561517113,
+      "half_width": 0.021919992735031424,
+      "n_traces": 512
+    },
+    "full_sdo_unroll|pile_up": {
+      "ci95_hi": 0.46483318113040795,
+      "ci95_lo": 0.426598449025952,
+      "f1_point": 0.4456124314442413,
+      "half_width": 0.01911736605222797,
+      "n_traces": 512
+    },
+    "full_sdo_unroll|shape_mismatch": {
+      "ci95_hi": 0.873787758704541,
+      "ci95_lo": 0.821626795879642,
+      "f1_point": 0.8483685220729366,
+      "half_width": 0.026080481412449452,
+      "n_traces": 512
+    }
+  },
+  "max_half_width": 0.028399152587795573,
+  "paired_delta": {
+    "noise": {
+      "ci95_hi": 0.17114096708089643,
+      "ci95_lo": 0.1061660645978834,
+      "contains_zero": false,
+      "delta_point": 0.13927332068674048
+    },
+    "nominal": {
+      "ci95_hi": 0.21167627457828406,
+      "ci95_lo": 0.1538053463483632,
+      "contains_zero": false,
+      "delta_point": 0.18262611848354982
+    },
+    "pile_up": {
+      "ci95_hi": -0.22207045770279077,
+      "ci95_lo": -0.26794436079895795,
+      "contains_zero": false,
+      "delta_point": -0.2450508245396798
+    },
+    "shape_mismatch": {
+      "ci95_hi": 0.027817594024409312,
+      "ci95_lo": -0.03365071458794363,
+      "contains_zero": true,
+      "delta_point": -0.0042630568744318476
+    }
+  },
+  "resamples": 2000,
+  "seed": 20260904
+}

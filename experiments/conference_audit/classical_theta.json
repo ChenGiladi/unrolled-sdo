@@ -1,0 +1,46 @@
+{
+  "noise": {
+    "beta_max": 0.22000000000000003,
+    "beta_mean": 0.1155091743214873,
+    "beta_median": 0.12000000000000005,
+    "beta_min": 0.06,
+    "kappa_max": 5.5,
+    "kappa_mean": 3.305889022837326,
+    "kappa_median": 3.2000000000000006,
+    "kappa_min": 1.9261243868501996,
+    "n_traces": 512
+  },
+  "nominal": {
+    "beta_max": 0.22000000000000003,
+    "beta_mean": 0.1248174309771627,
+    "beta_median": 0.12000000000000005,
+    "beta_min": 0.06,
+    "kappa_max": 5.5,
+    "kappa_mean": 3.4030312049559712,
+    "kappa_median": 3.2000000000000006,
+    "kappa_min": 1.5,
+    "n_traces": 512
+  },
+  "pile_up": {
+    "beta_max": 0.22000000000000003,
+    "beta_mean": 0.12354995792345769,
+    "beta_median": 0.12167175544017168,
+    "beta_min": 0.06,
+    "kappa_max": 5.5,
+    "kappa_mean": 3.3592342744126857,
+    "kappa_median": 3.258226755722279,
+    "kappa_min": 1.5,
+    "n_traces": 512
+  },
+  "shape_mismatch": {
+    "beta_max": 0.22,
+    "beta_mean": 0.08935185720198677,
+    "beta_median": 0.06,
+    "beta_min": 0.06,
+    "kappa_max": 5.5,
+    "kappa_mean": 4.0428346207643955,
+    "kappa_median": 3.980928158196595,
+    "kappa_min": 1.5,
+    "n_traces": 512
+  }
+}
