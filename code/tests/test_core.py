@@ -221,23 +221,37 @@ def test_energy_stratified_recall_uses_disjoint_declared_bands() -> None:
     assert result["high_gt_900_keV"]["recall"] == 0.0
 
 
-def _assert_export_matches(actual: object, expected: object) -> None:
+def _assert_export_matches(actual: object, expected: object, *, field: str = "") -> None:
     if isinstance(expected, dict):
         assert isinstance(actual, dict)
         assert actual.keys() == expected.keys()
         for key in expected:
-            _assert_export_matches(actual[key], expected[key])
+            _assert_export_matches(actual[key], expected[key], field=key)
     elif isinstance(expected, list):
         np.testing.assert_allclose(
             np.asarray(actual, dtype=np.float64),
             np.asarray(expected, dtype=np.float64),
             atol=5e-8,
-            rtol=0.0,
+            # export_parameters recomputes the normalized Gamma kernel through
+            # float32 transcendental functions. CPU PyTorch builds can differ
+            # at ~1e-7 absolute (observed 9.69e-8 on Linux CI). This tolerance
+            # applies only to that derived kernel, never to learned parameters.
+            rtol=8 * np.finfo(np.float32).eps if field == "kernel" else 0.0,
         )
     elif isinstance(expected, float):
         assert np.isclose(float(actual), expected, atol=5e-8, rtol=0.0)
     else:
         assert actual == expected
+
+
+def test_export_tolerance_does_not_hide_changed_learned_parameters() -> None:
+    import pytest
+
+    _assert_export_matches({"kernel": [0.1000001]}, {"kernel": [0.1]})
+    with pytest.raises(AssertionError):
+        _assert_export_matches({"steps_alpha": [0.1000001]}, {"steps_alpha": [0.1]})
+    with pytest.raises(AssertionError):
+        _assert_export_matches({"kernel": [0.101]}, {"kernel": [0.1]})
 
 
 def test_packaged_checkpoints_roundtrip_and_numpy_equivalence() -> None:

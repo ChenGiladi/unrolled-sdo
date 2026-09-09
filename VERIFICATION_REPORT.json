@@ -13,9 +13,9 @@
   "command": "python reproduce.py --figures",
   "checks": {
     "unit_tests": {
-      "passed": 39,
+      "passed": 40,
       "failed": 0,
-      "environment": "existing WSL Python 3.12 scientific environment; PyTorch 2.9.1+cu128, CPU tests"
+      "environment": "clean WSL Python 3.12 venv, requirements-reproduce.txt plus PyTorch 2.9.1+cpu"
     },
     "frozen_evidence_and_learned_inference": [
       {
@@ -39,7 +39,14 @@
     "paired_bootstrap_and_classical_response_statistics": "exact JSON equality with reference values",
     "conference_figure": "PDF and two plotted-data CSVs regenerated from EXP-20 reference values",
     "windows_wrapper_plan": "PASS using bundled Windows Python 3.12",
-    "exp17_threshold_grid": "Rerun with clean environment: metrics.json exactly equals metrics.reference.json"
+    "exp17_threshold_grid": "Rerun with clean environment: metrics.json exactly equals metrics.reference.json",
+    "checkpoint_export_portability": {
+      "derived_kernel_rtol": 9.5367431640625e-07,
+      "derived_kernel_atol": 5e-08,
+      "learned_parameter_atol": 5e-08,
+      "learned_parameter_rtol": 0,
+      "scope": "Only the analytically recomputed float32 Gamma kernel receives relative tolerance; a regression test rejects changed learned parameters."
+    }
   },
   "not_rerun_in_this_audit": [
     "full classical solver benchmarks",
@@ -49,7 +56,7 @@
     "paper timing experiments"
   ],
   "prior_exp19_exp20_verification": "See VERIFICATION_REPORT_20260820.json; reference metrics and experiment computation source preserved.",
-  "ci": "GitHub Actions runs all 39 tests and the complete default inference/analysis/figure workflow on Linux and Windows; inspect the workflow result for the release commit.",
+  "ci": "GitHub Actions runs all 40 tests and the complete default inference/analysis/figure workflow on Linux and Windows; inspect the workflow result for the release commit.",
   "limitations": {
     "classical_solver": "Separate rights-gated source; exact hash and placement in code/reference_sdo/README_PLACEMENT.txt",
     "access": "Private repository; colleagues need an accepted invitation",
