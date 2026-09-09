@@ -1,18 +1,18 @@
-# Conference-paper audit scripts (EUSIPCO 2027)
+# ICASSP / EUSIPCO conference evidence
 
-Two read-only analyses of the shipped v4 corpus that back numbers printed in the
-conference paper. Both are deterministic and write a JSON file next to the script.
+Run `python reproduce.py --figures` from the repository root. This recomputes
+the paired F1 bootstrap, classical response statistics, and every numerical
+macro in the current ICASSP paper. It compares the generated values with
+`f1_bootstrap.json`, `classical_theta.json`, and `numbers.reference.tex`.
 
-- `bootstrap_f1_ci.py` — trace-level paired bootstrap of the Table I F1 cells
-  (2000 resamples, seed 20260904): per-cell 95% intervals and the paired ΔF1
-  intervals. Also asserts that the point P/R/F1 recomputed from
-  `predicted_events.csv` equal `evaluation_summary.json`.
-- `classical_theta_stats.py` — per-regime mean/median of the classical solver's
-  per-trace refined (κ, β) on the test split, from `trace_metrics.csv`.
+`make_conf_figures.py` regenerates the mismatch-sweep PDF and its two plotted
+data CSVs from EXP-20 reference results. `--with-recovered-shape` additionally
+renders the response-recovery figure used by the longer conference variant.
 
-Run from anywhere:
+All scripts write beneath `reproduction_runs/conference/` when invoked alone.
+The unified runner supplies a fresh output directory through `SDO_OUTPUT_DIR`.
+The frozen reference files are never used as output destinations.
 
-```bash
-python experiments/conference_audit/bootstrap_f1_ci.py
-python experiments/conference_audit/classical_theta_stats.py
-```
+`v4_run2_evaluation_summary.reference.json` retains the independent timing run
+used for the paper's timing range. Timing numbers are archival measurements;
+replotting or extracting them is not a new timing experiment.

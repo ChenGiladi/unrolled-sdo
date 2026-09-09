@@ -1,163 +1,177 @@
-# Unrolled-SDO — Physics-Constrained Unrolling of Sparse Double Optimization for Time-Domain Gamma Spectroscopy
+# Unrolled-SDO for time-domain gamma-ray spectroscopy
 
-Reproducibility code and synthetic data for the Unrolled-SDO study by
-Chen Giladi, Yann Sepulcre, and Tom Trigano:
+Research code, frozen model, and synthetic evidence for the study by Chen Giladi,
+Yann Sepulcre, and Tom Trigano. The current conference version is **Classical versus
+Unrolled Sparse Double Optimization for Time-Domain Gamma-Ray Spectroscopy**
+(ICASSP 2027 preparation; EUSIPCO version retained as a fallback). The journal
+manuscript studies how comparator specification affects the apparent advantage
+of an unrolled sparse solver.
 
-- the journal manuscript on comparator specification in unrolling benchmarks
-  (in preparation for *Radiation Measurements*), and
-- the EUSIPCO 2027 conference submission *"Unrolled Sparse Double Optimization
-  for Time-Domain Gamma Spectroscopy: Regime-Level Gains and the Price of the
-  Dictionary"* (Y. Sepulcre, C. Giladi, T. Trigano).
+The seven-layer estimator uses 32 exported continuous parameters and bounded
+trace-global Gamma-response updates in layers 1, 3, and 7. The released checkpoint
+is sufficient for CPU evaluation; no training or measured detector data are needed.
 
-Unrolled-SDO replaces the alternating solver of Sparse Double Optimization
-(SDO) with a seven-layer, physics-constrained estimator (32 exported
-continuous scalars; a bounded trace-global Gamma-response update in layers 1,
-3, and 7) that recovers event occurrences, energy proxies, a detector-response
-state, and a Poisson-derived rate state directly from digitized traces.
+## Start from a fresh clone
 
-## Headline results (revision-4 benchmark, noise-adaptive comparator)
-
-Classical SDO is evaluated with its sparsity constant scaled to its own
-noise estimate, `s = clip(30*(12/sigma)^2, 1, 30)`, which removes the
-regularization/data-term inconsistency that dominated earlier comparisons.
-Per-regime event F1 on the paired test set (512 traces per regime,
-Unrolled minus classical):
-
-| Regime          | Classical F1 | Unrolled F1 | Delta   |
-|-----------------|--------------|-------------|---------|
-| Nominal         | 0.6888       | 0.8714      | +0.1826 |
-| Elevated noise  | 0.6361       | 0.7754      | +0.1393 |
-| Shape mismatch  | 0.8526       | 0.8484      | -0.0043 |
-| Severe pile-up  | 0.6907       | 0.4456      | -0.2451 |
-| **Macro**       | **0.7171**   | **0.7352**  | **+0.0181** |
-
-The +0.0181 macro difference is the near-cancellation of two large wins, one
-tie, and one large loss; the severe pile-up deficit traces to the training
-mixture (moderate pile-up only) rather than to the architecture.
-
-Dictionary decomposition (EXP-20): perturbing the true detector response away
-from the fixed analytic template bank collapses a fixed-dictionary untrained
-ISTA from 0.9492 to 0.1603 detection average precision while an oracle
-variant given the true response retains 0.8903; the learned estimator falls
-alongside the fixed-dictionary solver (0.9478 to 0.1514) because its
-trace-global response refinement saturates near its initialization
-(recovered kappa ~= 3.10 across true 2.60-6.20).
-
-Where each method is stronger (the division of labour the EUSIPCO 2027 paper
-draws from these results): the unrolled estimator owns the regimes its training
-covered — nominal and elevated noise — and owns latency; the classical solver
-owns severe pile-up and response mismatch beyond the network's projection box
-Theta, where it degrades far less than the network; the two tie under shape
-mismatch. On the same v4 test corpus the benchmark's common timer (method core
-only, input/output and matching excluded) gives a nominal-regime median of about
-170 ms per trace for classical SDO (two independent runs agree to about 1%), two
-orders of magnitude above the unrolled estimator's 1.32 ms forward pass measured
-by the interleaved harness of EXP-20. The unrolled arm's own time under the
-common timer is not stable across runs (1.2-2.3 ms), so no ratio is quoted from
-it. Source:
-`code/results/controlled_benchmark_v4/confirmation_seed_9780000000/evaluation_summary.json`.
-
-Median per-trace forward latency (interleaved harness, one thread):
-unrolled 7-layer 1.32 ms; untrained ISTA 0.52 ms (3 iterations) and 1.58 ms
-(15 iterations).
-
-**History.** Earlier revision-3 results with a fixed sparsity constant
-(macro F1 0.7598 vs 0.5622) are superseded by the noise-adaptive comparator
-above; the revision-3 runs, their gate evidence, and the corrective timing
-audit are retained unchanged under `code/results/controlled_benchmark_v3/`
-for provenance.
-
-## Layout
-
-- `code/` — source (`sdo_unroll/`), benchmark and analysis scripts, 34-test
-  suite, the exported seven-layer model
-  (`code/results/controlled_benchmark_v2/model/unrolled_sdo_v2_parameters.json`),
-  and archived results including the revision-4 confirmation corpus
-  (`code/results/controlled_benchmark_v4/confirmation_seed_9780000000/`).
-- `data/` — standalone synthetic allowlist: frozen v2/v3 benchmark inputs and
-  a deterministic simulator-generated Cs-137 corpus (simulator truth only —
-  **not** a measured acquisition).
-- `experiments/` — the audited experiment scripts (EXP-14, EXP-16, EXP-17,
-  EXP-19, EXP-20) with reference outputs (`*.reference.json`). Each script
-  regenerates its data deterministically from seeds; paths resolve relative
-  to the repository root, so they run from a fresh clone.
-- `README.txt`, `VERIFICATION_REPORT.json`, `SHA256SUMS.txt` — release notes
-  and integrity records.
-
-Measured acquisitions, measured-derived artifacts, and the historical
-reference-SDO source are deliberately excluded pending redistribution rights.
-The classical-SDO arms therefore expect co-authors to drop the original
-solver at `code/reference_sdo/sdo.py` (see
-`code/reference_sdo/README_PLACEMENT.txt`); EXP-17 and all shipped results
-work without it.
-
-## Setup
+Use **Python 3.12**. Run all commands below from the repository root. This repository
+is private: each colleague needs an accepted GitHub collaborator invitation and
+their own GitHub authentication. No shared credentials are required.
 
 ```bash
-python -m venv .venv && . .venv/bin/activate      # Windows: .venv\Scripts\activate
-pip install -r code/requirements.txt              # or requirements-inference.txt (no torch)
-cd code && python -m pytest tests/ -q             # 34 tests, ~10 s
+git -c core.longpaths=true clone git@github.com:ChenGiladi/unrolled-sdo.git
+cd unrolled-sdo
+python -m venv .venv
 ```
 
-## Reproducing the reported numbers
+Activate on Linux/macOS with `source .venv/bin/activate`, or on Windows PowerShell
+with `.\.venv\Scripts\Activate.ps1`. On Windows, clone into a short path such as
+`C:\work` to avoid long-path limits. Then:
 
-Everything below is deterministic (seeded); expect float agreement to
-reference values at ~1e-9 or better on the same numpy/scipy generation, and
-to the printed 4-decimal precision across platforms.
+```bash
+python -m pip install -r code/requirements-reproduce.txt
+python verify_release.py
+python reproduce.py --figures
+```
 
-1. **Per-regime comparison table** (journal Table "adaptive recovery";
-   conference Table I), ~11 min:
+The NumPy/SciPy analysis environment has exact top-level pins. This is not a full
+transitive lock. The default workflow does not install or import PyTorch.
 
-   ```bash
-   cd code
-   python scripts/controlled_benchmark_v4.py \
-     --model-json results/controlled_benchmark_v2/model/unrolled_sdo_v2_parameters.json \
-     --output-dir results/controlled_benchmark_v4/rerun \
-     --seed 9780000000 --validation-per-regime 256 --test-per-regime 512 \
-     --length 256 --sample-rate-hz 1000000 --signal-scale-adc 200 \
-     --energy-kev-per-adc 0.089 --threshold-grid-size 96 \
-     --minimum-distance 1 --tolerance 5 --runtime-repeats 1
-   ```
+**Expected outcome:** `RELEASE_INTEGRITY: PASS` and `REPRODUCTION: PASS`. A new
+`reproduction_runs/<UTC timestamp>/` contains `verification.json`, per-trace
+learned checks, recomputed conference numbers and provenance, bootstrap intervals,
+response statistics, the mismatch-sweep PDF, and its plotted CSVs. Any mismatch
+produces a nonzero exit code. Frozen inputs/results are never output destinations.
 
-   Compare `rerun/evaluation_summary.json` with the shipped
-   `results/controlled_benchmark_v4/confirmation_seed_9780000000/evaluation_summary.json`.
+## What the default command reproduces
 
-2. **Dictionary-mismatch sweep** (conference Fig. 1, Fig. 2; journal
-   dictionary section), ~8 min:
+| Result | Inputs and computation | Scope |
+|---|---|---|
+| Main revision-4 table, peak separation 1 | `code/results/controlled_benchmark_v4/confirmation_seed_9780000000/` | All 16 validation/test method-regime cells recomputed from trace counts; all 3,072 learned traces rerun and event locations checked |
+| ICASSP peak-extraction control, separation 5 | `code/results/controlled_benchmark_v4/mindist5_seed_9780000000/` | Same checks on all 3,072 traces; thresholds remain those selected separately for this control |
+| Table I uncertainty | `experiments/conference_audit/bootstrap_f1_ci.py` | Paired trace bootstrap, 2,000 resamples, seed 20260904; eight test F1 cells and four paired differences |
+| Classical refined response | `experiments/conference_audit/classical_theta_stats.py` | Statistics recomputed from all 2,048 frozen classical test traces |
+| Current ICASSP numerical macros | `experiments/conference_audit/extract_numbers.py` | Every generated macro compared with `numbers.reference.tex` |
+| Mismatch-sweep figure | `experiments/conference_audit/make_conf_figures.py` | Regenerated from the EXP-20 reference measurements; this does not rerun EXP-20 |
 
-   ```bash
-   python experiments/EXP-20/exp20_dictionary_mismatch.py
-   diff <(python -m json.tool experiments/EXP-20/metrics.json) \
-        <(python -m json.tool experiments/EXP-20/metrics.reference.json)
-   ```
+The two controls use the same 3,072 underlying signals, with different peak
+separation and reselected validation thresholds. Thus 6,144 learned executions
+cover **3,072 unique signals**, not 6,144 independent examples. The default audits
+classical results from frozen evidence; it does not execute the historical solver.
 
-3. **Fresh-data untrained-vs-unrolled comparison** (macro AP 0.7375 vs
-   0.7433), ~30 min:
+Point precision/recall/F1 from stored counts must agree within `1e-12`. Recomputed
+learned codes are compared with float32 archives using `rtol=2e-6, atol=2e-7`, and
+predicted event locations and TP/FP/FN must match exactly. The per-trace deviations
+are recorded. A platform that fails these checks is not silently accepted. Timing
+and training are separate reproduction tasks; no timing equality is asserted.
 
-   ```bash
-   python experiments/EXP-19/exp19_terminal_confirmation.py
-   ```
+To run the complete unit suite as well, install CPU PyTorch separately:
 
-4. **Threshold-grid exactness analysis** over the shipped corpus:
+```bash
+python -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/cpu
+python reproduce.py --tests --figures
+```
 
-   ```bash
-   python experiments/EXP-17/exp17_all_arms_ctp1.py
-   ```
+The CPU wheel command supports the Linux/Windows validation environments. On
+macOS, install `torch==2.9.1` from the normal PyPI index. CI exercises the full
+test suite and default reproduction on Linux and Windows with Python 3.12.
 
-The conference paper's LaTeX pulls every empirical number from these outputs
-through a generated macro file; no number is typed by hand.
+Windows wrapper: `./code/run_reproduction.ps1 -Tests -Figures`. Preview without
+creating outputs: `python reproduce.py --plan`.
 
-5. Conference-paper audit numbers (EUSIPCO 2027 paper: Table I bootstrap
-   intervals and the classical solver's refined-response statistics), from the
-   shipped v4 corpus, seconds each:
+## Rerun the complete classical comparison
 
-   ```bash
-   python experiments/conference_audit/bootstrap_f1_ci.py
-   python experiments/conference_audit/classical_theta_stats.py
-   ```
+The historical classical-SDO implementation is separately supplied. See
+[`code/reference_sdo/README_PLACEMENT.txt`](code/reference_sdo/README_PLACEMENT.txt)
+for its exact identity and placement. The runner checks its SHA-256 before
+starting the expensive stages. It never substitutes another solver silently.
 
-## Rights and licensing
+```bash
+python reproduce.py --full-benchmarks --tests --figures
+```
 
-All shipped data are synthetic simulator output (`data/*/metadata.json`
-declares `is_measured_data: false`). New code is released under the terms in
-`code/LICENSE_NEW_CODE.txt`.
+This reruns both complete paired v4 comparisons in new directories, using seed
+9780000000, 256 validation and 512 test traces per regime, 256 samples per trace,
+96 threshold candidates, tolerance 5 samples, and minimum peak separations 1
+and 5 respectively. Every fresh precision/recall/F1 cell is compared with the
+corresponding reference to `5e-5` absolute tolerance. It uses one recorded core
+timing call per trace, matching the original v4 command. These timings are new
+machine-dependent observations, not replacements for the paper's timing evidence.
+Budget tens of minutes or more depending on CPU.
+
+The separate experimental scripts also resolve paths relative to the clone:
+
+```bash
+python experiments/EXP-17/exp17_all_arms_ctp1.py
+python experiments/EXP-19/exp19_terminal_confirmation.py
+python experiments/EXP-20/exp20_dictionary_mismatch.py
+```
+
+EXP-17 reanalyzes the frozen threshold grid without the classical solver. EXP-19
+regenerates the fresh-data comparison; EXP-20 regenerates the dictionary-mismatch
+sweep. Both require the original solver for their classical arm and can take
+tens of minutes. They write ignored `metrics.json` outputs beside their scripts;
+the `metrics.reference.json` files remain unchanged. Compare scientific fields
+separately from wall-clock, latency, and memory fields. The verification report
+states which of these experiments were rerun in this release audit.
+
+For retraining, use `code/scripts/train.py` with the full saved arguments in
+`code/results/controlled_benchmark_v2/model/training_run_metadata.json`; write
+into a new reproduction directory. The exported checkpoint also includes the
+post-training preparation performed by `code/scripts/prepare_v2_model.py`.
+Retraining and post-training calibration have not been rerun for this update;
+freshly trained weights are not promised to be byte-identical.
+
+## Results and interpretation
+
+Revision 4 uses the noise-adaptive classical sparsity rule
+`s = clip(30*(12/sigma_hat)^2, 1, 30)`. Test F1, 512 paired traces per regime:
+
+| Regime | Classical SDO | Unrolled SDO | Unrolled minus classical |
+|---|---:|---:|---:|
+| Nominal | 0.6888 | 0.8714 | +0.1826 |
+| Elevated noise | 0.6361 | 0.7754 | +0.1393 |
+| Shape mismatch | 0.8526 | 0.8484 | -0.0043 |
+| Severe pile-up | 0.6907 | 0.4456 | -0.2451 |
+| Macro | 0.7171 | 0.7352 | +0.0181 |
+
+The macro difference averages substantial regime-specific gains and losses.
+With minimum peak separation 5, consult the generated `Md*` macros and the
+control's evaluation summary; it is a distinct extraction-policy comparison.
+It must not be silently combined with the main table.
+
+EXP-20 shows strong sensitivity to dictionary mismatch: fixed-dictionary ISTA
+AP falls from 0.9492 to 0.1603, while the true-response oracle retains 0.8903;
+the learned estimator falls from 0.9478 to 0.1514. Its bounded response update
+does not establish robustness outside its supported response range. Regime
+results alone do not prove that the training mixture caused the pile-up deficit.
+
+Archived timings use different recorded timer boundaries. The v4 classical
+nominal core median is about 170 ms/trace; EXP-20's interleaved, one-thread
+learned forward median is 1.32 ms. Do not divide values from different harnesses
+to claim a controlled speedup. The learned v4 core median also varied across
+two runs (about 1.2–2.3 ms).
+
+Historical v3 evidence is preserved unchanged. Its confirmation failed overall:
+the nominal-F1 gate and original timing-integrity gate failed. The later v4
+comparison does not retroactively repair those gates. See
+`code/README_LEGACY_V3.md` for the historical interpretation.
+
+## Layout, integrity, and rights
+
+- `code/sdo_unroll/`, `code/scripts/`: model, simulator, metrics, training and evaluation.
+- `code/results/`: frozen model and synthetic evidence, including both v4 controls.
+- `data/`: the earlier standalone synthetic v2/v3 and simulator Cs-137 package.
+- `experiments/`: analysis scripts and reference measurements.
+- `SHA256SUMS.txt`, `RELEASE_MANIFEST.json`: explicit release file identities and roles.
+- `VERIFICATION_REPORT.json`: measured verification scope for this update.
+
+The root manifest is the current release inventory; older nested manifests
+describe their original historical packages. `.gitattributes` preserves file
+bytes across Git checkouts. Scientific artifacts may retain historical source
+path labels in metadata; all current executable entry points resolve local
+repository files and require no original workstation paths.
+
+New code retains the existing terms in `code/LICENSE_NEW_CODE.txt`. Measured
+acquisitions and measured-derived data are excluded. The historical solver has
+separate rights and is not covered by the new-code license. This update does not
+change repository visibility or grant new rights to third-party material.

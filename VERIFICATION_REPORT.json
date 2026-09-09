@@ -1,36 +1,59 @@
 {
-  "release": "corrected-comparator release, revision 4",
-  "date": "2026-08-20",
-  "verified_on": "WSL2 Linux, Python 3.12, repo working tree at commit time",
+  "release": "ICASSP evidence and portable reproducibility workflow",
+  "date": "2026-09-09",
+  "base_github_commit": "0f8df04432b079bfe513884f65d409fe82a1caf9",
+  "status": "PASS within the explicitly tested scope",
+  "environment": {
+    "python": "3.12.3 (main, Jun 19 2026, 12:46:00) [GCC 13.3.0]",
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "clean_environment": "Fresh Python 3.12 venv; installed only code/requirements-reproduce.txt; no torch or reference solver",
+  "command": "python reproduce.py --figures",
   "checks": {
-    "unit_tests": "34 passed / 34 (code/tests, pytest)",
-    "exp20_in_repo_reproduction": {
-      "command": "python experiments/EXP-20/exp20_dictionary_mismatch.py",
-      "result": "all non-timing fields byte-equal to experiments/EXP-20/metrics.reference.json",
-      "instrumented_forward_max_abs_deviation": 0.0,
-      "latency_medians_within_of_reference": "~1%",
-      "timing_fields_excluded_by_design": [
-        "wallclock_seconds",
-        "latency"
-      ]
+    "unit_tests": {
+      "passed": 39,
+      "failed": 0,
+      "environment": "existing WSL Python 3.12 scientific environment; PyTorch 2.9.1+cu128, CPU tests"
     },
-    "experiment_scripts": "EXP-14/16/17/19/20 compile (py_compile); absolute paths replaced by a repo-root resolver; no /mnt paths remain",
-    "v4_confirmation_corpus": "shipped complete under code/results/controlled_benchmark_v4/confirmation_seed_9780000000/ (evaluation summary, inputs, raw predictions, classical state, thresholds, run metadata)",
-    "exp19_in_repo_reproduction": {
-      "command": "python experiments/EXP-19/exp19_terminal_confirmation.py",
-      "result": "all science fields byte-equal to experiments/EXP-19/metrics.reference.json (primary delta -0.005774, hierarchical-bootstrap LCB -0.009238, PASS)",
-      "timing_fields_excluded_by_design": [
-        "wallclock_seconds",
-        "latency",
-        "latency_reproduces",
-        "memory"
-      ]
-    }
+    "frozen_evidence_and_learned_inference": [
+      {
+        "run": "confirmation_seed_9780000000",
+        "learned_executions": 3072,
+        "max_code_abs_difference": 4.754077682633806e-07,
+        "exact_event_locations_and_counts": true,
+        "aggregate_cells_recomputed": 16
+      },
+      {
+        "run": "mindist5_seed_9780000000",
+        "learned_executions": 3072,
+        "max_code_abs_difference": 4.754077682633806e-07,
+        "exact_event_locations_and_counts": true,
+        "aggregate_cells_recomputed": 16
+      }
+    ],
+    "unique_underlying_signals": 3072,
+    "learned_executions_total": 6144,
+    "conference_macros_matched": 201,
+    "paired_bootstrap_and_classical_response_statistics": "exact JSON equality with reference values",
+    "conference_figure": "PDF and two plotted-data CSVs regenerated from EXP-20 reference values",
+    "windows_wrapper_plan": "PASS using bundled Windows Python 3.12",
+    "exp17_threshold_grid": "Rerun with clean environment: metrics.json exactly equals metrics.reference.json"
   },
-  "policy": {
-    "reference_sdo_solver": "not redistributed pending rights; drop-in point code/reference_sdo/sdo.py (gitignored), see README_PLACEMENT.txt; EXP-17 and shipped results need no solver",
-    "measured_data": "excluded; all shipped data are synthetic simulator output"
+  "not_rerun_in_this_audit": [
+    "full classical solver benchmarks",
+    "EXP-19 fresh-data experiment",
+    "EXP-20 dictionary sweep",
+    "checkpoint training and post-training calibration",
+    "paper timing experiments"
+  ],
+  "prior_exp19_exp20_verification": "See VERIFICATION_REPORT_20260820.json; reference metrics and experiment computation source preserved.",
+  "ci": "GitHub Actions runs all 39 tests and the complete default inference/analysis/figure workflow on Linux and Windows; inspect the workflow result for the release commit.",
+  "limitations": {
+    "classical_solver": "Separate rights-gated source; exact hash and placement in code/reference_sdo/README_PLACEMENT.txt",
+    "access": "Private repository; colleagues need an accepted invitation",
+    "timings": "Historical timings are not expected to match another machine"
   },
-  "file_manifest": "SHA256SUMS.txt (tracked files, excludes itself)",
-  "checksummed_files": 224
+  "file_manifest": "SHA256SUMS.txt and RELEASE_MANIFEST.json"
 }

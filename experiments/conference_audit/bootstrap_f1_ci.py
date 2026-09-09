@@ -5,17 +5,19 @@ Inputs (read-only, audited): predicted_events.csv (per-prediction rows with matc
 and the test-split npz files (truth_count per trace). Per trace and method: TP = matched
 predictions, FP = false positives, FN = truth_count - TP. Traces are resampled with
 replacement (paired: the same trace draw for both methods), F1 recomputed per draw.
-Writes f1_bootstrap.json next to this script (EUSIPCO 2027 conference paper, Table I caption). Deterministic (fixed seed).
+Writes f1_bootstrap.json to the reproduction output directory (ICASSP / EUSIPCO 2027 Table I). Deterministic (fixed seed).
 Also asserts that the point P/R/F1 recomputed from the rows equal evaluation_summary.json.
 """
 from __future__ import annotations
-import csv, json
+import csv, json, os
 from collections import defaultdict
 from pathlib import Path
 import numpy as np
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent  # repository root (experiments/conference_audit/<script>)
+OUT = Path(os.environ.get("SDO_OUTPUT_DIR", ROOT / "reproduction_runs/conference"))
+OUT.mkdir(parents=True, exist_ok=True)
 V4 = ROOT / "code" / "results" / "controlled_benchmark_v4" / "confirmation_seed_9780000000"
 REGIMES = ["nominal", "noise", "shape_mismatch", "pile_up"]
 METHODS = ["classical_sdo", "full_sdo_unroll"]
@@ -61,6 +63,6 @@ for reg in REGIMES:
     out["paired_delta"][reg] = {"delta_point": out["cells"][f"full_sdo_unroll|{reg}"]["f1_point"] - out["cells"][f"classical_sdo|{reg}"]["f1_point"],
                                 "ci95_lo": float(lo), "ci95_hi": float(hi), "contains_zero": bool(lo < 0 < hi)}
 out["max_half_width"] = max(c["half_width"] for c in out["cells"].values())
-(HERE / "f1_bootstrap.json").write_text(json.dumps(out, indent=2, sort_keys=True) + "\n")
+(OUT / "f1_bootstrap.json").write_text(json.dumps(out, indent=2, sort_keys=True) + "\n")
 print("point values match evaluation_summary.json to 4 d.p.; max CI half-width", round(out["max_half_width"], 4))
 for reg in REGIMES: print(f"  {reg:15s} dF1 {out['paired_delta'][reg]['delta_point']:+.4f}  95% CI [{out['paired_delta'][reg]['ci95_lo']:+.4f}, {out['paired_delta'][reg]['ci95_hi']:+.4f}]  zero inside: {out['paired_delta'][reg]['contains_zero']}")

@@ -1,0 +1,1149 @@
+{
+  "base_github_commit": "0f8df04432b079bfe513884f65d409fe82a1caf9",
+  "date": "2026-09-09",
+  "policy": "Explicit reviewed release allowlist; hashes in SHA256SUMS.txt.",
+  "exclusions": [
+    "measured acquisitions and measured-derived artifacts",
+    "historical solver source pending rights clearance",
+    "private manuscript files",
+    "generated reproduction outputs and caches"
+  ],
+  "files": [
+    {
+      "path": ".gitattributes",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": ".github/workflows/reproduce.yml",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": ".gitignore",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "README.md",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "README.txt",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "VERIFICATION_REPORT.json",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "VERIFICATION_REPORT_20260820.json",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "code/LICENSE_NEW_CODE.txt",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "code/README.md",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "code/README_LEGACY_V3.md",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "code/pyproject.toml",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "code/reference_sdo/README_PLACEMENT.txt",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "code/requirements-inference.txt",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "code/requirements-lock.txt",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "code/requirements-reproduce.txt",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "code/requirements.txt",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "code/results/CANONICAL_RUN_REGISTRY.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v2/model/sdo_unroll_training_checkpoint.pt",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v2/model/training_history.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v2/model/training_run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v2/model/unrolled_sdo_v2_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/CONFIRMATION_RESULT_V3.md",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/CONTROLLED_BENCHMARK_PROTOCOL_V3.md",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/CORRECTED_VERDICT_AUDIT.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/CORRECTED_VERDICT_AUDIT.md",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/CORRECTIVE_TIMING_PROTOCOL.md",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/analysis/controlled_benchmark_v3_analysis.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/analysis/controlled_benchmark_v3_analysis.md",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/classical_state/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/classical_state/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/classical_state/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/classical_state/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/classical_state/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/classical_state/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/classical_state/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/classical_state/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_test_noise_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_test_nominal_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_test_pile_up_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_test_shape_mismatch_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_validation_noise_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_validation_nominal_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_validation_pile_up_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_validation_shape_mismatch_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/confirmation_seed_9680000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/corrective_timing/corrective_timing_v1.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v3/deployment_timing/deployment_timing_seed_9680000000.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/classical_sparsity_scale.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/classical_state/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/classical_state/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/classical_state/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/classical_state/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/classical_state/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/classical_state/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/classical_state/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/classical_state/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_test_noise_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_test_nominal_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_test_pile_up_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_validation_noise_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_validation_nominal_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_validation_pile_up_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/confirmation_seed_9780000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/classical_sparsity_scale.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/classical_state/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/classical_state/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/classical_state/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/classical_state/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/classical_state/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/classical_state/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/classical_state/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/classical_state/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_test_noise_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_test_nominal_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_test_pile_up_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_validation_noise_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_validation_nominal_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_validation_pile_up_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/evaluation_confirmation_9170000000/primary_code_candidate/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/evaluation_confirmation_9170000000/primary_code_candidate/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/evaluation_confirmation_9170000000/primary_code_candidate/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/evaluation_confirmation_9170000000/primary_code_candidate/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/evaluation_confirmation_9170000000/primary_code_candidate/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/evaluation_confirmation_9170000000/primary_code_candidate/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/evaluation_confirmation_9170000000/primary_code_candidate/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/evaluation_confirmation_9170000000/primary_code_candidate/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/evaluation_confirmation_9170000000/primary_code_candidate/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/CHECKPOINT_PROVENANCE.md",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/SOURCE_HASH_AUDIT_20260711.md",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/seed_20260710/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/seed_20260710/sdo_unroll.pt",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/seed_20260710/sdo_unroll_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/seed_20260710/training_history.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/seed_20260711/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/seed_20260711/sdo_unroll.pt",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/seed_20260711/sdo_unroll_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/seed_20260711/training_history.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/seed_20260712/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/seed_20260712/sdo_unroll.pt",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/seed_20260712/sdo_unroll_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/training_full/layers4/seed_20260712/training_history.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/run_reproduction.ps1",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/analyze_controlled_benchmark_v2.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/benchmark_deployment_v2.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/benchmark_numpy_inference.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/bootstrap_intervals.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/build_corrected_v3_audit.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/controlled_benchmark_v2.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/controlled_benchmark_v3.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/controlled_benchmark_v4.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/corrective_controlled_timing.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/evaluate.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/evaluate_measured_injection.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/evaluate_real.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/make_figures.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/make_submission_visuals.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/paired_confirmation.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/prepare_v2_model.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/summarize_seeds.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/train.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/scripts/verify_packaged_artifacts.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/sdo_unroll/__init__.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/sdo_unroll/baselines.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/sdo_unroll/classical_sdo.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/sdo_unroll/data.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/sdo_unroll/inference.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/sdo_unroll/metrics.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/sdo_unroll/model.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/sdo_unroll/physics.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/tests/test_analyze_controlled_benchmark_v2.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/tests/test_benchmark_deployment_v2.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/tests/test_controlled_benchmark_v2.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/tests/test_controlled_benchmark_v3.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/tests/test_core.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/tests/test_inference_dependency.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/tests/test_measured_injection.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "code/tests/test_reproduction_release.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "data/DATA_DICTIONARY.md",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/MANIFEST.json",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/README.md",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/RELEASE_ALLOWLIST.txt",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/RIGHTS_AND_RELEASE.md",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/SHA256SUMS.txt",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/PROVENANCE.md",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/README.md",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/benchmark_config.json",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/config.schema.json",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/frozen_inputs/INPUT_MANIFEST.json",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/frozen_inputs/deployment/synthetic_deployment_nominal.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/frozen_inputs/test/synthetic_test_elevated_noise.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/frozen_inputs/test/synthetic_test_nominal.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/frozen_inputs/test/synthetic_test_pile_up.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/frozen_inputs/test/synthetic_test_shape_mismatch.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/frozen_inputs/validation/synthetic_validation_elevated_noise.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/frozen_inputs/validation/synthetic_validation_nominal.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/frozen_inputs/validation/synthetic_validation_pile_up.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/frozen_inputs/validation/synthetic_validation_shape_mismatch.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/generate_inputs.py",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v2/input_schema.json",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/PROVENANCE.md",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/README.md",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/benchmark_config.json",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/config.schema.json",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/frozen_inputs/INPUT_MANIFEST.json",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/frozen_inputs/test/synthetic_test_elevated_noise.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/frozen_inputs/test/synthetic_test_nominal.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/frozen_inputs/test/synthetic_test_pile_up.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/frozen_inputs/test/synthetic_test_shape_mismatch.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/frozen_inputs/validation/synthetic_validation_elevated_noise.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/frozen_inputs/validation/synthetic_validation_nominal.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/frozen_inputs/validation/synthetic_validation_pile_up.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/frozen_inputs/validation/synthetic_validation_shape_mismatch.npz",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/controlled_benchmark_v3/input_schema.json",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/cs137/cs137_annotations_multiwindow.csv",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/cs137/cs137_annotations_segment.csv",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/cs137/cs137_trace_10s.npy",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/cs137/generate_surrogate.py",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/cs137/metadata.json",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "data/scripts/data_package.py",
+      "role": "synthetic_data_or_data_contract"
+    },
+    {
+      "path": "experiments/EXP-14/exp14_independent_replication.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-14/exp14b_diagnosis.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-16/exp16_depth_replication.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-16/exp16b_residual_addendum.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-17/exp17_all_arms_ctp1.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-17/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-19/block_sizing.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-19/exp19_terminal_confirmation.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-19/exp19a_block_sizing.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-19/exp19b_bootstrap_stability.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-19/exp19c_functional_check.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-19/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/exp20_dictionary_mismatch.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-20/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/conference_audit/README.md",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "experiments/conference_audit/bootstrap_f1_ci.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/conference_audit/classical_theta.json",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "experiments/conference_audit/classical_theta_stats.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/conference_audit/extract_numbers.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/conference_audit/f1_bootstrap.json",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "experiments/conference_audit/make_conf_figures.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/conference_audit/numbers.reference.tex",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/conference_audit/v4_run2_evaluation_summary.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "reproduce.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "verify_release.py",
+      "role": "software_or_tests"
+    }
+  ]
+}

@@ -1,14 +1,19 @@
-The classical-SDO arms load the original reference SDO implementation from
-this directory (sdo.py). That historical source is not redistributed in this
-repository pending rights clearance, so sdo.py is intentionally absent and
-gitignored.
+Classical-SDO source required for full solver reruns
+=====================================================
 
-Co-authors: place your copy of the original solver here as
+The default `python reproduce.py` needs no historical solver. Full paired
+benchmarks and EXP-19/EXP-20 require the byte-preserved source used by the paper.
 
-    code/reference_sdo/sdo.py
+Obtain the original sdo.py from a co-author with permission to share it, then
+place it at code/reference_sdo/sdo.py. Do not use a different implementation.
+The exact source SHA-256 recorded in both v4 run metadata files is:
 
-and every classical-SDO arm (controlled_benchmark_v4.py, EXP-19, EXP-20)
-runs. Without it, the learned and untrained arms still run, and all classical
-predictions and results are already shipped under
-code/results/controlled_benchmark_v4/confirmation_seed_9780000000/
-(EXP-17 analyzes those shipped predictions directly and needs no sdo.py).
+29de9f43bf37eab26bf677a8a1aa8fb5c1d465b4afc0848ec54500e9a13017c1
+
+The full-benchmarks runner verifies this identity before starting. Preserve
+the source's original bytes and line endings. Hash mismatch is an error.
+
+The historical source is excluded from Git pending redistribution clearance.
+It is not licensed by code/LICENSE_NEW_CODE.txt. No measured data are required
+for these synthetic benchmark calls. Do not run the solver's legacy main()
+workflow; use the shipped classical adapter through reproduce.py.
