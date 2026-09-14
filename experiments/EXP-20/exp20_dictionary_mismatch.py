@@ -76,8 +76,34 @@ ARMS = ("unrolled_k1", "unrolled_k7", "untrained_s3_fixed",
         "untrained_s15_fixed", "untrained_s3_oracle", "classical_adaptive")
 
 
+# Sweep direction in the (kappa, beta) plane through the nominal point. "line" is the frozen
+# protocol (both parameters move, peak time kappa/beta almost constant); "kappa" and "beta" move one
+# parameter at a time and change the pulse's time scale. Set from the command line in main().
+DIRECTION = "line"
+
+
 def kappa_beta(t):
+    if DIRECTION == "kappa":
+        return KAPPA0 + DKAPPA * t, BETA0
+    if DIRECTION == "beta":
+        return KAPPA0, BETA0 + DBETA * t
     return KAPPA0 + DKAPPA * t, BETA0 + DBETA * t
+
+
+def dictionary_correlation(klen, kappa, beta):
+    """Normalized correlation between the true pulse and (a) the fixed proximal kernel and
+    (b) the closest template of the nine-template analytic bank: a direction-free mismatch scalar."""
+    true = E14.gamma_kernel(klen, kappa, beta)
+    true = true / np.linalg.norm(true)
+    fixed = E14.gamma_kernel(klen, E14.KAPPA_FIXED, E14.BETA_FIXED)
+    fixed = fixed / np.linalg.norm(fixed)
+    best = 0.0
+    for k in E14.BANK_KAPPAS:
+        for b in E14.BANK_BETAS:
+            atom = E14.gamma_kernel(klen, k, b)
+            best = max(best, float(np.dot(true, atom / np.linalg.norm(atom))))
+    return float(np.dot(true, fixed)), best
+
 
 
 # ------------- forward pass that also returns the recovered (kappa, beta) -------------
@@ -204,6 +230,12 @@ def build_level_arms(params, t):
 
 # ---------------------------------- driver ----------------------------------
 def main():
+    global DIRECTION
+    import argparse
+    ap_ = argparse.ArgumentParser(description=__doc__)
+    ap_.add_argument("--direction", choices=("line", "kappa", "beta"), default="line",
+                     help="sweep direction; 'line' reproduces the frozen protocol and metrics.json")
+    DIRECTION = ap_.parse_args().direction
     sys.setrecursionlimit(10000)
     t0 = time.time()
     meta = json.loads((E16.CORPUS / "run_metadata.json").read_text())
@@ -353,7 +385,10 @@ def main():
         "experiment": "EXP-20",
         "status": "development-only, exploratory",
         "preregistration": "not_for_submission/internal_audit/exp20_preregistration.md",
-        "levels": {f"{t:+.1f}": {"kappa": kappa_beta(t)[0], "beta": kappa_beta(t)[1]}
+        "direction": DIRECTION,
+        "levels": {f"{t:+.1f}": {"kappa": kappa_beta(t)[0], "beta": kappa_beta(t)[1],
+                                 "corr_fixed_kernel": dictionary_correlation(kern_shipped.size, *kappa_beta(t))[0],
+                                 "corr_bank_best": dictionary_correlation(kern_shipped.size, *kappa_beta(t))[1]}
                    for t in LEVELS},
         "theta_box": {"kappa": [1.5, 5.5], "beta": [0.06, 0.22]},
         "bank_kappas": list(E14.BANK_KAPPAS), "bank_betas": list(E14.BANK_BETAS),
@@ -369,7 +404,8 @@ def main():
         "instrumented_forward_max_abs_deviation": dev,
         "wallclock_seconds": time.time() - t0,
     }
-    (HERE / "metrics.json").write_text(json.dumps(out, indent=2))
+    out_name = "metrics.json" if DIRECTION == "line" else f"metrics_{DIRECTION}.json"
+    (HERE / out_name).write_text(json.dumps(out, indent=2))
 
     print("\n" + "=" * 78)
     hdr = "arm".ljust(21) + "".join(f"{t:>+8.1f}" for t in LEVELS)

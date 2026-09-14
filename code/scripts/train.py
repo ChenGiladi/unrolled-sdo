@@ -48,11 +48,12 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--kernel-prior-weight", type=float, default=2e-3)
     parser.add_argument(
         "--training-regimes",
-        choices=("nominal", "mixed", "robust"),
+        choices=("nominal", "mixed", "robust", "extreme"),
         default="nominal",
         help=(
             "mixed adds moderate domain randomization; robust also includes "
-            "strong noise, broader shape transfer, and dense but not test-identical pile-up"
+            "strong noise, broader shape transfer, and dense but not test-identical pile-up; "
+            "extreme uses the four benchmark test conditions themselves (fresh draws, never the test traces)"
         ),
     )
     return parser.parse_args()
@@ -156,6 +157,27 @@ def make_training_dataset(
                 ),
             }
         )
+    if regimes == "extreme":
+        # The four test conditions of evaluate.regime_definitions, drawn afresh from this seed:
+        # the same stress settings as the benchmark, never the benchmark's own traces.
+        definitions = {
+            "nominal": config,
+            "elevated_noise": replace(config, noise_sigma_scaled=2.5 * config.noise_sigma_scaled),
+            "shape_mismatch": replace(
+                config,
+                kappa_mean=config.kappa_mean + 1.2,
+                kappa_std=0.22,
+                beta_mean=config.beta_mean + 0.04,
+                beta_std=0.012,
+            ),
+            "severe_pile_up": replace(
+                config,
+                mean_events=5.0,
+                empty_probability=0.02,
+                max_events=10,
+                minimum_spacing=1,
+            ),
+        }
     names = list(definitions)
     counts = [n_examples // len(names)] * len(names)
     for index in range(n_examples % len(names)):
