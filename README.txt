@@ -17,3 +17,7 @@ and audits frozen classical results. It does not retrain or rerun classical SDO.
   code/results/controlled_benchmark_v4/extreme_train_seed_9780000000/   its four-regime benchmark on the primary run's traces
   experiments/EXP-20/exp20_dictionary_mismatch.py --direction {line,kappa,beta}   two further sweep directions;
   experiments/EXP-20/metrics_{kappa,beta}.reference.json                 their reference results
+  experiments/EXP-20/exp20_dictionary_mismatch.py --params <deployment JSON> --tag <tag>   sweep with another checkpoint;
+  experiments/EXP-20/metrics_{line,kappa,beta}_extreme.reference.json   the three directions with the extreme-mixture checkpoint
+  code/results/{development_v2,controlled_benchmark_v4}/extreme_{sched40,radius1,radius0}_*   three training variants of that
+                                                                          checkpoint (40 epochs; suppression radius 1; radius 0)

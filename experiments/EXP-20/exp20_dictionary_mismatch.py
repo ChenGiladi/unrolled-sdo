@@ -235,7 +235,14 @@ def main():
     ap_ = argparse.ArgumentParser(description=__doc__)
     ap_.add_argument("--direction", choices=("line", "kappa", "beta"), default="line",
                      help="sweep direction; 'line' reproduces the frozen protocol and metrics.json")
-    DIRECTION = ap_.parse_args().direction
+    ap_.add_argument("--params", type=Path, default=None,
+                     help="alternative exported checkpoint (deployment JSON) for the two unrolled arms; default: the deployed model")
+    ap_.add_argument("--tag", default="",
+                     help="suffix for the output file when --params is used, e.g. 'extreme' -> metrics_<direction>_extreme.json")
+    _args = ap_.parse_args()
+    DIRECTION = _args.direction
+    if _args.params is not None:
+        E16.PARAMS_JSON = _args.params.resolve()
     sys.setrecursionlimit(10000)
     t0 = time.time()
     meta = json.loads((E16.CORPUS / "run_metadata.json").read_text())
@@ -405,6 +412,9 @@ def main():
         "wallclock_seconds": time.time() - t0,
     }
     out_name = "metrics.json" if DIRECTION == "line" else f"metrics_{DIRECTION}.json"
+    if _args.tag:   # tagged runs are always named by direction: metrics_<direction>_<tag>.json
+        out_name = f"metrics_{DIRECTION}_{_args.tag}.json"
+        out["checkpoint"] = str(E16.PARAMS_JSON)
     (HERE / out_name).write_text(json.dumps(out, indent=2))
 
     print("\n" + "=" * 78)
