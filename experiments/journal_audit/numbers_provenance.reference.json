@@ -9498,15 +9498,15 @@
     "source": "V4 evaluation_summary.json (run 1) / regeneration run 2"
   },
   "\\InjMatchedBelowPct": {
-    "json_path": "percent of matched test injections with a peak amplitude below the smallest missed one",
+    "json_path": "percent of matched test injections with a peak amplitude below the floored smallest missed one",
     "raw": 81.95488721804512,
     "rendered": "82",
     "source": "measured_injection_rev2 injection_truth.csv"
   },
   "\\InjMissedMinAdc": {
-    "json_path": "min injected_peak_amplitude_adc of missed test injections, rounded to 100 ADC",
+    "json_path": "min injected_peak_amplitude_adc of missed test injections, floored to 10 ADC",
     "raw": 2670.085990641521,
-    "rendered": "2\\,700",
+    "rendered": "2\\,670",
     "source": "measured_injection_rev2 injection_truth.csv"
   },
   "\\KappaInit": {
@@ -14608,6 +14608,18 @@
     "raw": null,
     "rendered": "1 & 0.0230 & 0.0244 & 0.8300 & 0.3231 & 0.1024 & 0.9812 \\\\ 2 & 0.0239 & 0.0241 & 0.9424 & 0.3248 & 0.1040 & 0.7672 \\\\ 3 & 0.0256 & 0.0235 & 1.0772 & 0.2664 & 0.1220 & 0.5636 \\\\ 4 & 0.0262 & 0.0229 & 1.1600 & 0.3111 & 0.1514 & 0.5643 \\\\ 5 & 0.0231 & 0.0228 & 1.1769 & 0.3768 & 0.2275 & 0.6146 \\\\ 6 & 0.0058 & 0.0340 & 1.1739 & 0.5466 & 0.2317 & 0.8760 \\\\ 7 & 0.0036 & 0.0396 & 1.1809 & 0.7978 & 0.0279 & 1.2217 \\\\",
     "source": "peratom_wiener_extreme_l7_seed_20260725/unrolled_sdo_peratom_refit_parameters.json"
+  },
+  "\\SwIstaBeta": {
+    "json_path": "proximal_kernel_fixed[1] (fixed ISTA response of the sweeps)",
+    "raw": 0.14,
+    "rendered": "0.14",
+    "source": "EXP-20 metrics.json"
+  },
+  "\\SwIstaKappa": {
+    "json_path": "proximal_kernel_fixed[0] (fixed ISTA response of the sweeps)",
+    "raw": 3.5,
+    "rendered": "3.5",
+    "source": "EXP-20 metrics.json"
   },
   "\\ThetaBetaHi": {
     "json_path": "theta_box.beta[1]",
