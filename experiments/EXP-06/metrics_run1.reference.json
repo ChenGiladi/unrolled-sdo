@@ -1,0 +1,75 @@
+{
+  "full_sdo_unroll": {
+    "arm": "full_sdo_unroll",
+    "method": "full_sdo_unroll",
+    "iterations": 80,
+    "median_ms": 1.1356835,
+    "mad_ms": 0.05926149999999997,
+    "n_traces": 256,
+    "repeats": 5,
+    "warmup_traces": 8,
+    "threads": 1
+  },
+  "ista_7": {
+    "arm": "ista_7",
+    "method": "nonnegative_ista",
+    "iterations": 7,
+    "median_ms": 0.4083565,
+    "mad_ms": 0.03392399999999998,
+    "n_traces": 256,
+    "repeats": 5,
+    "warmup_traces": 8,
+    "threads": 1
+  },
+  "ista_15": {
+    "arm": "ista_15",
+    "method": "nonnegative_ista",
+    "iterations": 15,
+    "median_ms": 0.6703469999999999,
+    "mad_ms": 0.04243699999999999,
+    "n_traces": 256,
+    "repeats": 5,
+    "warmup_traces": 8,
+    "threads": 1
+  },
+  "ista_30": {
+    "arm": "ista_30",
+    "method": "nonnegative_ista",
+    "iterations": 30,
+    "median_ms": 1.2002980000000003,
+    "mad_ms": 0.05551550000000018,
+    "n_traces": 256,
+    "repeats": 5,
+    "warmup_traces": 8,
+    "threads": 1
+  },
+  "ista_80": {
+    "arm": "ista_80",
+    "method": "nonnegative_ista",
+    "iterations": 80,
+    "median_ms": 3.117295,
+    "mad_ms": 0.18143200000000004,
+    "n_traces": 256,
+    "repeats": 5,
+    "warmup_traces": 8,
+    "threads": 1
+  },
+  "matched_filter": {
+    "arm": "matched_filter",
+    "method": "matched_filter",
+    "iterations": 80,
+    "median_ms": 0.086566,
+    "mad_ms": 0.004137499999999992,
+    "n_traces": 256,
+    "repeats": 5,
+    "warmup_traces": 8,
+    "threads": 1
+  },
+  "_verdict": {
+    "d_ms": 0.06461450000000024,
+    "s_ms": 0.05926149999999997,
+    "verdict": "TRADE-OFF - ISTA-30 genuinely slower; Unrolled-SDO holds a defensible operating point",
+    "manuscript_unrolled_ms": 1.339,
+    "exp05_ista30_ms": 1.258
+  }
+}

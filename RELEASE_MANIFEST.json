@@ -1,6 +1,6 @@
 {
-  "base_github_commit": "0f8df04432b079bfe513884f65d409fe82a1caf9",
-  "date": "2026-09-14",
+  "base_github_commit": "736f7d6922a32c7fdbe2835e8fa4d0172ba52a48",
+  "date": "2026-09-25",
   "policy": "Explicit reviewed release allowlist; hashes in SHA256SUMS.txt.",
   "exclusions": [
     "measured acquisitions and measured-derived artifacts",
@@ -295,6 +295,494 @@
     },
     {
       "path": "code/results/controlled_benchmark_v3/deployment_timing/deployment_timing_seed_9680000000.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/classical_sparsity_scale.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/classical_state/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/classical_state/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/classical_state/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/classical_state/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/classical_state/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/classical_state/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/classical_state/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/classical_state/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/raw_predictions/synthetic_test_noise_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/raw_predictions/synthetic_test_nominal_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/raw_predictions/synthetic_test_pile_up_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/raw_predictions/synthetic_validation_noise_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/raw_predictions/synthetic_validation_nominal_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/raw_predictions/synthetic_validation_pile_up_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/classical_sparsity_scale.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/classical_state/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/classical_state/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/classical_state/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/classical_state/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/classical_state/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/classical_state/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/classical_state/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/classical_state/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/raw_predictions/synthetic_test_noise_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/raw_predictions/synthetic_test_nominal_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/raw_predictions/synthetic_test_pile_up_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/raw_predictions/synthetic_validation_noise_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/raw_predictions/synthetic_validation_nominal_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/raw_predictions/synthetic_validation_pile_up_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000/truth_events.csv",
       "role": "frozen_synthetic_evidence_or_model"
     },
     {
@@ -1158,6 +1646,906 @@
       "role": "frozen_synthetic_evidence_or_model"
     },
     {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/classical_sparsity_scale.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/classical_state/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/classical_state/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/classical_state/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/classical_state/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/classical_state/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/classical_state/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/classical_state/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/classical_state/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_test_noise_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_test_nominal_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_test_pile_up_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_test_shape_mismatch_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_validation_noise_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_validation_nominal_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_validation_pile_up_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_validation_shape_mismatch_classical_sdo.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_confirmation_seed_9720000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_oneshape_extreme_seed_9720000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_refit_seed_9720000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_extreme_seed_9720000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_refit_seed_9720000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_peratom_moderate_seed_9720000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/raw_predictions/synthetic_test_noise_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/raw_predictions/synthetic_test_nominal_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/raw_predictions/synthetic_test_pile_up_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/raw_predictions/synthetic_test_shape_mismatch_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/raw_predictions/synthetic_validation_noise_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/raw_predictions/synthetic_validation_nominal_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/raw_predictions/synthetic_validation_pile_up_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/raw_predictions/synthetic_validation_shape_mismatch_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_refit_seed_9720000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/raw_predictions/synthetic_test_noise_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/raw_predictions/synthetic_test_nominal_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/raw_predictions/synthetic_test_pile_up_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/raw_predictions/synthetic_test_shape_mismatch_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/raw_predictions/synthetic_validation_noise_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/raw_predictions/synthetic_validation_nominal_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/raw_predictions/synthetic_validation_pile_up_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/raw_predictions/synthetic_validation_shape_mismatch_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/fresh_untrained_deconvolution_seed_9720000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
       "path": "code/results/controlled_benchmark_v4/mindist5_seed_9780000000/artifact_manifest.json",
       "role": "frozen_synthetic_evidence_or_model"
     },
@@ -1330,6 +2718,630 @@
       "role": "frozen_synthetic_evidence_or_model"
     },
     {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/raw_predictions/synthetic_test_noise_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/raw_predictions/synthetic_test_nominal_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/raw_predictions/synthetic_test_pile_up_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/raw_predictions/synthetic_validation_noise_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/raw_predictions/synthetic_validation_nominal_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/raw_predictions/synthetic_validation_pile_up_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_untrained_deconvolution_refit.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/artifact_manifest.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/evaluation_summary.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/evaluation_summary.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/event_extraction_timing.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/inputs/synthetic_test_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/inputs/synthetic_test_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/inputs/synthetic_test_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/inputs/synthetic_test_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/inputs/synthetic_validation_noise.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/inputs/synthetic_validation_nominal.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/inputs/synthetic_validation_pile_up.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/inputs/synthetic_validation_shape_mismatch.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/predicted_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/raw_predictions/synthetic_test_noise_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/raw_predictions/synthetic_test_nominal_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/raw_predictions/synthetic_test_pile_up_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/raw_predictions/synthetic_test_shape_mismatch_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/raw_predictions/synthetic_validation_noise_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/raw_predictions/synthetic_validation_nominal_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/raw_predictions/synthetic_validation_pile_up_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/raw_predictions/synthetic_validation_shape_mismatch_untrained_deconvolution.npz",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/selected_thresholds.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/threshold_search.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/trace_metrics.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000/truth_events.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
       "path": "code/results/development_v2/extreme_l7_original_loss_seed_20260725/run_metadata.json",
       "role": "frozen_synthetic_evidence_or_model"
     },
@@ -1407,6 +3419,134 @@
     },
     {
       "path": "code/results/development_v2/extreme_l7_sched40_seed_20260725/unrolled_sdo_extreme_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_adjoint_extreme_l7_seed_20260725/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_adjoint_extreme_l7_seed_20260725/sdo_unroll.pt",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_adjoint_extreme_l7_seed_20260725/sdo_unroll_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_adjoint_extreme_l7_seed_20260725/training_history.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_adjoint_extreme_l7_seed_20260725/unrolled_sdo_peratom_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_snr_extreme_l7_seed_20260725/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_snr_extreme_l7_seed_20260725/sdo_unroll.pt",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_snr_extreme_l7_seed_20260725/sdo_unroll_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_snr_extreme_l7_seed_20260725/training_history.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_snr_extreme_l7_seed_20260725/unrolled_sdo_peratom_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_unitgain_extreme_l7_seed_20260725/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_unitgain_extreme_l7_seed_20260725/sdo_unroll.pt",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_unitgain_extreme_l7_seed_20260725/sdo_unroll_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_unitgain_extreme_l7_seed_20260725/training_history.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_unitgain_extreme_l7_seed_20260725/unrolled_sdo_peratom_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_wiener_extreme_l7_seed_20260725/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_wiener_extreme_l7_seed_20260725/sdo_unroll.pt",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_wiener_extreme_l7_seed_20260725/sdo_unroll_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_wiener_extreme_l7_seed_20260725/training_history.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_wiener_extreme_l7_seed_20260725/unrolled_sdo_peratom_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_wiener_extreme_l7_seed_20260725/unrolled_sdo_peratom_refit_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_wiener_mixed_l7_seed_20260725/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_wiener_mixed_l7_seed_20260725/sdo_unroll.pt",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_wiener_mixed_l7_seed_20260725/sdo_unroll_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_wiener_mixed_l7_seed_20260725/training_history.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_wiener_mixed_l7_seed_20260725/unrolled_sdo_peratom_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/peratom_wiener_mixed_l7_seed_20260725/unrolled_sdo_peratom_refit_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/sharedshape_wiener_extreme_l7_seed_20260725/run_metadata.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/sharedshape_wiener_extreme_l7_seed_20260725/sdo_unroll.pt",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/sharedshape_wiener_extreme_l7_seed_20260725/sdo_unroll_parameters.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/sharedshape_wiener_extreme_l7_seed_20260725/training_history.csv",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "code/results/development_v2/sharedshape_wiener_extreme_l7_seed_20260725/unrolled_sdo_peratom_parameters.json",
       "role": "frozen_synthetic_evidence_or_model"
     },
     {
@@ -1814,6 +3954,50 @@
       "role": "synthetic_data_or_data_contract"
     },
     {
+      "path": "experiments/EXP-02/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-03/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-05/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-06/exp06_timing.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-06/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-06/metrics_run1.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-06/metrics_run2.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-07/exp07_paired_timing.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-07/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-08/exp08_energy.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-08/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
       "path": "experiments/EXP-14/exp14_independent_replication.py",
       "role": "software_or_tests"
     },
@@ -1878,6 +4062,30 @@
       "role": "frozen_synthetic_evidence_or_model"
     },
     {
+      "path": "experiments/EXP-20/metrics_beta_peratom_extreme.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_beta_peratom_mixed.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_beta_peratom_refit_extreme.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_beta_peratom_refit_mixed.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_beta_sharedshape_extreme.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_beta_untrained_deconvolution.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
       "path": "experiments/EXP-20/metrics_kappa.reference.json",
       "role": "frozen_synthetic_evidence_or_model"
     },
@@ -1886,7 +4094,91 @@
       "role": "frozen_synthetic_evidence_or_model"
     },
     {
+      "path": "experiments/EXP-20/metrics_kappa_peratom_extreme.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_kappa_peratom_mixed.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_kappa_peratom_refit_extreme.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_kappa_peratom_refit_mixed.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_kappa_sharedshape_extreme.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_kappa_untrained_deconvolution.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
       "path": "experiments/EXP-20/metrics_line_extreme.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_line_latency_interleaved.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_line_peratom_extreme.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_line_peratom_mixed.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_line_peratom_refit_extreme.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_line_peratom_refit_mixed.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_line_sharedshape_extreme.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-20/metrics_line_untrained_deconvolution.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-21/exp21_pileup_diagnosis.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-21/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-22/exp22_threshold_rule.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-22/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-23/exp23_development_variants.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-23/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-25/exp25_refit_components.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-25/metrics.reference.json",
       "role": "frozen_synthetic_evidence_or_model"
     },
     {
@@ -1923,6 +4215,42 @@
     },
     {
       "path": "experiments/conference_audit/v4_run2_evaluation_summary.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/journal_audit/README.md",
+      "role": "documentation_environment_or_verification"
+    },
+    {
+      "path": "experiments/journal_audit/bootstrap_dec_fresh_9720000000.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/journal_audit/bootstrap_dec_v4_9780000000.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/journal_audit/bootstrap_fresh_9720000000.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/journal_audit/bootstrap_pairs.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/journal_audit/bootstrap_v4_9780000000.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/journal_audit/make_journal_figures_20260925.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/journal_audit/numbers.reference.tex",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/journal_audit/numbers_provenance.reference.json",
       "role": "frozen_synthetic_evidence_or_model"
     },
     {

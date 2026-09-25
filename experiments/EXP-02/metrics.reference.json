@@ -1,0 +1,7200 @@
+{
+  "A_baseline_30": {
+    "arm": "A sparsity=30.0",
+    "sparsity_scale": 30.0,
+    "n_traces": 512,
+    "tp": 15,
+    "fp": 14,
+    "fn": 486,
+    "precision": 0.5172413793103449,
+    "recall": 0.029940119760479042,
+    "f1": 0.05660377358490566,
+    "zero_code_traces": 491,
+    "seconds": 84.7,
+    "per_trace": [
+      {
+        "trace_id": "synthetic_test_noise_00000",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00001",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00002",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00003",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00004",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00005",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00006",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00007",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00008",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00009",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00010",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00011",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00012",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00013",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00014",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00015",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00016",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00017",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00018",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00019",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00020",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00021",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00022",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00023",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00024",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00025",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00026",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00027",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00028",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00029",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00030",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00031",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00032",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00033",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00034",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00035",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00036",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00037",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00038",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00039",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00040",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00041",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00042",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00043",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00044",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00045",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00046",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00047",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00048",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00049",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00050",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00051",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00052",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00053",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00054",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00055",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00056",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00057",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00058",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00059",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00060",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00061",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00062",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00063",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00064",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00065",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00066",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00067",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00068",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00069",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00070",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00071",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00072",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00073",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00074",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00075",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00076",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00077",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00078",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00079",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00080",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00081",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00082",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00083",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00084",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00085",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00086",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00087",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00088",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00089",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00090",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00091",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00092",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00093",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00094",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00095",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00096",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00097",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00098",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00099",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00100",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00101",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00102",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00103",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00104",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00105",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00106",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00107",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00108",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00109",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00110",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00111",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00112",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00113",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00114",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00115",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00116",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00117",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00118",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00119",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00120",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00121",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00122",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00123",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00124",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00125",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00126",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00127",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00128",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00129",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00130",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00131",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00132",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00133",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00134",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00135",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00136",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00137",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00138",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00139",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00140",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00141",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00142",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00143",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00144",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00145",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00146",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00147",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00148",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00149",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00150",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00151",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00152",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00153",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00154",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00155",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00156",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00157",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00158",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00159",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00160",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00161",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00162",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00163",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00164",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00165",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00166",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00167",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00168",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00169",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00170",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00171",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00172",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00173",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00174",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00175",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00176",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00177",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00178",
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00179",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00180",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00181",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00182",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00183",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00184",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00185",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00186",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00187",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00188",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00189",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00190",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00191",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00192",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00193",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00194",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00195",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00196",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00197",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00198",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00199",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00200",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00201",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00202",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00203",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00204",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00205",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00206",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00207",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00208",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00209",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00210",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00211",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00212",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00213",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00214",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00215",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00216",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00217",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00218",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00219",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00220",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00221",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00222",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00223",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00224",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00225",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00226",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00227",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00228",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00229",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00230",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00231",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00232",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00233",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00234",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00235",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00236",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00237",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00238",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00239",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00240",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00241",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00242",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00243",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00244",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00245",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00246",
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00247",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00248",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00249",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00250",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00251",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00252",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00253",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00254",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00255",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00256",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00257",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00258",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00259",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00260",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00261",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00262",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00263",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00264",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00265",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00266",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00267",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00268",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00269",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00270",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00271",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00272",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00273",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00274",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00275",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00276",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00277",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00278",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00279",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00280",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00281",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00282",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00283",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00284",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00285",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00286",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00287",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00288",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00289",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00290",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00291",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00292",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00293",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00294",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00295",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00296",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00297",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00298",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00299",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00300",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00301",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00302",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00303",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00304",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00305",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00306",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00307",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00308",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00309",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00310",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00311",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00312",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00313",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00314",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00315",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00316",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00317",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00318",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00319",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00320",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00321",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00322",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00323",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00324",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00325",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00326",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00327",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00328",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00329",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00330",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00331",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00332",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00333",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00334",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00335",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00336",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00337",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00338",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00339",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00340",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00341",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00342",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00343",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00344",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00345",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00346",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00347",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00348",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00349",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00350",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00351",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00352",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00353",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00354",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00355",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00356",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00357",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00358",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00359",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00360",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00361",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00362",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00363",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00364",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00365",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00366",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00367",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00368",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00369",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00370",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00371",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00372",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00373",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00374",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00375",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00376",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00377",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00378",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00379",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00380",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00381",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00382",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00383",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00384",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00385",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00386",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00387",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00388",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00389",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00390",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00391",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00392",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00393",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00394",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00395",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00396",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00397",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00398",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00399",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00400",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00401",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00402",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00403",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00404",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00405",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00406",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00407",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00408",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00409",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00410",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00411",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00412",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00413",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00414",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00415",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00416",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00417",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00418",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00419",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00420",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00421",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00422",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00423",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00424",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00425",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00426",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00427",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00428",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00429",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00430",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00431",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00432",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00433",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00434",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00435",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00436",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00437",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00438",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00439",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00440",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00441",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00442",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00443",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00444",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00445",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00446",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00447",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00448",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00449",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00450",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00451",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00452",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00453",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00454",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00455",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00456",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00457",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00458",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00459",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00460",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00461",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00462",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00463",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00464",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00465",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00466",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00467",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00468",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00469",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00470",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00471",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00472",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00473",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00474",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00475",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00476",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00477",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00478",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00479",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00480",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00481",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00482",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00483",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00484",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00485",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00486",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00487",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00488",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00489",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00490",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00491",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00492",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00493",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00494",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00495",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00496",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00497",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00498",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00499",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00500",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00501",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00502",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00503",
+        "tp": 0,
+        "fp": 0,
+        "fn": 2,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00504",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00505",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00506",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00507",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00508",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00509",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00510",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00511",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      }
+    ]
+  },
+  "B_sigma_matched_4.8": {
+    "arm": "B sparsity=4.8",
+    "sparsity_scale": 4.8,
+    "n_traces": 512,
+    "tp": 373,
+    "fp": 305,
+    "fn": 128,
+    "precision": 0.5501474926253688,
+    "recall": 0.7445109780439122,
+    "f1": 0.6327396098388465,
+    "zero_code_traces": 119,
+    "seconds": 86.4,
+    "per_trace": [
+      {
+        "trace_id": "synthetic_test_noise_00000",
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00001",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00002",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00003",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00004",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00005",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00006",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00007",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00008",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00009",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00010",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00011",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00012",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00013",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00014",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00015",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00016",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00017",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00018",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00019",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00020",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00021",
+        "tp": 1,
+        "fp": 3,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00022",
+        "tp": 2,
+        "fp": 3,
+        "fn": 0,
+        "nonzero": 7
+      },
+      {
+        "trace_id": "synthetic_test_noise_00023",
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00024",
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00025",
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 8
+      },
+      {
+        "trace_id": "synthetic_test_noise_00026",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00027",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00028",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00029",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00030",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00031",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00032",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 7
+      },
+      {
+        "trace_id": "synthetic_test_noise_00033",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00034",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00035",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00036",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00037",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00038",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00039",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00040",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00041",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00042",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00043",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00044",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00045",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00046",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00047",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00048",
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00049",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00050",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00051",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00052",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00053",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00054",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00055",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00056",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00057",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00058",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00059",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00060",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00061",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00062",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00063",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00064",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00065",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00066",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00067",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00068",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00069",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00070",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00071",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00072",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00073",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00074",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00075",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00076",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00077",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00078",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00079",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 7
+      },
+      {
+        "trace_id": "synthetic_test_noise_00080",
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00081",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00082",
+        "tp": 1,
+        "fp": 3,
+        "fn": 0,
+        "nonzero": 7
+      },
+      {
+        "trace_id": "synthetic_test_noise_00083",
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00084",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00085",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00086",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00087",
+        "tp": 2,
+        "fp": 3,
+        "fn": 0,
+        "nonzero": 7
+      },
+      {
+        "trace_id": "synthetic_test_noise_00088",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00089",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00090",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00091",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00092",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 8
+      },
+      {
+        "trace_id": "synthetic_test_noise_00093",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00094",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00095",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00096",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00097",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00098",
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00099",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00100",
+        "tp": 1,
+        "fp": 3,
+        "fn": 0,
+        "nonzero": 9
+      },
+      {
+        "trace_id": "synthetic_test_noise_00101",
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 8
+      },
+      {
+        "trace_id": "synthetic_test_noise_00102",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00103",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00104",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00105",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00106",
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00107",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00108",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00109",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00110",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00111",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00112",
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00113",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00114",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 8
+      },
+      {
+        "trace_id": "synthetic_test_noise_00115",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00116",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00117",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00118",
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00119",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00120",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00121",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00122",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00123",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00124",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00125",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00126",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00127",
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00128",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00129",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00130",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00131",
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00132",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00133",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00134",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00135",
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 8
+      },
+      {
+        "trace_id": "synthetic_test_noise_00136",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00137",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00138",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00139",
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 8
+      },
+      {
+        "trace_id": "synthetic_test_noise_00140",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00141",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00142",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00143",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00144",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00145",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00146",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00147",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00148",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 7
+      },
+      {
+        "trace_id": "synthetic_test_noise_00149",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00150",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00151",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00152",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00153",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00154",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00155",
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00156",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00157",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00158",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00159",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00160",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00161",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00162",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00163",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00164",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00165",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00166",
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00167",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00168",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00169",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00170",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00171",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 7
+      },
+      {
+        "trace_id": "synthetic_test_noise_00172",
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00173",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00174",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00175",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00176",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00177",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00178",
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 7
+      },
+      {
+        "trace_id": "synthetic_test_noise_00179",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00180",
+        "tp": 2,
+        "fp": 4,
+        "fn": 0,
+        "nonzero": 11
+      },
+      {
+        "trace_id": "synthetic_test_noise_00181",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00182",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00183",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00184",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00185",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00186",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00187",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00188",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00189",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00190",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00191",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00192",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00193",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00194",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00195",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00196",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00197",
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00198",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00199",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00200",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00201",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00202",
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00203",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00204",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00205",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00206",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00207",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00208",
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00209",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00210",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00211",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00212",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00213",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00214",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00215",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00216",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00217",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00218",
+        "tp": 2,
+        "fp": 3,
+        "fn": 0,
+        "nonzero": 8
+      },
+      {
+        "trace_id": "synthetic_test_noise_00219",
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00220",
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00221",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00222",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00223",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00224",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00225",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00226",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00227",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00228",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00229",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00230",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00231",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00232",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00233",
+        "tp": 0,
+        "fp": 3,
+        "fn": 1,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00234",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00235",
+        "tp": 1,
+        "fp": 4,
+        "fn": 1,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00236",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00237",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00238",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00239",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00240",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00241",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00242",
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00243",
+        "tp": 2,
+        "fp": 3,
+        "fn": 0,
+        "nonzero": 9
+      },
+      {
+        "trace_id": "synthetic_test_noise_00244",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00245",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00246",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 7
+      },
+      {
+        "trace_id": "synthetic_test_noise_00247",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00248",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00249",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00250",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00251",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00252",
+        "tp": 2,
+        "fp": 3,
+        "fn": 0,
+        "nonzero": 10
+      },
+      {
+        "trace_id": "synthetic_test_noise_00253",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00254",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00255",
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00256",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00257",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00258",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00259",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00260",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00261",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00262",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00263",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00264",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00265",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00266",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00267",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00268",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00269",
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00270",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00271",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00272",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00273",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00274",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00275",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00276",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00277",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00278",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00279",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00280",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00281",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00282",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00283",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00284",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00285",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00286",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00287",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00288",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00289",
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 9
+      },
+      {
+        "trace_id": "synthetic_test_noise_00290",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00291",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00292",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00293",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00294",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00295",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00296",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00297",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00298",
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 8
+      },
+      {
+        "trace_id": "synthetic_test_noise_00299",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00300",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00301",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00302",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00303",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00304",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00305",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00306",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00307",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00308",
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 8
+      },
+      {
+        "trace_id": "synthetic_test_noise_00309",
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00310",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00311",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00312",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00313",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00314",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00315",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00316",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00317",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00318",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00319",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00320",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00321",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00322",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00323",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00324",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00325",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00326",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00327",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00328",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00329",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00330",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00331",
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00332",
+        "tp": 2,
+        "fp": 5,
+        "fn": 0,
+        "nonzero": 9
+      },
+      {
+        "trace_id": "synthetic_test_noise_00333",
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 7
+      },
+      {
+        "trace_id": "synthetic_test_noise_00334",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00335",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00336",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00337",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00338",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00339",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00340",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00341",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00342",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00343",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00344",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00345",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00346",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00347",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00348",
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00349",
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00350",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00351",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 9
+      },
+      {
+        "trace_id": "synthetic_test_noise_00352",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00353",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00354",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00355",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00356",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00357",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00358",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00359",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00360",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00361",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00362",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00363",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00364",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00365",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00366",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00367",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00368",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00369",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00370",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00371",
+        "tp": 1,
+        "fp": 3,
+        "fn": 0,
+        "nonzero": 8
+      },
+      {
+        "trace_id": "synthetic_test_noise_00372",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00373",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00374",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00375",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00376",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00377",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00378",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00379",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00380",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00381",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00382",
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 8
+      },
+      {
+        "trace_id": "synthetic_test_noise_00383",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00384",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00385",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00386",
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00387",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00388",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00389",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00390",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00391",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00392",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00393",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00394",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00395",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00396",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00397",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00398",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00399",
+        "tp": 1,
+        "fp": 3,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00400",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00401",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00402",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00403",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00404",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00405",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00406",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00407",
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00408",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00409",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00410",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00411",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00412",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00413",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00414",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00415",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00416",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00417",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00418",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00419",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00420",
+        "tp": 2,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00421",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00422",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00423",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00424",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00425",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00426",
+        "tp": 1,
+        "fp": 3,
+        "fn": 0,
+        "nonzero": 8
+      },
+      {
+        "trace_id": "synthetic_test_noise_00427",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00428",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00429",
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 9
+      },
+      {
+        "trace_id": "synthetic_test_noise_00430",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00431",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00432",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00433",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00434",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00435",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00436",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00437",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00438",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00439",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00440",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00441",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00442",
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00443",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00444",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00445",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00446",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00447",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00448",
+        "tp": 2,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00449",
+        "tp": 0,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 9
+      },
+      {
+        "trace_id": "synthetic_test_noise_00450",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00451",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00452",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00453",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00454",
+        "tp": 1,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00455",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00456",
+        "tp": 1,
+        "fp": 3,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00457",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00458",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00459",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00460",
+        "tp": 2,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00461",
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00462",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00463",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00464",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00465",
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00466",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00467",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00468",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00469",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00470",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00471",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00472",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00473",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00474",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 1
+      },
+      {
+        "trace_id": "synthetic_test_noise_00475",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00476",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00477",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00478",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00479",
+        "tp": 1,
+        "fp": 2,
+        "fn": 1,
+        "nonzero": 9
+      },
+      {
+        "trace_id": "synthetic_test_noise_00480",
+        "tp": 1,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00481",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00482",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00483",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00484",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00485",
+        "tp": 1,
+        "fp": 2,
+        "fn": 0,
+        "nonzero": 6
+      },
+      {
+        "trace_id": "synthetic_test_noise_00486",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00487",
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00488",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00489",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00490",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00491",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00492",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00493",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00494",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00495",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00496",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00497",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00498",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00499",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00500",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00501",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00502",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00503",
+        "tp": 0,
+        "fp": 1,
+        "fn": 2,
+        "nonzero": 5
+      },
+      {
+        "trace_id": "synthetic_test_noise_00504",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00505",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00506",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 3
+      },
+      {
+        "trace_id": "synthetic_test_noise_00507",
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 0
+      },
+      {
+        "trace_id": "synthetic_test_noise_00508",
+        "tp": 1,
+        "fp": 1,
+        "fn": 0,
+        "nonzero": 4
+      },
+      {
+        "trace_id": "synthetic_test_noise_00509",
+        "tp": 0,
+        "fp": 1,
+        "fn": 1,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00510",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      },
+      {
+        "trace_id": "synthetic_test_noise_00511",
+        "tp": 1,
+        "fp": 0,
+        "fn": 0,
+        "nonzero": 2
+      }
+    ]
+  }
+}

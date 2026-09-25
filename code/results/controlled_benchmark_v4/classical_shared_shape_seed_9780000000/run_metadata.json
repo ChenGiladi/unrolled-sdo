@@ -1,0 +1,393 @@
+{
+  "classical_sdo": {
+    "coefficient_conversion": "reference dictionary coefficient times discrete Gamma-kernel sum gives raw-ADC area; area divided by signal_scale_adc and common L2-kernel sum gives the common coefficient",
+    "config": {
+      "alpha_threshold": 0.05,
+      "beta_bounds": [
+        0.06,
+        0.22
+      ],
+      "beta_prior_variance": 0.0004,
+      "energy_prior_scale": 1.0,
+      "init_beta": 0.12,
+      "init_kappa": 3.2,
+      "kappa_bounds": [
+        1.5,
+        5.5
+      ],
+      "kappa_prior_variance": 0.09,
+      "lam_init_per_second": 4000.0,
+      "n_inner_refine": 10,
+      "n_iterations_fast": 300,
+      "n_outer_refine": 5,
+      "shape_mode": "shared",
+      "sigma_floor_raw_adc": 1e-06,
+      "sparsity_scale": 30.0,
+      "step_alpha": 0.01,
+      "step_energy": 200.0,
+      "step_theta": 0.001,
+      "theta_learning_rate": 0.01,
+      "theta_prior_scale": 1.0
+    },
+    "config_note": "template only; sparsity_scale is replaced per trace by the revision-4 sigma-adaptive rule and every other field is used as shown",
+    "input_units": "scaled signal multiplied by signal_scale_adc before inference",
+    "noise": "per-trace first-difference MAD in raw-ADC units",
+    "sigma_adaptive_sparsity": {
+      "base_scale": 30.0,
+      "bounds": [
+        1.0,
+        30.0
+      ],
+      "distribution": {
+        "test": {
+          "noise": {
+            "clipped_at_maximum_fraction": 0.0,
+            "clipped_at_minimum_fraction": 0.0,
+            "n_traces": 512,
+            "sigma_hat_raw_adc_max": 36.51158550048537,
+            "sigma_hat_raw_adc_median": 30.149964600369707,
+            "sigma_hat_raw_adc_min": 23.52691757298056,
+            "sparsity_scale_max": 7.804654548209107,
+            "sparsity_scale_mean": 4.872041389003703,
+            "sparsity_scale_median": 4.752372539157916,
+            "sparsity_scale_min": 3.240577124686986
+          },
+          "nominal": {
+            "clipped_at_maximum_fraction": 0.3828125,
+            "clipped_at_minimum_fraction": 0.0,
+            "n_traces": 512,
+            "sigma_hat_raw_adc_max": 16.02599609182289,
+            "sigma_hat_raw_adc_median": 12.273698721297333,
+            "sigma_hat_raw_adc_min": 9.3387853510758,
+            "sparsity_scale_max": 30.0,
+            "sparsity_scale_mean": 27.67958340598193,
+            "sparsity_scale_median": 28.676953776869706,
+            "sparsity_scale_min": 16.820297846340036
+          },
+          "pile_up": {
+            "clipped_at_maximum_fraction": 0.1640625,
+            "clipped_at_minimum_fraction": 0.0,
+            "n_traces": 512,
+            "sigma_hat_raw_adc_max": 17.050443300826448,
+            "sigma_hat_raw_adc_median": 13.139006353680905,
+            "sigma_hat_raw_adc_min": 9.908091523673928,
+            "sparsity_scale_max": 30.0,
+            "sparsity_scale_mean": 24.866455595712914,
+            "sparsity_scale_median": 25.024118806247706,
+            "sparsity_scale_min": 14.859780594738233
+          },
+          "shape_mismatch": {
+            "clipped_at_maximum_fraction": 0.404296875,
+            "clipped_at_minimum_fraction": 0.0,
+            "n_traces": 512,
+            "sigma_hat_raw_adc_max": 15.796841381434723,
+            "sigma_hat_raw_adc_median": 12.251503725496558,
+            "sigma_hat_raw_adc_min": 9.602406334614356,
+            "sparsity_scale_max": 30.0,
+            "sparsity_scale_mean": 27.49963625840458,
+            "sparsity_scale_median": 28.78093931484863,
+            "sparsity_scale_min": 17.31184010041449
+          }
+        },
+        "validation": {
+          "noise": {
+            "clipped_at_maximum_fraction": 0.0,
+            "clipped_at_minimum_fraction": 0.0,
+            "n_traces": 256,
+            "sigma_hat_raw_adc_max": 36.80030907856019,
+            "sigma_hat_raw_adc_median": 30.254883611637922,
+            "sigma_hat_raw_adc_min": 24.42527595244108,
+            "sparsity_scale_max": 7.241104062609938,
+            "sparsity_scale_mean": 4.8421212325582905,
+            "sparsity_scale_median": 4.7194680438994805,
+            "sparsity_scale_min": 3.1899275125853235
+          },
+          "nominal": {
+            "clipped_at_maximum_fraction": 0.421875,
+            "clipped_at_minimum_fraction": 0.0,
+            "n_traces": 256,
+            "sigma_hat_raw_adc_max": 15.05460347959826,
+            "sigma_hat_raw_adc_median": 12.235568170761347,
+            "sigma_hat_raw_adc_min": 9.256279259059587,
+            "sparsity_scale_max": 30.0,
+            "sparsity_scale_mean": 27.757525019915263,
+            "sparsity_scale_median": 28.855994015410538,
+            "sparsity_scale_min": 19.060974678588003
+          },
+          "pile_up": {
+            "clipped_at_maximum_fraction": 0.21484375,
+            "clipped_at_minimum_fraction": 0.0,
+            "n_traces": 256,
+            "sigma_hat_raw_adc_max": 18.259697895528898,
+            "sigma_hat_raw_adc_median": 13.167524937369576,
+            "sigma_hat_raw_adc_min": 10.445695106459707,
+            "sparsity_scale_max": 30.0,
+            "sparsity_scale_mean": 24.941948706521035,
+            "sparsity_scale_median": 24.916113101671563,
+            "sparsity_scale_min": 12.956764673731495
+          },
+          "shape_mismatch": {
+            "clipped_at_maximum_fraction": 0.3984375,
+            "clipped_at_minimum_fraction": 0.0,
+            "n_traces": 256,
+            "sigma_hat_raw_adc_max": 15.486804887388745,
+            "sigma_hat_raw_adc_median": 12.239582375409132,
+            "sigma_hat_raw_adc_min": 9.273298963437474,
+            "sparsity_scale_max": 30.0,
+            "sparsity_scale_mean": 27.697368362255595,
+            "sparsity_scale_median": 28.8370461438168,
+            "sparsity_scale_min": 18.011923471555367
+          }
+        }
+      },
+      "estimator": "sdo_unroll.baselines.robust_noise_sigma on signal * signal_scale_adc",
+      "per_trace_ledger": "classical_sparsity_scale.csv",
+      "reference_sigma_raw_adc": 12.0,
+      "regime_aware": false,
+      "rule": "sparsity_scale = min(30.0, max(1.0, 30.0 * (12.0 / sigma_hat) ** 2)) with sigma_hat = max(robust_noise_sigma(signal * signal_scale_adc), sigma_floor_raw_adc)",
+      "uses_oracle_knowledge": false
+    },
+    "solver_seed": "sha256(trace_id) offset plus base seed, reduced to uint32"
+  },
+  "classical_shape_mode": "shared",
+  "command": [
+    "scripts/controlled_benchmark_v4.py",
+    "--model-json",
+    "results/controlled_benchmark_v2/model/unrolled_sdo_v2_parameters.json",
+    "--output-dir",
+    "results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000",
+    "--seed",
+    "9780000000",
+    "--validation-per-regime",
+    "256",
+    "--test-per-regime",
+    "512",
+    "--length",
+    "256",
+    "--sample-rate-hz",
+    "1000000",
+    "--signal-scale-adc",
+    "200",
+    "--energy-kev-per-adc",
+    "0.089",
+    "--threshold-grid-size",
+    "96",
+    "--minimum-distance",
+    "1",
+    "--tolerance",
+    "5",
+    "--runtime-repeats",
+    "1",
+    "--methods",
+    "classical_sdo",
+    "--classical-shape-mode",
+    "shared"
+  ],
+  "effective_settings": {
+    "length": 256,
+    "runtime_repeats": 1,
+    "smoke": false,
+    "test_per_regime": 512,
+    "threshold_grid_size": 96,
+    "validation_per_regime": 256
+  },
+  "environment": {
+    "logical_cpu_count": 16,
+    "numpy": "2.3.5",
+    "platform": "Linux-5.15.167.4-microsoft-standard-WSL2-x86_64-with-glibc2.39",
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]"
+  },
+  "methods": [
+    "classical_sdo"
+  ],
+  "metrics": {
+    "energy_and_count_implementation": "scripts.evaluate.process_group/aggregate_predictions",
+    "matcher": "common maximum-cardinality one-to-one matcher",
+    "minimum_distance_samples": 1,
+    "tolerance_samples": 5
+  },
+  "model": {
+    "path": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v2/model/unrolled_sdo_v2_parameters.json",
+    "sha256": "3adac93a0bfc72d2b771beb205cb51c815d671f2c76e68d9c24c78b51b4f8ddd",
+    "training_metadata": null
+  },
+  "regime_configs": {
+    "noise": {
+      "beta_mean": 0.12,
+      "beta_std": 0.02,
+      "edge_guard": 8,
+      "empty_probability": 0.12,
+      "energy_keV_per_adc": 0.089,
+      "kappa_mean": 3.2,
+      "kappa_std": 0.3,
+      "kernel_length": 96,
+      "length": 256,
+      "max_events": 2,
+      "mean_events": 0.6,
+      "minimum_spacing": 96,
+      "noise_sigma_scaled": 0.15,
+      "right_guard": 0,
+      "signal_scale_adc": 200.0
+    },
+    "nominal": {
+      "beta_mean": 0.12,
+      "beta_std": 0.02,
+      "edge_guard": 8,
+      "empty_probability": 0.12,
+      "energy_keV_per_adc": 0.089,
+      "kappa_mean": 3.2,
+      "kappa_std": 0.3,
+      "kernel_length": 96,
+      "length": 256,
+      "max_events": 2,
+      "mean_events": 0.6,
+      "minimum_spacing": 96,
+      "noise_sigma_scaled": 0.06,
+      "right_guard": 0,
+      "signal_scale_adc": 200.0
+    },
+    "pile_up": {
+      "beta_mean": 0.12,
+      "beta_std": 0.02,
+      "edge_guard": 8,
+      "empty_probability": 0.02,
+      "energy_keV_per_adc": 0.089,
+      "kappa_mean": 3.2,
+      "kappa_std": 0.3,
+      "kernel_length": 96,
+      "length": 256,
+      "max_events": 10,
+      "mean_events": 5.0,
+      "minimum_spacing": 1,
+      "noise_sigma_scaled": 0.06,
+      "right_guard": 0,
+      "signal_scale_adc": 200.0
+    },
+    "shape_mismatch": {
+      "beta_mean": 0.16,
+      "beta_std": 0.012,
+      "edge_guard": 8,
+      "empty_probability": 0.12,
+      "energy_keV_per_adc": 0.089,
+      "kappa_mean": 4.4,
+      "kappa_std": 0.22,
+      "kernel_length": 96,
+      "length": 256,
+      "max_events": 2,
+      "mean_events": 0.6,
+      "minimum_spacing": 96,
+      "noise_sigma_scaled": 0.06,
+      "right_guard": 0,
+      "signal_scale_adc": 200.0
+    }
+  },
+  "requested_arguments": {
+    "classical_shape_mode": "shared",
+    "energy_kev_per_adc": 0.089,
+    "length": 256,
+    "methods": [
+      "classical_sdo"
+    ],
+    "minimum_distance": 1,
+    "model_json": "results/controlled_benchmark_v2/model/unrolled_sdo_v2_parameters.json",
+    "output_dir": "results/controlled_benchmark_v4/classical_shared_shape_seed_9780000000",
+    "runtime_repeats": 1,
+    "sample_rate_hz": 1000000.0,
+    "seed": 9780000000,
+    "signal_scale_adc": 200.0,
+    "smoke": false,
+    "test_per_regime": 512,
+    "threshold_grid_size": 96,
+    "tolerance": 5,
+    "validation_only": false,
+    "validation_per_regime": 256
+  },
+  "result_policy": "all tables and raw predictions derive from saved shared inputs",
+  "runtime_seconds_total": 529.4207262909999,
+  "same_input_policy": "each method receives the same in-memory TraceRecord and raw signal array for a trace",
+  "source_code": {
+    "baselines": {
+      "path": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/sdo_unroll/baselines.py",
+      "sha256": "b22d33912ffd7b0d7e0d04d8259941edce44947a9f2ba9d32fae68377aae9b36"
+    },
+    "classical_adapter": {
+      "path": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/sdo_unroll/classical_sdo.py",
+      "sha256": "0ecf9556eb8c277dda03ebab246c0058c23537692d16ed3f7a8d5ae1608f1573"
+    },
+    "data_generator": {
+      "path": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/sdo_unroll/data.py",
+      "sha256": "67aabf26166e2ed79d50afece28dc1b167293e1580a60ac34166b7db179416c5"
+    },
+    "evaluate": {
+      "path": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/scripts/evaluate.py",
+      "sha256": "0293e426bf3490b21066e457bc82aded46983bd8fab6b614b2ffe9dfe2e82c31"
+    },
+    "metrics": {
+      "path": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/sdo_unroll/metrics.py",
+      "sha256": "d6215e49262bf6ff8ad19dfd470b15c098ff875427db688ddb5cb4f38da5524a"
+    },
+    "model_definition": {
+      "path": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/sdo_unroll/model.py",
+      "sha256": "54706f9bba98e59a6829dfc838bd39b9986356843a63476c28d42e892f1bc697"
+    },
+    "numpy_inference": {
+      "path": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/sdo_unroll/inference.py",
+      "sha256": "f854fb26cb6f46446fad5dd29a788c3a255476df8ab1aee46a4a8e9e04337a36"
+    },
+    "reference_sdo": {
+      "path": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/reference_sdo/sdo.py",
+      "sha256": "29de9f43bf37eab26bf677a8a1aa8fb5c1d465b4afc0848ec54500e9a13017c1"
+    },
+    "runner": {
+      "path": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/scripts/controlled_benchmark_v4.py",
+      "sha256": "bb3147bff268335bbf3194f3eb69ece7dcd29aeb1fa8d4236c4c82a38995afd2"
+    }
+  },
+  "split_policy": "validation generated first; both stable nominal-validation thresholds frozen before optional test generation; validation-only bypasses the test generator",
+  "test_generated": true,
+  "test_seeds": {
+    "noise": 9780021009,
+    "nominal": 9780020000,
+    "pile_up": 9780023027,
+    "shape_mismatch": 9780022018
+  },
+  "threshold_policy": {
+    "criterion": "lowest threshold within 0.02 absolute of maximum validation micro-F1 subject to precision >= 0.80, with a predeclared no-precision-floor fallback",
+    "f1_slack": 0.02,
+    "minimum_precision": 0.8,
+    "one_threshold_per_method": true,
+    "selected": {
+      "classical_sdo": 0.6749623977422802
+    },
+    "selection_details": {
+      "classical_sdo": {
+        "eligible_candidate_count": 14,
+        "f1_slack": 0.02,
+        "maximum_validation_f1": 0.6691588785046729,
+        "minimum_precision": 0.8,
+        "precision_floor_fallback_used": true,
+        "selected_validation_f1": 0.650088809946714,
+        "selected_validation_precision": 0.5700934579439252,
+        "selected_validation_recall": 0.756198347107438
+      }
+    },
+    "selection_regimes": [
+      "nominal"
+    ],
+    "selection_split": "validation",
+    "test_tuning": false
+  },
+  "timing": {
+    "event_extraction": "same find_events call timed separately once per trace",
+    "file_io_metrics_matching": "excluded from both inference timers",
+    "inference": "method core only; classical timer encloses fit_hybrid only and unrolled timer encloses infer_numpy only",
+    "repeats": 1,
+    "warmup": "none"
+  },
+  "validation_seeds": {
+    "noise": 9780011009,
+    "nominal": 9780010000,
+    "pile_up": 9780013027,
+    "shape_mismatch": 9780012018
+  }
+}

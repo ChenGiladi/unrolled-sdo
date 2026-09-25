@@ -40,6 +40,7 @@ if str(CODE_ROOT) not in sys.path:
     sys.path.insert(0, str(CODE_ROOT))
 
 from sdo_unroll.baselines import (  # noqa: E402
+    adaptive_deconvolution,
     causal_convolution_numpy,
     connected_component_amplitudes,
     matched_filter,
@@ -331,11 +332,47 @@ def energy_stratified_recall(truth_rows: Sequence[dict[str, Any]]) -> list[dict[
     return result
 
 
+def _validate_per_atom_export(parameters: dict[str, Any]) -> tuple[dict[str, Any], np.ndarray]:
+    """Validate an exported PerAtomSDOUnroll JSON and return its shared kernel."""
+
+    if parameters.get("variant") != "per_atom_deconvolution":
+        raise ValueError("expected the per_atom_deconvolution PerAtomSDOUnroll variant")
+    layers = int(parameters.get("n_layers", 0))
+    for key in ("steps_alpha", "steps_energy", "sparsity_scales", "steps_theta", "shrinkage"):
+        values = np.asarray(parameters.get(key, []), dtype=np.float64).reshape(-1)
+        if layers < 1 or values.size != layers or not np.all(np.isfinite(values)) or np.any(values < 0):
+            raise ValueError(f"invalid exported parameter array: {key}")
+    eps_scales = np.asarray(parameters.get("eps_scales", []), dtype=np.float64).reshape(-1)
+    if eps_scales.size != layers + 1 or not np.all(np.isfinite(eps_scales)) or np.any(eps_scales <= 0):
+        raise ValueError("invalid exported parameter array: eps_scales")
+    if parameters.get("preconditioner") not in {"wiener", "adjoint"}:
+        raise ValueError("invalid preconditioner")
+    if parameters.get("shape_mode") not in {"per_atom", "shared"}:
+        raise ValueError("invalid shape_mode")
+    kernel = np.asarray(parameters.get("kernel", []), dtype=np.float64).reshape(-1)
+    if kernel.size < 2 or kernel.size != int(parameters.get("kernel_length", -1)):
+        raise ValueError("exported kernel is invalid")
+    kernel /= np.linalg.norm(kernel)
+    bank = np.asarray(parameters.get("initialization_bank", []), dtype=np.float64)
+    bank_theta = np.asarray(parameters.get("bank_theta", []), dtype=np.float64)
+    if bank.ndim != 2 or bank.shape[1] != kernel.size or bank_theta.shape != (bank.shape[0], 2):
+        raise ValueError("invalid initialization bank")
+    for key in ("detection_level", "temperature", "kappa", "beta"):
+        value = float(np.asarray(parameters.get(key, np.nan)).reshape(-1)[0])
+        if not np.isfinite(value) or value <= 0:
+            raise ValueError(f"invalid positive exported scalar: {key}")
+    if not isinstance(parameters.get("kernel_bounds"), dict):
+        raise ValueError("exported PerAtomSDOUnroll must include kernel_bounds")
+    return parameters, kernel
+
+
 def load_exported_model(path: Path) -> tuple[dict[str, Any], np.ndarray]:
     model_path = path.expanduser().resolve()
     if model_path.suffix.lower() != ".json" or not model_path.is_file():
         raise FileNotFoundError(f"exported model JSON not found: {model_path}")
     parameters = json.loads(model_path.read_text(encoding="utf-8"))
+    if parameters.get("model") == "PerAtomSDOUnroll":
+        return _validate_per_atom_export(parameters)
     if parameters.get("model") != "FullSDOUnroll":
         raise ValueError("evaluation requires an exported FullSDOUnroll JSON")
     if parameters.get("variant") != "alpha_energy_poisson":
@@ -693,6 +730,10 @@ def infer_method(
             lambda_factor=ista_lambda_factor,
             step_safety=ista_step_safety,
         )
+    if method == "untrained_deconvolution":
+        return adaptive_deconvolution(signal, kernel)
+    if method == "untrained_deconvolution_refit":
+        return adaptive_deconvolution(signal, kernel, refit=True)
     raise ValueError(f"unknown method: {method}")
 
 

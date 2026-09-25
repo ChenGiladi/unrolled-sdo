@@ -1,0 +1,114 @@
+{
+  "experiment": "EXP-23",
+  "split": "validation (benchmark namespace 9780000000); test never read",
+  "ap_definition": "greedy descending-score matching within +/-5 samples; minimum peak distance 1",
+  "threshold": "maximum nominal-validation F1 over 97 peak-height quantiles",
+  "models": {
+    "plain": {
+      "parameters": "results/development_v2/peratom_wiener_extreme_l7_seed_20260725/unrolled_sdo_peratom_parameters.json",
+      "options": {
+        "preconditioner": "wiener",
+        "wiener_gain": null,
+        "occurrence_score": null,
+        "shape_mode": "per_atom"
+      },
+      "validation": {
+        "nominal": {
+          "AP": 0.8626944728656032,
+          "F1": 0.8827586206896552,
+          "P": 0.9948186528497409,
+          "R": 0.7933884297520661
+        },
+        "noise": {
+          "AP": 0.7237021592514553,
+          "F1": 0.7122641509433963,
+          "P": 0.888235294117647,
+          "R": 0.594488188976378
+        },
+        "shape_mismatch": {
+          "AP": 0.873536665992734,
+          "F1": 0.9082969432314411,
+          "P": 0.9719626168224299,
+          "R": 0.8524590163934426
+        },
+        "pile_up": {
+          "AP": 0.7004417876498903,
+          "F1": 0.664877300613497,
+          "P": 0.6499250374812594,
+          "R": 0.6805337519623234
+        }
+      }
+    },
+    "unitgain": {
+      "parameters": "results/development_v2/peratom_unitgain_extreme_l7_seed_20260725/unrolled_sdo_peratom_parameters.json",
+      "options": {
+        "preconditioner": "wiener",
+        "wiener_gain": "unit",
+        "occurrence_score": null,
+        "shape_mode": "per_atom"
+      },
+      "validation": {
+        "nominal": {
+          "AP": 0.7757915097759712,
+          "F1": 0.8169642857142858,
+          "P": 0.8883495145631068,
+          "R": 0.756198347107438
+        },
+        "noise": {
+          "AP": 0.7596539851746306,
+          "F1": 0.7858627858627859,
+          "P": 0.8325991189427313,
+          "R": 0.7440944881889764
+        },
+        "shape_mismatch": {
+          "AP": 0.7571161450292642,
+          "F1": 0.8017429193899781,
+          "P": 0.8558139534883721,
+          "R": 0.7540983606557377
+        },
+        "pile_up": {
+          "AP": 0.5889476816169724,
+          "F1": 0.6502914238134888,
+          "P": 0.6923758865248227,
+          "R": 0.6130298273155416
+        }
+      }
+    },
+    "snr": {
+      "parameters": "results/development_v2/peratom_snr_extreme_l7_seed_20260725/unrolled_sdo_peratom_parameters.json",
+      "options": {
+        "preconditioner": "wiener",
+        "wiener_gain": "unit",
+        "occurrence_score": "snr",
+        "shape_mode": "per_atom"
+      },
+      "validation": {
+        "nominal": {
+          "AP": 0.7564457988549897,
+          "F1": 0.7936507936507937,
+          "P": 0.8793969849246231,
+          "R": 0.7231404958677686
+        },
+        "noise": {
+          "AP": 0.7496866071602845,
+          "F1": 0.7784946236559139,
+          "P": 0.8578199052132701,
+          "R": 0.7125984251968503
+        },
+        "shape_mismatch": {
+          "AP": 0.7421519741378088,
+          "F1": 0.7964601769911505,
+          "P": 0.8653846153846154,
+          "R": 0.7377049180327869
+        },
+        "pile_up": {
+          "AP": 0.6010209641595388,
+          "F1": 0.6545615589016829,
+          "P": 0.7510162601626016,
+          "R": 0.5800627943485086
+        }
+      }
+    }
+  },
+  "wallclock_seconds": 27.11583399772644
+}

@@ -1,0 +1,75 @@
+{
+  "full_sdo_unroll": {
+    "arm": "full_sdo_unroll",
+    "method": "full_sdo_unroll",
+    "iterations": 80,
+    "median_ms": 1.163974,
+    "mad_ms": 0.0763605000000001,
+    "n_traces": 256,
+    "repeats": 5,
+    "warmup_traces": 8,
+    "threads": 1
+  },
+  "ista_7": {
+    "arm": "ista_7",
+    "method": "nonnegative_ista",
+    "iterations": 7,
+    "median_ms": 0.37433750000000005,
+    "mad_ms": 0.01961000000000001,
+    "n_traces": 256,
+    "repeats": 5,
+    "warmup_traces": 8,
+    "threads": 1
+  },
+  "ista_15": {
+    "arm": "ista_15",
+    "method": "nonnegative_ista",
+    "iterations": 15,
+    "median_ms": 0.7309795,
+    "mad_ms": 0.05672350000000001,
+    "n_traces": 256,
+    "repeats": 5,
+    "warmup_traces": 8,
+    "threads": 1
+  },
+  "ista_30": {
+    "arm": "ista_30",
+    "method": "nonnegative_ista",
+    "iterations": 30,
+    "median_ms": 1.201746,
+    "mad_ms": 0.06424400000000008,
+    "n_traces": 256,
+    "repeats": 5,
+    "warmup_traces": 8,
+    "threads": 1
+  },
+  "ista_80": {
+    "arm": "ista_80",
+    "method": "nonnegative_ista",
+    "iterations": 80,
+    "median_ms": 3.04272,
+    "mad_ms": 0.15532700000000002,
+    "n_traces": 256,
+    "repeats": 5,
+    "warmup_traces": 8,
+    "threads": 1
+  },
+  "matched_filter": {
+    "arm": "matched_filter",
+    "method": "matched_filter",
+    "iterations": 80,
+    "median_ms": 0.08180599999999999,
+    "mad_ms": 0.004087999999999992,
+    "n_traces": 256,
+    "repeats": 5,
+    "warmup_traces": 8,
+    "threads": 1
+  },
+  "_verdict": {
+    "d_ms": 0.03777199999999992,
+    "s_ms": 0.0763605000000001,
+    "verdict": "EQUAL LATENCY within spread - higher accuracy at equal cost; speed claim unsupported against this baseline",
+    "manuscript_unrolled_ms": 1.339,
+    "exp05_ista30_ms": 1.258
+  }
+}

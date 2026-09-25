@@ -12,7 +12,11 @@ from sdo_unroll.inference import infer_numpy
 from sdo_unroll.metrics import event_metrics
 from sdo_unroll.model import (
     FullSDOUnroll,
+    PerAtomSDOUnroll,
     SDOUnroll,
+    per_atom_analysis,
+    per_atom_kernels,
+    per_atom_synthesis,
     adjoint_convolution,
     causal_convolution,
     full_sdo_training_loss,
@@ -344,3 +348,185 @@ def test_primary_evaluation_inputs_regenerate_exactly() -> None:
                     np.asarray([record.truth_positions.size for record in records], dtype=np.int64),
                     saved["truth_count"],
                 )
+
+
+def test_per_atom_operators_are_adjoint_and_reduce_to_convolution() -> None:
+    torch.manual_seed(11)
+    t = torch.arange(24, dtype=torch.float64)
+    kappa = 3.2 + 0.3 * torch.randn(2, 64, dtype=torch.float64)
+    beta = 0.12 + 0.01 * torch.randn(2, 64, dtype=torch.float64)
+    kernels, _, _ = per_atom_kernels(t, kappa, beta)
+    x = torch.randn(2, 1, 64, dtype=torch.float64)
+    r = torch.randn(2, 1, 64, dtype=torch.float64)
+    lhs = torch.sum(per_atom_synthesis(x, kernels) * r)
+    rhs = torch.sum(x * per_atom_analysis(r, kernels))
+    assert torch.allclose(lhs, rhs, atol=1e-10, rtol=1e-10)
+    shared = kernels[:1, :1, :].expand(1, 64, 24)
+    h = shared[0, 0]
+    assert torch.allclose(per_atom_synthesis(x[:1], shared), causal_convolution(x[:1], h), atol=1e-12)
+    assert torch.allclose(per_atom_analysis(r[:1], shared), adjoint_convolution(r[:1], h), atol=1e-12)
+
+
+def test_per_atom_numpy_matches_torch_for_every_ablation() -> None:
+    rng = np.random.default_rng(12)
+    config = SyntheticConfig(length=128, kernel_length=32, mean_events=3.0, max_events=5, minimum_spacing=2)
+    signals = np.stack([simulate_example(rng, config)[0] for _ in range(3)]).astype(np.float64)
+    for preconditioner, shape_mode, gain, occurrence in (
+        ("wiener", "per_atom", "unit", "snr"),
+        ("wiener", "per_atom", "unit", "amplitude"),
+        ("wiener", "per_atom", "none", "amplitude"),
+        ("wiener", "shared", "unit", "snr"),
+        ("adjoint", "per_atom", "unit", "snr"),
+        ("adjoint", "shared", "unit", "amplitude"),
+    ):
+        if True:
+            torch.manual_seed(13)
+            model = PerAtomSDOUnroll(
+                n_layers=3,
+                kernel_length=32,
+                preconditioner=preconditioner,
+                shape_mode=shape_mode,
+                wiener_gain=gain,
+                occurrence_score=occurrence,
+            ).double()
+            with torch.no_grad():
+                for parameter in model.parameters():
+                    parameter.add_(0.2 * torch.randn_like(parameter))
+                out = model(torch.from_numpy(signals))
+            params = model.export_parameters()
+            for index, signal in enumerate(signals):
+                fast = infer_numpy(signal, params)
+                assert np.allclose(out["code"][index, 0].numpy(), fast["code_l2"], atol=1e-9, rtol=1e-7)
+                assert np.allclose(out["atom_kappa"][index].numpy(), fast["atom_kappa"], atol=1e-9)
+                assert np.allclose(
+                    out["reconstruction"][index, 0].numpy(), fast["reconstruction"], atol=1e-9
+                )
+
+
+def test_per_atom_export_loads_and_scores_in_common_units(tmp_path: Path) -> None:
+    from scripts.evaluate import load_exported_model
+
+    torch.manual_seed(14)
+    model = PerAtomSDOUnroll(n_layers=2, kernel_length=32)
+    path = tmp_path / "per_atom.json"
+    path.write_text(json.dumps(model.export_parameters()), encoding="utf-8")
+    parameters, kernel = load_exported_model(path)
+    assert parameters["variant"] == "per_atom_deconvolution"
+    y = simulate_example(np.random.default_rng(15), SyntheticConfig(length=128, kernel_length=32))[0]
+    out = infer_method(
+        "full_sdo_unroll",
+        y,
+        parameters,
+        kernel,
+        ista_iterations=1,
+        ista_lambda_factor=1.0,
+        ista_step_safety=0.98,
+    )
+    area = np.zeros_like(out["code_l2"])
+    active = np.flatnonzero(out["code_l2"])
+    if active.size:
+        t = np.arange(32, dtype=np.float64)
+        for position in active:
+            raw = np.zeros_like(t)
+            raw[1:] = np.exp(out["atom_kappa"][position] * np.log(t[1:]) - out["atom_beta"][position] * t[1:])
+            area[position] = out["code_l2"][position] * (raw / np.linalg.norm(raw)).sum()
+    assert np.allclose(out["code"] * out["kernel"].sum(), area, atol=1e-9)
+    assert np.array_equal(out["score"], out["code"])
+
+
+def test_classical_shape_modes_are_validated() -> None:
+    from sdo_unroll.classical_sdo import ClassicalSDOConfig
+
+    for mode in ("per_atom", "shared", "support_only"):
+        ClassicalSDOConfig(shape_mode=mode).validate()
+    try:
+        ClassicalSDOConfig(shape_mode="free").validate()
+    except ValueError:
+        return
+    raise AssertionError("an unknown classical shape mode was accepted")
+
+
+def test_unit_gain_wiener_reads_the_pulse_coefficient() -> None:
+    from sdo_unroll.model import wiener_deconvolution
+
+    h = torch.tensor(gamma_kernel(32, 3.2, 0.12), dtype=torch.float64)
+    x = torch.zeros(1, 1, 128, dtype=torch.float64)
+    x[0, 0, 40] = 2.5
+    y = causal_convolution(x, h)
+    for eps in (1e-4, 1e-2, 1.0, 100.0):
+        out = wiener_deconvolution(y, h, torch.tensor(eps, dtype=torch.float64), 256, unit_gain=True)
+        assert abs(float(out[0, 0, 40]) - 2.5) < 1e-9
+
+
+def test_wiener_noise_gain_matches_monte_carlo() -> None:
+    from sdo_unroll.model import wiener_deconvolution, wiener_noise_gain
+
+    torch.manual_seed(21)
+    h = torch.tensor(gamma_kernel(32, 3.2, 0.12), dtype=torch.float64)
+    noise = torch.randn(4000, 1, 128, dtype=torch.float64)
+    for unit in (False, True):
+        eps = torch.tensor(0.05, dtype=torch.float64)
+        out = wiener_deconvolution(noise, h, eps, 256, unit_gain=unit)[..., 40:88]
+        predicted = float(wiener_noise_gain(h, eps, 256, unit).reshape(-1)[0])
+        assert abs(float(out.std()) / predicted - 1.0) < 0.03
+
+
+def test_final_refit_is_nnls_on_the_occupied_atoms() -> None:
+    from scipy.optimize import nnls
+
+    from sdo_unroll.inference import _per_atom_kernels_numpy
+
+    torch.manual_seed(31)
+    model = PerAtomSDOUnroll(n_layers=3, kernel_length=32)
+    params = model.export_parameters()
+    params["final_refit"] = {"support": "occurrence", "occurrence_threshold": 0.5, "method": "nnls"}
+    rng = np.random.default_rng(32)
+    config = SyntheticConfig(length=128, kernel_length=32, mean_events=3.0, max_events=4, minimum_spacing=4)
+    y = simulate_example(rng, config)[0].astype(np.float64)
+    out = infer_numpy(y, params)
+    support = np.flatnonzero(out["alpha"] > 0.5)
+    expected = np.zeros_like(y)
+    if support.size:
+        kernels = _per_atom_kernels_numpy(32, out["atom_kappa"][support], out["atom_beta"][support])[0]
+        design = np.zeros((y.size, support.size))
+        for column, position in enumerate(support):
+            stop = min(y.size, position + 32)
+            design[position:stop, column] = kernels[column, : stop - position]
+        expected[support] = nnls(design, y)[0]
+    assert np.allclose(out["code_l2"], expected, atol=1e-10)
+    assert np.all(out["code"] >= 0.0)
+    assert np.count_nonzero(out["code_l2"][np.setdiff1d(np.arange(y.size), support)]) == 0
+
+
+def test_untrained_deconvolution_is_the_regularized_inverse_with_estimated_eps() -> None:
+    from sdo_unroll.baselines import adaptive_deconvolution, robust_noise_sigma
+    from sdo_unroll.inference import _gamma_kernel_derivatives_numpy
+
+    rng = np.random.default_rng(41)
+    config = SyntheticConfig(length=256, kernel_length=96, mean_events=4.0, max_events=6, minimum_spacing=2)
+    y = simulate_example(rng, config)[0].astype(np.float64)
+    h = _gamma_kernel_derivatives_numpy(96, 3.2, 0.12)[0]
+    n_fft = 1 << (y.size + h.size - 2).bit_length()
+    sigma2 = robust_noise_sigma(y) ** 2
+    eps = 2.0 * sigma2 / max(float(np.mean(y * y)) - sigma2, 0.02 * sigma2 + 1e-12)
+    transfer = np.fft.rfft(h, n_fft)
+    expected = np.maximum(np.fft.irfft(np.conj(transfer) * np.fft.rfft(y, n_fft) / (np.abs(transfer) ** 2 + eps), n_fft)[: y.size], 0.0)
+    out = adaptive_deconvolution(y, 5.0 * h)  # the response is normalized internally
+    assert np.allclose(out["code"], expected, rtol=0.0, atol=1e-12)
+    assert abs(out["regularization"] - eps) <= 1e-15 * max(eps, 1.0)
+    assert np.all(out["code"] >= 0.0)
+    dispatched = infer_method("untrained_deconvolution", y, {}, h, ista_iterations=1, ista_lambda_factor=1.0, ista_step_safety=0.98)
+    assert np.allclose(dispatched["score"], expected, rtol=0.0, atol=1e-12)
+    from scipy.optimize import nnls
+    from scipy.signal import find_peaks
+
+    support = find_peaks(expected, height=np.nextafter(0.0, 1.0))[0]
+    design = np.zeros((y.size, support.size))
+    for column, position in enumerate(support):
+        stop = min(y.size, position + h.size)
+        design[position:stop, column] = h[: stop - position]
+    refit_expected = np.zeros_like(y)
+    refit_expected[support] = nnls(design, y)[0]
+    refit = infer_method("untrained_deconvolution_refit", y, {}, h, ista_iterations=1, ista_lambda_factor=1.0, ista_step_safety=0.98)
+    assert np.allclose(refit["code"], refit_expected, rtol=0.0, atol=1e-9)
+    assert np.count_nonzero(refit["code"]) <= support.size

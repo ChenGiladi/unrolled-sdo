@@ -1,5 +1,11 @@
 #!/usr/bin/env python3
-"""Train the full occurrence-energy-rate SDO unrolling on synthetic traces."""
+"""Train the occurrence-energy-rate SDO unrolling on synthetic traces.
+
+``--architecture full`` trains the one-shape-per-trace network of the paper;
+``--architecture per_atom`` trains the per-atom estimator with deconvolution-
+preconditioned updates (``--preconditioner`` and ``--shape-mode`` select its
+ablations).
+"""
 
 from __future__ import annotations
 
@@ -20,7 +26,7 @@ import torch
 from torch.utils.data import DataLoader, TensorDataset
 
 from sdo_unroll.data import SyntheticConfig, make_dataset
-from sdo_unroll.model import FullSDOUnroll, full_sdo_training_loss
+from sdo_unroll.model import FullSDOUnroll, PerAtomSDOUnroll, full_sdo_training_loss
 
 
 def parse_args() -> argparse.Namespace:
@@ -46,6 +52,17 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--transport-weight", type=float, default=0.0)
     parser.add_argument("--false-activity-weight", type=float, default=8.0)
     parser.add_argument("--kernel-prior-weight", type=float, default=2e-3)
+    parser.add_argument("--architecture", choices=("full", "per_atom"), default="full")
+    parser.add_argument("--preconditioner", choices=("wiener", "adjoint"), default="wiener")
+    parser.add_argument("--shape-mode", choices=("per_atom", "shared"), default="per_atom")
+    parser.add_argument("--shape-init", choices=("bank", "shared"), default="bank")
+    parser.add_argument("--wiener-gain", choices=("unit", "none"), default="none")
+    parser.add_argument("--occurrence-score", choices=("snr", "amplitude"), default="amplitude")
+    parser.add_argument(
+        "--device",
+        default="cpu",
+        help="cpu or cuda; CUDA runs use deterministic algorithms in warn-only mode",
+    )
     parser.add_argument(
         "--training-regimes",
         choices=("nominal", "mixed", "robust", "extreme"),
@@ -59,12 +76,19 @@ def parse_args() -> argparse.Namespace:
     return parser.parse_args()
 
 
-def set_reproducible(seed: int, threads: int) -> None:
+def set_reproducible(seed: int, threads: int, device: str = "cpu") -> None:
     random.seed(seed)
     np.random.seed(seed)
     torch.manual_seed(seed)
     torch.set_num_threads(threads)
-    torch.use_deterministic_algorithms(True)
+    if device.startswith("cuda"):
+        # fold/unfold backward has no deterministic CUDA kernel; float32 atomics
+        # make CUDA runs repeatable to rounding, not bit for bit.
+        os.environ.setdefault("CUBLAS_WORKSPACE_CONFIG", ":4096:8")
+        torch.cuda.manual_seed_all(seed)
+        torch.use_deterministic_algorithms(True, warn_only=True)
+    else:
+        torch.use_deterministic_algorithms(True)
 
 
 def mean_parts(parts: list[dict[str, float]]) -> dict[str, float]:
@@ -91,14 +115,16 @@ def sha256_file(path: Path) -> str:
 
 
 def evaluate_loss(
-    model: FullSDOUnroll,
+    model: torch.nn.Module,
     loader: DataLoader,
     loss_arguments: dict[str, float],
+    device: torch.device | str = "cpu",
 ) -> dict[str, float]:
     model.eval()
     parts: list[dict[str, float]] = []
     with torch.no_grad():
         for y, x in loader:
+            y, x = y.to(device), x.to(device)
             output = model(y)
             _, item = full_sdo_training_loss(output, y, x, **loss_arguments)
             item["_examples"] = float(y.shape[0])
@@ -210,7 +236,8 @@ def main() -> None:
         raise ValueError("loss weights must be nonnegative")
     if args.initialization_peak_radius < 0:
         raise ValueError("initialization peak radius must be nonnegative")
-    set_reproducible(args.seed, args.threads)
+    set_reproducible(args.seed, args.threads, args.device)
+    device = torch.device(args.device)
     if args.output_dir.exists() and any(args.output_dir.iterdir()):
         raise FileExistsError(
             f"output directory is not empty: {args.output_dir}. Use a new directory."
@@ -243,13 +270,26 @@ def main() -> None:
         shuffle=False,
         num_workers=0,
     )
-    model = FullSDOUnroll(
-        n_layers=args.layers,
-        kernel_length=args.kernel_length,
-        init_step_alpha=0.004,
-        init_step_energy=0.025,
-        initialization_peak_radius=args.initialization_peak_radius,
-    )
+    if args.architecture == "per_atom":
+        model: torch.nn.Module = PerAtomSDOUnroll(
+            n_layers=args.layers,
+            kernel_length=args.kernel_length,
+            initialization_peak_radius=args.initialization_peak_radius,
+            preconditioner=args.preconditioner,
+            shape_mode=args.shape_mode,
+            shape_init=args.shape_init,
+            wiener_gain=args.wiener_gain,
+            occurrence_score=args.occurrence_score,
+        )
+    else:
+        model = FullSDOUnroll(
+            n_layers=args.layers,
+            kernel_length=args.kernel_length,
+            init_step_alpha=0.004,
+            init_step_energy=0.025,
+            initialization_peak_radius=args.initialization_peak_radius,
+        )
+    model = model.to(device)
     optimizer = torch.optim.Adam(model.parameters(), lr=args.learning_rate)
     scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=max(args.epochs, 1))
 
@@ -264,6 +304,7 @@ def main() -> None:
         epoch_started = time.perf_counter()
         epoch_learning_rate = float(optimizer.param_groups[0]["lr"])
         for y, x in train_loader:
+            y, x = y.to(device), x.to(device)
             optimizer.zero_grad(set_to_none=True)
             output = model(y)
             loss, item = full_sdo_training_loss(output, y, x, **loss_arguments)
@@ -273,7 +314,7 @@ def main() -> None:
             item["_examples"] = float(y.shape[0])
             train_parts.append(item)
         train_mean = mean_parts(train_parts)
-        val_mean = evaluate_loss(model, val_loader, loss_arguments)
+        val_mean = evaluate_loss(model, val_loader, loss_arguments, device)
         row: dict[str, float | int] = {
             "epoch": epoch,
             "seconds": time.perf_counter() - epoch_started,
@@ -300,6 +341,7 @@ def main() -> None:
     if best_state is None:
         raise RuntimeError("training produced no checkpoint")
     model.load_state_dict(best_state)
+    model = model.to("cpu")
     total_seconds = time.perf_counter() - started
     code_root = Path(__file__).resolve().parents[1]
     source_paths = {
@@ -315,9 +357,21 @@ def main() -> None:
     checkpoint = {
         "state_dict": model.state_dict(),
         "model_arguments": {
+            "architecture": args.architecture,
             "n_layers": args.layers,
             "kernel_length": args.kernel_length,
             "initialization_peak_radius": args.initialization_peak_radius,
+            **(
+                {
+                    "preconditioner": args.preconditioner,
+                    "shape_mode": args.shape_mode,
+                    "shape_init": args.shape_init,
+                    "wiener_gain": args.wiener_gain,
+                    "occurrence_score": args.occurrence_score,
+                }
+                if args.architecture == "per_atom"
+                else {}
+            ),
         },
         "synthetic_config": asdict(config),
         "training_regimes": training_regimes,
@@ -350,6 +404,8 @@ def main() -> None:
         "numpy": np.__version__,
         "torch": torch.__version__,
         "torch_threads": torch.get_num_threads(),
+        "device": args.device,
+        "cuda_device": torch.cuda.get_device_name(0) if args.device.startswith("cuda") else None,
         "source_code": source_code,
     }
     (args.output_dir / "run_metadata.json").write_text(json.dumps(run, indent=2), encoding="utf-8")

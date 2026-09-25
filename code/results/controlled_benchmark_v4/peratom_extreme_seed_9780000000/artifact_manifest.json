@@ -1,0 +1,129 @@
+{
+  "artifacts": [
+    {
+      "bytes": 6745,
+      "path": "evaluation_summary.csv",
+      "sha256": "fab7b314e0df20513364f7aec3affc80b4b9ab48dae4ba33aabb78f1ccc4d9a6"
+    },
+    {
+      "bytes": 18673,
+      "path": "evaluation_summary.json",
+      "sha256": "5853d593f50e7279c05ea9f912cd51e32793a1c6d34fb3a1eb62ea4ffcb8280e"
+    },
+    {
+      "bytes": 343142,
+      "path": "event_extraction_timing.csv",
+      "sha256": "5724a8dda01850df482001deb1acb3b3dfb715ce6693afa91a7287d21edbcbfd"
+    },
+    {
+      "bytes": 501249,
+      "path": "inputs/synthetic_test_noise.npz",
+      "sha256": "a476b25085f8bf400bcccc8dd1fb13aec8e4c6d492804ff1e9ae5ed09c0e8f68"
+    },
+    {
+      "bytes": 501880,
+      "path": "inputs/synthetic_test_nominal.npz",
+      "sha256": "a456260a0b2f8b62cc50a4c3d00cf25242665b4296e8189068ccb752f1c33c1c"
+    },
+    {
+      "bytes": 531831,
+      "path": "inputs/synthetic_test_pile_up.npz",
+      "sha256": "d2b83db8182899eea2f18df0ca48cdbfe1ea4b17383c1a8ce4d8ad686b096e94"
+    },
+    {
+      "bytes": 501883,
+      "path": "inputs/synthetic_test_shape_mismatch.npz",
+      "sha256": "12cc5bbf4a40456f4a57c7c0323bd479b41b922a75e50d696b0b68ea917e3a43"
+    },
+    {
+      "bytes": 251502,
+      "path": "inputs/synthetic_validation_noise.npz",
+      "sha256": "49bea907fb6f0903b3556afe0be0f61dff48970ad735914f1a3670480943efb9"
+    },
+    {
+      "bytes": 251799,
+      "path": "inputs/synthetic_validation_nominal.npz",
+      "sha256": "bc0ba27b61d5b964a73e21cd12c208bd9944749f1510ad53c6b6f09ccabbc989"
+    },
+    {
+      "bytes": 267352,
+      "path": "inputs/synthetic_validation_pile_up.npz",
+      "sha256": "ba9a1699484d3fad409a3ef051a31c9c5d7a99b0c9f1b95c3a30c5faf19a8ef0"
+    },
+    {
+      "bytes": 251768,
+      "path": "inputs/synthetic_validation_shape_mismatch.npz",
+      "sha256": "fc42887f10b5f4ee6be1459d8a4e05788b3466f50aad973e25f6bcc7c35753cb"
+    },
+    {
+      "bytes": 1048626,
+      "path": "predicted_events.csv",
+      "sha256": "5037a71a3a563d9aa40c5e8679a3cbf6fa11f3b34462a01d84b68fcfc2cd47ef"
+    },
+    {
+      "bytes": 66571,
+      "path": "raw_predictions/synthetic_test_noise_full_sdo_unroll.npz",
+      "sha256": "9803a8a759787f07d135972437b274d9ae36261df9939af569f9c1bef2d52e26"
+    },
+    {
+      "bytes": 80826,
+      "path": "raw_predictions/synthetic_test_nominal_full_sdo_unroll.npz",
+      "sha256": "de2adb71480338aa66509704f8e7855e7db36ab5a8710dc0f4814be827324fb9"
+    },
+    {
+      "bytes": 221082,
+      "path": "raw_predictions/synthetic_test_pile_up_full_sdo_unroll.npz",
+      "sha256": "8f391bf3fcc5598e09cf85f7d0b8973bd1a30fd573ea73544d56dc46de0e95db"
+    },
+    {
+      "bytes": 84156,
+      "path": "raw_predictions/synthetic_test_shape_mismatch_full_sdo_unroll.npz",
+      "sha256": "b0dde06cd7397919da61c79881e8182cce889e6c60c64caef4b12e96a38c15f8"
+    },
+    {
+      "bytes": 35846,
+      "path": "raw_predictions/synthetic_validation_noise_full_sdo_unroll.npz",
+      "sha256": "a3f0a9213675393b29044dba8290262dc65943b73b6c6e7e1595a9eece745e9c"
+    },
+    {
+      "bytes": 41330,
+      "path": "raw_predictions/synthetic_validation_nominal_full_sdo_unroll.npz",
+      "sha256": "4f17ac5ffe8903dbd784a25b9bd147c42dff6f1948f71c9ebc9bbb2cb66a5036"
+    },
+    {
+      "bytes": 116709,
+      "path": "raw_predictions/synthetic_validation_pile_up_full_sdo_unroll.npz",
+      "sha256": "6ca997744807a2f5d054ca3741847f0bc02a8ebff8fdca3f913d6bf016666388"
+    },
+    {
+      "bytes": 44869,
+      "path": "raw_predictions/synthetic_validation_shape_mismatch_full_sdo_unroll.npz",
+      "sha256": "941b6ccd2b9219e9f24c11334bb203fc6765c98a8a9a14c4ddb77ddeb5a951d3"
+    },
+    {
+      "bytes": 10431,
+      "path": "run_metadata.json",
+      "sha256": "e029c4868fc8dfc9189c25b3805e13a27076c47ac4b0c2b5802c6af923172ff3"
+    },
+    {
+      "bytes": 830,
+      "path": "selected_thresholds.json",
+      "sha256": "e865853dff8b74f80b62244d0bd918248a8a0977b080c06dc7a169aebaaa0410"
+    },
+    {
+      "bytes": 15980,
+      "path": "threshold_search.csv",
+      "sha256": "b1ff6c7b24025b6ed1e6a1d0db043e59d5d31babab469d9437326aceae534c7b"
+    },
+    {
+      "bytes": 1502519,
+      "path": "trace_metrics.csv",
+      "sha256": "64504bc5a1e3cf32cb187367efc2b31b633aebcaeb6ce875e445c7a656a83c91"
+    },
+    {
+      "bytes": 834393,
+      "path": "truth_events.csv",
+      "sha256": "97d98834f9eff669f714f69510d61167a16c9b3854d68be17c2485d6fd5b2936"
+    }
+  ]
+}

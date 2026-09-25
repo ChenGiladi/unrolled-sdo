@@ -83,6 +83,10 @@ def infer_numpy(
     network but is intended for long one-dimensional traces on a CPU.
     """
 
+    if parameters.get("variant") == "per_atom_deconvolution":
+        if kernel_override is not None:
+            raise ValueError("the per-atom estimator builds its own kernels; no override")
+        return infer_per_atom_numpy(y, parameters, return_history=return_history)
     if parameters.get("variant") == "alpha_energy_poisson":
         return infer_full_numpy(
             y,
@@ -291,3 +295,259 @@ def merge_events(
         out_a.append(float(a[start:stop].sum()))
         start = stop
     return np.asarray(out_p, dtype=np.int64), np.asarray(out_a, dtype=np.float64)
+
+
+def _per_atom_kernels_numpy(
+    length: int, kappa: np.ndarray, beta: np.ndarray
+) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+    """Row-wise L2-normalized Gamma kernels and derivatives (NumPy twin of the model)."""
+
+    kappa = np.asarray(kappa, dtype=np.float64).reshape(-1, 1)
+    beta = np.asarray(beta, dtype=np.float64).reshape(-1, 1)
+    t = np.arange(length, dtype=np.float64)[None, :]
+    log_t = np.log(np.maximum(t, 1.0))
+    raw = np.exp(kappa * log_t - beta * t)
+    raw[:, 0] = 0.0
+    norm = np.maximum(np.linalg.norm(raw, axis=1, keepdims=True), 1e-8)
+    h = raw / norm
+    draw_kappa = raw * log_t
+    draw_beta = -raw * t
+    dh_kappa = (draw_kappa - h * np.sum(h * draw_kappa, axis=1, keepdims=True)) / norm
+    dh_beta = (draw_beta - h * np.sum(h * draw_beta, axis=1, keepdims=True)) / norm
+    return h, dh_kappa, dh_beta
+
+
+def _per_atom_synthesis_numpy(code: np.ndarray, kernels: np.ndarray, active: np.ndarray) -> np.ndarray:
+    samples = code.size
+    length = kernels.shape[1]
+    out = np.zeros(samples, dtype=np.float64)
+    for row, position in enumerate(active):
+        stop = min(samples, int(position) + length)
+        out[position:stop] += code[position] * kernels[row, : stop - position]
+    return out
+
+
+def infer_per_atom_numpy(
+    y: np.ndarray,
+    parameters: dict[str, Any],
+    *,
+    return_history: bool = False,
+) -> dict[str, Any]:
+    """CPU twin of :class:`sdo_unroll.model.PerAtomSDOUnroll`.
+
+    Per-atom kernels are built only for atoms that carry an occurrence, so the
+    cost follows the number of candidate events.  The returned ``code`` uses
+    the common convention of the evaluator (pulse area divided by the area of
+    the exported shared kernel); ``code_l2`` keeps the model's own units.
+    """
+
+    from .baselines import robust_noise_sigma
+
+    y = np.asarray(y, dtype=np.float64).reshape(-1)
+    samples = y.size
+    length = int(parameters["kernel_length"])
+    preconditioner = str(parameters.get("preconditioner", "wiener"))
+    shape_mode = str(parameters.get("shape_mode", "per_atom"))
+    shape_init = str(parameters.get("shape_init", "bank"))
+    marquardt = float(parameters.get("marquardt", 0.01))
+    # exports written before the unit-gain option carry no field and used the plain operator
+    unit_gain = str(parameters.get("wiener_gain", "none")) == "unit"
+    occurrence_snr = str(parameters.get("occurrence_score", "amplitude")) == "snr"
+    max_kappa_step = float(parameters.get("max_kappa_step", 1.0))
+    max_beta_step = float(parameters.get("max_beta_step", 0.05))
+    eps_floor = float(parameters.get("eps_floor", 0.02))
+    step_alpha = np.asarray(parameters["steps_alpha"], dtype=np.float64)
+    step_energy = np.asarray(parameters["steps_energy"], dtype=np.float64)
+    sparsity = np.asarray(parameters["sparsity_scales"], dtype=np.float64)
+    step_theta = np.asarray(parameters["steps_theta"], dtype=np.float64)
+    shrinkage = np.asarray(parameters["shrinkage"], dtype=np.float64)
+    eps_scales = np.asarray(parameters["eps_scales"], dtype=np.float64)
+    detection_level = float(np.asarray(parameters["detection_level"]).reshape(-1)[0])
+    temperature = float(np.asarray(parameters["temperature"]).reshape(-1)[0])
+    kappa0 = float(parameters["kappa"])
+    beta0 = float(parameters["beta"])
+    bounds = parameters["kernel_bounds"]
+    shared_h = _per_atom_kernels_numpy(length, np.asarray([kappa0]), np.asarray([beta0]))[0][0]
+    nfft = 1 << (samples + length - 2).bit_length()
+    transfer = rfft(shared_h, n=nfft)
+    power_transfer = np.abs(transfer) ** 2
+
+    sigma2 = robust_noise_sigma(y) ** 2
+    power = float(np.mean(y * y))
+    eps_hat = sigma2 / max(power - sigma2, eps_floor * sigma2 + 1e-12)
+
+    def wiener(signal: np.ndarray, eps: float) -> np.ndarray:
+        gain = np.conj(transfer) / (power_transfer + eps)
+        out = irfft(rfft(signal, n=nfft) * gain, n=nfft)[:samples]
+        if unit_gain:
+            out = out / irfft(power_transfer / (power_transfer + eps), n=nfft)[0]
+        return out
+
+    bank = np.asarray(parameters["initialization_bank"], dtype=np.float64)
+    bank_theta = np.asarray(parameters["bank_theta"], dtype=np.float64)
+    bank_correlation = _adjoint_kernel_bank(y, bank)
+    eps0 = float(eps_scales[0]) * eps_hat
+    if preconditioner == "wiener":
+        detect = wiener(y, eps0)
+    else:
+        detect = np.max(bank_correlation, axis=0)
+    radius = int(parameters.get("initialization_peak_radius", 3))
+    pooled = maximum_filter1d(detect, size=2 * radius + 1, mode="constant", cval=-np.inf)
+    peak_mask = detect >= pooled - 1e-7
+    score = detect
+    if occurrence_snr:
+        noise_gain = 1.0
+        if preconditioner == "wiener":
+            ratio = power_transfer / (power_transfer + eps0)
+            noise_gain = float(np.sqrt(max(irfft(ratio / (power_transfer + eps0), n=nfft)[0], 1e-30)))
+            if unit_gain:
+                noise_gain /= float(irfft(ratio, n=nfft)[0])
+        score = detect / (np.sqrt(sigma2) * noise_gain + 1e-12)
+    logits = np.clip((score - detection_level) / max(temperature, 1e-6), -50.0, 50.0)
+    alpha = (1.0 / (1.0 + np.exp(-logits))) * peak_mask
+    energy = np.maximum(detect, 0.0)
+    if shape_mode == "per_atom" and shape_init == "bank":
+        best = np.argmax(bank_correlation, axis=0)
+        kappa = bank_theta[best, 0].astype(np.float64)
+        beta = bank_theta[best, 1].astype(np.float64)
+    else:
+        kappa = np.full(samples, kappa0, dtype=np.float64)
+        beta = np.full(samples, beta0, dtype=np.float64)
+
+    def kernels_for(rows: np.ndarray) -> tuple[np.ndarray, np.ndarray, np.ndarray]:
+        return _per_atom_kernels_numpy(length, kappa[rows], beta[rows])
+
+    def synthesize(code: np.ndarray) -> np.ndarray:
+        active = np.flatnonzero(code != 0.0)
+        if active.size == 0:
+            return np.zeros(samples, dtype=np.float64)
+        return _per_atom_synthesis_numpy(code, kernels_for(active)[0], active)
+
+    def direction(residual: np.ndarray, eps: float) -> np.ndarray:
+        if preconditioner == "wiener":
+            return wiener(residual, eps)
+        everything = np.arange(samples)
+        kernels = kernels_for(everything)[0]
+        padded = np.concatenate([residual, np.zeros(length - 1)])
+        windows = np.lib.stride_tricks.sliding_window_view(padded, length)[:samples]
+        return np.sum(windows * kernels, axis=1)
+
+    history: list[dict[str, Any]] = []
+    if return_history:
+        history.append({"alpha": alpha.copy(), "energy": energy.copy()})
+    for layer in range(step_alpha.size):
+        eps = float(eps_scales[layer + 1]) * eps_hat
+        code = alpha * energy
+        grad_direction = direction(y - synthesize(code), eps)
+        _, penalty = _lambda_and_penalty_numpy(alpha)
+        alpha = np.clip(
+            alpha
+            + step_alpha[layer] * energy * grad_direction
+            - step_alpha[layer] * sparsity[layer] * penalty,
+            0.0,
+            1.0,
+        )
+        code = alpha * energy
+        grad_direction = direction(y - synthesize(code), eps)
+        energy = np.maximum(energy + step_energy[layer] * alpha * grad_direction, 0.0)
+        code = alpha * energy
+        residual = y - synthesize(code)
+        active = np.flatnonzero(alpha > 0.0)
+        if active.size:
+            _, dh_kappa, dh_beta = kernels_for(active)
+            padded = np.concatenate([residual, np.zeros(length - 1)])
+            windows = np.lib.stride_tricks.sliding_window_view(padded, length)[active]
+            x = code[active][:, None]
+            jk = x * dh_kappa
+            jb = x * dh_beta
+            a11 = np.sum(jk * jk, axis=1)
+            a22 = np.sum(jb * jb, axis=1)
+            a12 = np.sum(jk * jb, axis=1)
+            b1 = np.sum(jk * windows, axis=1)
+            b2 = np.sum(jb * windows, axis=1)
+            if shape_mode == "shared":
+                a11, a22, a12, b1, b2 = (np.sum(v, keepdims=True) for v in (a11, a22, a12, b1, b2))
+            a11d = a11 * (1.0 + marquardt) + 1e-12
+            a22d = a22 * (1.0 + marquardt) + 1e-12
+            det = a11d * a22d - a12 * a12
+            d_kappa = np.clip((a22d * b1 - a12 * b2) / det, -max_kappa_step, max_kappa_step)
+            d_beta = np.clip((a11d * b2 - a12 * b1) / det, -max_beta_step, max_beta_step)
+            if shape_mode == "shared":
+                kappa = kappa + step_theta[layer] * float(d_kappa[0])
+                beta = beta + step_theta[layer] * float(d_beta[0])
+            else:
+                gate = alpha[active]
+                total = max(float(np.sum(code)), 1e-8)
+                kappa_bar = float(np.sum(code * kappa)) / total
+                beta_bar = float(np.sum(code * beta)) / total
+                kappa[active] = (
+                    kappa[active]
+                    + step_theta[layer] * gate * d_kappa
+                    - shrinkage[layer] * gate * (kappa[active] - kappa_bar)
+                )
+                beta[active] = (
+                    beta[active]
+                    + step_theta[layer] * gate * d_beta
+                    - shrinkage[layer] * gate * (beta[active] - beta_bar)
+                )
+            kappa = np.clip(kappa, bounds["kappa_min"], bounds["kappa_max"])
+            beta = np.clip(beta, bounds["beta_min"], bounds["beta_max"])
+        if return_history:
+            history.append({"alpha": alpha.copy(), "energy": energy.copy()})
+
+    code = alpha * energy
+    network_code = code.copy()
+    refit = parameters.get("final_refit")
+    if refit:
+        # Parameter-free final step, as in the alternating solver's second phase: nonnegative
+        # least-squares refit of the amplitudes of the atoms the network declares occupied,
+        # with their own per-atom shapes.
+        if refit.get("support") != "occurrence" or refit.get("method") != "nnls":
+            raise ValueError("unsupported final_refit settings")
+        from scipy.optimize import nnls
+
+        support = np.flatnonzero(alpha > float(refit.get("occurrence_threshold", 0.5)))
+        code = np.zeros(samples, dtype=np.float64)
+        if support.size:
+            support_kernels = kernels_for(support)[0]
+            design = np.zeros((samples, support.size), dtype=np.float64)
+            for column, position in enumerate(support):
+                stop = min(samples, int(position) + length)
+                design[position:stop, column] = support_kernels[column, : stop - position]
+            amplitudes, _ = nnls(design, y)
+            code[support] = amplitudes
+    active = np.flatnonzero(code != 0.0)
+    reconstruction = synthesize(code)
+    area_ratio = np.ones(samples, dtype=np.float64)
+    if active.size:
+        area_ratio[active] = kernels_for(active)[0].sum(axis=1) / float(shared_h.sum())
+    common_code = code * area_ratio
+    occurrence_lambda_delta, _ = _lambda_and_penalty_numpy(alpha)
+    lambda_delta = occurrence_lambda_delta
+    rate_calibration = parameters.get("rate_calibration")
+    if rate_calibration is not None:
+        if rate_calibration.get("method") != "waveform_integral_expected_event_area":
+            raise ValueError("unsupported rate_calibration method")
+        mean_event_area = float(rate_calibration["mean_event_area_scaled"])
+        expected_events = max(float(np.sum(y)) / mean_event_area, 0.0)
+        calibrated = float(np.clip(expected_events / y.size, 1e-7, 1.0 - 1e-5))
+        lambda_delta = float(-np.log1p(-calibrated))
+    result: dict[str, Any] = {
+        "alpha": alpha,
+        "energy": energy,
+        "code": common_code,
+        "code_l2": code,
+        "network_code_l2": network_code,
+        "lambda_delta": lambda_delta,
+        "occurrence_lambda_delta": occurrence_lambda_delta,
+        "reconstruction": reconstruction,
+        "kernel": shared_h,
+        "kappa": kappa0,
+        "beta": beta0,
+        "atom_kappa": kappa,
+        "atom_beta": beta,
+        "eps_hat": eps_hat,
+    }
+    if return_history:
+        result["history"] = history
+    return result

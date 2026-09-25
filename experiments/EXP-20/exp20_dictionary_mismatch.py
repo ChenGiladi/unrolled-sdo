@@ -28,13 +28,13 @@ import numpy as np  # noqa: E402
 HERE = Path(__file__).resolve().parent
 EXPS = HERE.parent
 def _find_repo_root():
-    import pathlib
-    p = pathlib.Path(__file__).resolve()
+    """The nearest ancestor holding code/sdo_unroll: the paper folder or the repository root."""
+    p = Path(__file__).resolve()
     while p != p.parent:
         if (p / "code" / "sdo_unroll").is_dir():
             return p
         p = p.parent
-    raise RuntimeError("could not locate repository root containing code/sdo_unroll")
+    raise RuntimeError("could not locate the root containing code/sdo_unroll")
 
 
 ROOT = _find_repo_root()
@@ -55,9 +55,10 @@ E17 = _load("e17", EXPS / "EXP-17" / "exp17_all_arms_ctp1.py")
 E19 = _load("e19", EXPS / "EXP-19" / "exp19_terminal_confirmation.py")
 
 sys.path.insert(0, str(ROOT / "code"))
-from sdo_unroll.baselines import robust_noise_sigma  # noqa: E402
+from sdo_unroll.baselines import adaptive_deconvolution, robust_noise_sigma  # noqa: E402
 from sdo_unroll.classical_sdo import run_classical_sdo, solver_seed_for_trace  # noqa: E402
 from sdo_unroll.data import SyntheticConfig, simulate_example  # noqa: E402
+from sdo_unroll.inference import infer_numpy  # noqa: E402
 from scripts.controlled_benchmark_v4 import (  # noqa: E402
     SigmaAdaptiveClassicalSDOConfig,
     sigma_adaptive_sparsity_scale,
@@ -74,12 +75,28 @@ TIMING_TRACES, TIMING_REPEATS, TIMING_WARMUP = 48, 5, 10
 
 ARMS = ("unrolled_k1", "unrolled_k7", "untrained_s3_fixed",
         "untrained_s15_fixed", "untrained_s3_oracle", "classical_adaptive")
+# opt-in arms (requested with --arms; not part of the frozen protocol): the untrained regularized
+# deconvolution of the per-atom network with the nominal response and eps = 2 * eps_hat (EXP-21 probe),
+# without and with a nonnegative least-squares refit of its local maxima
+OPTIONAL_ARMS = ("untrained_deconvolution", "untrained_deconvolution_refit")
 
 
 # Sweep direction in the (kappa, beta) plane through the nominal point. "line" is the frozen
 # protocol (both parameters move, peak time kappa/beta almost constant); "kappa" and "beta" move one
 # parameter at a time and change the pulse's time scale. Set from the command line in main().
 DIRECTION = "line"
+# Optional per-atom estimator (exported PerAtomSDOUnroll JSON); set from --per-atom-params.
+PER_ATOM_PARAMS = None
+
+
+def per_atom_forward(y):
+    """Per-atom estimator: code in the common convention and the code-weighted mean shape."""
+    out = infer_numpy(np.asarray(y, dtype=np.float64), PER_ATOM_PARAMS)
+    weights = out["code_l2"]
+    total = max(float(weights.sum()), 1e-12)
+    return (out["code"],
+            float(np.sum(weights * out["atom_kappa"]) / total),
+            float(np.sum(weights * out["atom_beta"]) / total))
 
 
 def kappa_beta(t):
@@ -103,7 +120,6 @@ def dictionary_correlation(klen, kappa, beta):
             atom = E14.gamma_kernel(klen, k, b)
             best = max(best, float(np.dot(true, atom / np.linalg.norm(atom))))
     return float(np.dot(true, fixed)), best
-
 
 
 # ------------- forward pass that also returns the recovered (kappa, beta) -------------
@@ -215,7 +231,7 @@ def build_level_arms(params, t):
     k_true, b_true = kappa_beta(t)
     kr = tuple(k / KAPPA0 for k in E14.BANK_KAPPAS)      # (0.875, 1.0, 1.125)
     br = tuple(b / BETA0 for b in E14.BANK_BETAS)        # (0.75, 1.0, 1.25)
-    return {
+    arms = {
         "unrolled_k1": lambda y: forward_theta(y, params, 1),
         "unrolled_k7": lambda y: forward_theta(y, params, 7),
         "untrained_s3_fixed": untrained_fn(klen, E14.KAPPA_FIXED, E14.BETA_FIXED, 3,
@@ -226,6 +242,12 @@ def build_level_arms(params, t):
                                             tuple(k_true * r for r in kr),
                                             tuple(b_true * r for r in br)),
     }
+    if PER_ATOM_PARAMS is not None:
+        arms["per_atom"] = per_atom_forward
+    nominal_kernel = E14.gamma_kernel(klen, KAPPA0, BETA0)
+    arms["untrained_deconvolution"] = lambda y: adaptive_deconvolution(y, nominal_kernel)["code"]
+    arms["untrained_deconvolution_refit"] = lambda y: adaptive_deconvolution(y, nominal_kernel, refit=True)["code"]
+    return {name: fn for name, fn in arms.items() if name in ARMS}
 
 
 # ---------------------------------- driver ----------------------------------
@@ -239,8 +261,22 @@ def main():
                      help="alternative exported checkpoint (deployment JSON) for the two unrolled arms; default: the deployed model")
     ap_.add_argument("--tag", default="",
                      help="suffix for the output file when --params is used, e.g. 'extreme' -> metrics_<direction>_extreme.json")
+    ap_.add_argument("--per-atom-params", type=Path, default=None,
+                     help="exported PerAtomSDOUnroll JSON; adds the arm 'per_atom'")
+    ap_.add_argument("--arms", nargs="+", default=None,
+                     help="run only these arms (same seeded draws, so results pair with a full run)")
     _args = ap_.parse_args()
+    global ARMS, PER_ATOM_PARAMS
     DIRECTION = _args.direction
+    if _args.per_atom_params is not None:
+        PER_ATOM_PARAMS = json.loads(_args.per_atom_params.read_text(encoding="utf-8"))
+        ARMS = ARMS + ("per_atom",)
+    if _args.arms is not None:
+        ARMS = ARMS + tuple(a for a in OPTIONAL_ARMS if a in _args.arms)
+        unknown = set(_args.arms) - set(ARMS)
+        if unknown:
+            raise SystemExit(f"unknown arms: {sorted(unknown)}")
+        ARMS = tuple(a for a in ARMS if a in _args.arms)
     if _args.params is not None:
         E16.PARAMS_JSON = _args.params.resolve()
     sys.setrecursionlimit(10000)
@@ -278,7 +314,7 @@ def main():
                     else:
                         for i in range(sig.shape[0]):
                             out = fns[arm](sig[i])
-                            if arm.startswith("unrolled"):
+                            if arm.startswith("unrolled") or arm == "per_atom":
                                 c, kk, bb = out
                                 if split == "test":
                                     thetas.append((kk, bb))
@@ -315,12 +351,13 @@ def main():
         sig, truths, ids, cfg, _sd = (*make_split(cfgd, DEV_SEEDS[0] + 70_000
                                                   + 1_009 * LEVELS.index(t), 32, "diag"), 0)
         order = {}
-        for a in ("unrolled_k1", "unrolled_k7", "untrained_s3_fixed",
-                  "untrained_s15_fixed", "untrained_s3_oracle"):
+        for a in [x for x in ("unrolled_k1", "unrolled_k7", "untrained_s3_fixed",
+                              "untrained_s15_fixed", "untrained_s3_oracle", "per_atom")
+                  if x in fns]:
             seqs = []
             for i in range(sig.shape[0]):
                 o = fns[a](sig[i])
-                c = o[0] if a.startswith("unrolled") else o
+                c = o[0] if (a.startswith("unrolled") or a == "per_atom") else o
                 seqs.append(E16.trace_table(c, truths[i])["pos"])
             order[a] = seqs
         pairs = {}
@@ -363,7 +400,7 @@ def main():
         }
 
     contrast = {}
-    for arm in ARMS:
+    for arm in ARMS if "unrolled_k7" in ARMS else ():
         if arm == "unrolled_k7":
             continue
         contrast[f"unrolled_k7_minus_{arm}"] = {
@@ -377,7 +414,7 @@ def main():
             } for t in LEVELS}
 
     recovered = {}
-    for arm in ("unrolled_k1", "unrolled_k7"):
+    for arm in [a for a in ("unrolled_k1", "unrolled_k7", "per_atom") if a in ARMS]:
         recovered[arm] = {}
         for t in LEVELS:
             v = [theta_rec[(arm, t, s)] for s in DEV_SEEDS if (arm, t, s) in theta_rec]
@@ -415,6 +452,8 @@ def main():
     if _args.tag:   # tagged runs are always named by direction: metrics_<direction>_<tag>.json
         out_name = f"metrics_{DIRECTION}_{_args.tag}.json"
         out["checkpoint"] = str(E16.PARAMS_JSON)
+        if _args.per_atom_params is not None:
+            out["per_atom_checkpoint"] = str(_args.per_atom_params.resolve())
     (HERE / out_name).write_text(json.dumps(out, indent=2))
 
     print("\n" + "=" * 78)
@@ -424,27 +463,27 @@ def main():
         print(arm.ljust(21) + "".join(f"{curves[arm]['average_precision'][f'{t:+.1f}']:8.4f}"
                                       for t in LEVELS))
     print("\nunrolled_k7 minus arm, AP"); print(hdr)
-    for arm in ARMS:
+    for arm in ARMS if "unrolled_k7" in ARMS else ():
         if arm == "unrolled_k7":
             continue
         c = contrast[f"unrolled_k7_minus_{arm}"]
         print(arm.ljust(21) + "".join(f"{c[f'{t:+.1f}']['delta_ap']:+8.4f}" for t in LEVELS))
     print("\nrecovered shape vs true  (kill condition: kappa must move toward the truth)")
     print("true kappa".ljust(21) + "".join(f"{kappa_beta(t)[0]:8.2f}" for t in LEVELS))
-    for a in ("unrolled_k1", "unrolled_k7"):
+    for a in recovered:
         print(f"{a} kappa".ljust(21) + "".join(
             f"{recovered[a][f'{t:+.1f}']['recovered_kappa']:8.2f}" for t in LEVELS))
     print("true beta".ljust(21) + "".join(f"{kappa_beta(t)[1]:8.3f}" for t in LEVELS))
-    for a in ("unrolled_k1", "unrolled_k7"):
+    for a in recovered:
         print(f"{a} beta".ljust(21) + "".join(
             f"{recovered[a][f'{t:+.1f}']['recovered_beta']:8.3f}" for t in LEVELS))
 
     print("\nfraction of traces with IDENTICAL peak ordering (explains exact AP ties)")
-    keys = sorted(rank_diag[f"{LEVELS[0]:+.1f}"])
+    keys = sorted(rank_diag[f"{LEVELS[0]:+.1f}"]) if rank_diag else []
     for k in keys:
         print("  " + k.ljust(46) + "".join(f"{rank_diag[f'{t:+.1f}'][k]:8.2f}" for t in LEVELS))
     print("\nlatency ms:", {a: round(v["median_ms"], 4) for a, v in latency.items()})
-    print("WROTE", HERE / "metrics.json")
+    print("WROTE", HERE / out_name)
 
 
 if __name__ == "__main__":

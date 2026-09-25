@@ -53,8 +53,14 @@ class ClassicalSDOConfig:
     kappa_bounds: tuple[float, float] = (1.5, 5.5)
     beta_bounds: tuple[float, float] = (0.06, 0.22)
     sigma_floor_raw_adc: float = 1e-6
+    # "per_atom" is the preserved solver.  "shared" keeps Phase 1 and the NNLS
+    # amplitude refit but refines one (kappa, beta) shared by every active atom;
+    # "support_only" stops after Phase 1 (fixed shared template, no refit).
+    shape_mode: str = "per_atom"
 
     def validate(self) -> None:
+        if self.shape_mode not in {"per_atom", "shared", "support_only"}:
+            raise ValueError("shape_mode must be per_atom, shared, or support_only")
         if self.n_iterations_fast != 300:
             raise ValueError("controlled classical SDO requires 300 fast iterations")
         if (self.n_outer_refine, self.n_inner_refine) != (5, 10):
@@ -213,6 +219,94 @@ def _dictionary_areas(
     return areas
 
 
+def _fit_hybrid_shared_shape(optimizer: Any, y: np.ndarray, cfg: ClassicalSDOConfig) -> dict[str, Any]:
+    """Preserved ``fit_hybrid`` with Phase 2 restricted to one shape per trace.
+
+    Phase 1 (support identification) and the NNLS amplitude step are the
+    preserved implementation's.  The per-atom shape gradient of the original is
+    replaced by its mean over the active atoms, applied to a single (kappa,
+    beta) shared by all of them, with the same prior term, step, and bounds.
+    """
+
+    from scipy.optimize import nnls
+    from scipy.special import digamma
+
+    reference = _load_reference_module()
+    fast = optimizer.fit_fast(
+        y,
+        n_iterations=cfg.n_iterations_fast,
+        step_alpha=cfg.step_alpha,
+        step_e=cfg.step_energy,
+        lam_init=cfg.lam_init_per_second,
+        verbose=False,
+    )
+    support = np.where(fast["alpha"] > cfg.alpha_threshold)[0]
+    if support.size == 0:
+        return fast
+    samples, length = int(optimizer.N), int(optimizer.max_pulse_len)
+    prior_kappa, prior_beta = (float(v) for v in optimizer.theta_prior.mean)
+    var_kappa, var_beta = (float(v) for v in optimizer.theta_prior.var)
+    kappa, beta = prior_kappa, prior_beta
+    x_reduced = np.asarray(fast["e"], dtype=float)[support].copy()
+    best_cost, best_x, best_theta = np.inf, x_reduced.copy(), (kappa, beta)
+    t_pulse = np.arange(length, dtype=float)
+    for _ in range(cfg.n_outer_refine):
+        dictionary = np.zeros((samples, support.size), dtype=float)
+        pulse = reference.gamma_pulse(t_pulse, kappa, beta)
+        for j, m in enumerate(support):
+            end = min(m + length, samples)
+            dictionary[m:end, j] = pulse[: end - m]
+        x_reduced, _ = nnls(dictionary, y)
+        for _ in range(cfg.n_inner_refine):
+            residual = y - dictionary @ x_reduced
+            grad_kappa = grad_beta = 0.0
+            used = 0
+            for j, m in enumerate(support):
+                if x_reduced[j] < 1e-8:
+                    continue
+                end = min(m + length, samples)
+                t_local = np.arange(end - m, dtype=float)
+                pulse_j = reference.gamma_pulse(t_local, kappa, beta)
+                with np.errstate(divide="ignore", invalid="ignore"):
+                    log_bt = np.log(np.maximum(beta * t_local, 1e-16))
+                d_kappa = pulse_j * (log_bt - digamma(kappa + 1.0))
+                d_beta = pulse_j * ((kappa + 1.0) / max(beta, 1e-12) - t_local)
+                d_kappa[0] = 0.0
+                d_beta[0] = 0.0
+                segment = residual[m:end]
+                grad_kappa += -x_reduced[j] * np.sum(d_kappa * segment) / optimizer.sigma**2
+                grad_beta += -x_reduced[j] * np.sum(d_beta * segment) / optimizer.sigma**2
+                used += 1
+            if used == 0:
+                break
+            grad_kappa = grad_kappa / used + 0.1 * (kappa - prior_kappa) / var_kappa
+            grad_beta = grad_beta / used + 0.1 * (beta - prior_beta) / var_beta
+            kappa = float(np.clip(kappa - cfg.theta_learning_rate * grad_kappa, *optimizer.kappa_bounds))
+            beta = float(np.clip(beta - cfg.theta_learning_rate * grad_beta, *optimizer.beta_bounds))
+        cost = 0.5 * np.sum((y - dictionary @ x_reduced) ** 2) / optimizer.sigma**2
+        if cost < best_cost:
+            best_cost, best_x, best_theta = cost, x_reduced.copy(), (kappa, beta)
+    alpha_full = np.zeros(optimizer.M, dtype=float)
+    e_full = np.zeros(optimizer.M, dtype=float)
+    x_full = np.zeros(optimizer.M, dtype=float)
+    theta_full = np.tile(np.asarray(optimizer.theta_prior.mean, dtype=float).reshape(1, 2), (optimizer.M, 1))
+    for j, m in enumerate(support):
+        if best_x[j] > 1e-8:
+            alpha_full[m] = 1.0
+            e_full[m] = best_x[j]
+            x_full[m] = best_x[j]
+            theta_full[m] = best_theta
+    final = reference.build_dictionary_gamma(samples, theta_full, max_pulse_len=length)
+    return {
+        "x": x_full,
+        "alpha": alpha_full,
+        "e": e_full,
+        "theta": theta_full,
+        "lambda": np.array(optimizer.update_lambda_closed_form(alpha_full)),
+        "y_hat": final @ x_full,
+    }
+
+
 def run_classical_sdo(
     signal: np.ndarray,
     common_l2_kernel: np.ndarray,
@@ -278,19 +372,31 @@ def run_classical_sdo(
         np.random.seed(int(solver_seed) % (2**32))
         try:
             started = time.perf_counter_ns()
-            result = optimizer.fit_hybrid(
-                raw_adc,
-                n_iterations_fast=cfg.n_iterations_fast,
-                n_outer_refine=cfg.n_outer_refine,
-                n_inner_refine=cfg.n_inner_refine,
-                step_alpha=cfg.step_alpha,
-                step_e=cfg.step_energy,
-                step_theta=cfg.step_theta,
-                lam_init=cfg.lam_init_per_second,
-                alpha_threshold=cfg.alpha_threshold,
-                theta_lr=cfg.theta_learning_rate,
-                verbose=False,
-            )
+            if cfg.shape_mode == "shared":
+                result = _fit_hybrid_shared_shape(optimizer, raw_adc, cfg)
+            elif cfg.shape_mode == "support_only":
+                result = optimizer.fit_fast(
+                    raw_adc,
+                    n_iterations=cfg.n_iterations_fast,
+                    step_alpha=cfg.step_alpha,
+                    step_e=cfg.step_energy,
+                    lam_init=cfg.lam_init_per_second,
+                    verbose=False,
+                )
+            else:
+                result = optimizer.fit_hybrid(
+                    raw_adc,
+                    n_iterations_fast=cfg.n_iterations_fast,
+                    n_outer_refine=cfg.n_outer_refine,
+                    n_inner_refine=cfg.n_inner_refine,
+                    step_alpha=cfg.step_alpha,
+                    step_e=cfg.step_energy,
+                    step_theta=cfg.step_theta,
+                    lam_init=cfg.lam_init_per_second,
+                    alpha_threshold=cfg.alpha_threshold,
+                    theta_lr=cfg.theta_learning_rate,
+                    verbose=False,
+                )
             elapsed.append((time.perf_counter_ns() - started) * 1e-9)
         finally:
             np.random.set_state(state)
