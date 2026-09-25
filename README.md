@@ -11,10 +11,12 @@ and what repairs it, and states the comparator specification such benchmarks nee
 
 This branch adds the per-atom unrolled SDO of the journal manuscript: one Gamma
 shape per atom refined by damped Gauss-Newton steps, occurrence and energy updates
-along a regularized deconvolution of the residual whose regularization is the
+along a Wiener deconvolution of the residual whose regularization is the
 noise-to-pulse power ratio estimated from each signal, and a nonnegative
-least-squares refit of the occupied atoms. It also adds two untrained comparators,
-the same deconvolution without and with that refit, every benchmark run of the
+least-squares refit of the occupied atoms. It also adds the paper's one-pass
+Wiener-deconvolution ablation, the network's deconvolution applied once without
+layers or training, without and with that refit (benchmark methods
+`untrained_deconvolution` and `untrained_deconvolution_refit`), every benchmark run of the
 revision in two seed namespaces, the pile-up diagnosis, threshold-rule,
 response-mismatch, and development-variant experiments (EXP-20 to EXP-23), and a
 signal-level paired bootstrap. `experiments/journal_audit/README.md` lists what

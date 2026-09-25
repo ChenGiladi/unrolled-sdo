@@ -1,0 +1,89 @@
+{
+  "per_arm": {
+    "unrolled": {
+      "n_pairs": 2342,
+      "median_abs_pct_err": 15.669601356933441
+    },
+    "ista_15": {
+      "n_pairs": 2049,
+      "median_abs_pct_err": 6.771482267838281
+    },
+    "ista_30": {
+      "n_pairs": 2148,
+      "median_abs_pct_err": 6.7997725309229455
+    },
+    "ista_80": {
+      "n_pairs": 2286,
+      "median_abs_pct_err": 6.934535119727592
+    },
+    "matched_filter": {
+      "n_pairs": 1866,
+      "median_abs_pct_err": 6.915013749031124
+    }
+  },
+  "constants": {
+    "signal_scale_adc": 200.0,
+    "energy_kev_per_adc": 0.089,
+    "tolerance": 5
+  },
+  "common_subset": {
+    "n_events": 1272,
+    "arms": {
+      "unrolled": {
+        "median_abs_pct_err": 4.7713744229460895
+      },
+      "ista_15": {
+        "median_abs_pct_err": 4.8890743889352155
+      },
+      "ista_30": {
+        "median_abs_pct_err": 4.606096293648726
+      },
+      "ista_80": {
+        "median_abs_pct_err": 4.486210214393978
+      },
+      "matched_filter": {
+        "median_abs_pct_err": 5.324815475319049
+      }
+    }
+  },
+  "comparisons": {
+    "ista_15": {
+      "median_paired_diff_pct_points": 0.3252672959724866,
+      "ci_lo": -0.11464376115552521,
+      "ci_hi": 0.6644065748962473,
+      "wilcoxon_p": 4.5451515489787326e-07,
+      "alpha_bonferroni": 0.0125,
+      "verdict": "not distinguishable"
+    },
+    "ista_30": {
+      "median_paired_diff_pct_points": 0.10497481012941012,
+      "ci_lo": -0.2920193410461249,
+      "ci_hi": 0.49252829813237153,
+      "wilcoxon_p": 2.066643195875266e-07,
+      "alpha_bonferroni": 0.0125,
+      "verdict": "not distinguishable"
+    },
+    "ista_80": {
+      "median_paired_diff_pct_points": -0.127793255726244,
+      "ci_lo": -0.32276218369679244,
+      "ci_hi": 0.022844320730747825,
+      "wilcoxon_p": 2.931048224245048e-08,
+      "alpha_bonferroni": 0.0125,
+      "verdict": "not distinguishable"
+    },
+    "matched_filter": {
+      "median_paired_diff_pct_points": -0.5441963593655943,
+      "ci_lo": -0.7545145339111783,
+      "ci_hi": 0.12721861363234432,
+      "wilcoxon_p": 1.3867969576123197e-08,
+      "alpha_bonferroni": 0.0125,
+      "verdict": "not distinguishable"
+    }
+  },
+  "decision": {
+    "unrolled_median_pct": 4.7713744229460895,
+    "best_other_median_pct": 4.486210214393978,
+    "relative_improvement": -0.06356461131428125,
+    "verdict": "NO MEANINGFUL ENERGY ADVANTAGE - baseline-specification framing is the honest home"
+  }
+}

@@ -1199,6 +1199,450 @@
     "rendered": "0.816",
     "source": "classical_support_only_shape_seed_9780000000 evaluation_summary.json"
   },
+  "\\CmpANoiAP": {
+    "json_path": "namespaces.benchmark.A.test.noise.ap",
+    "raw": 0.7048672990480384,
+    "rendered": "0.705",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpANoiF": {
+    "json_path": "namespaces.benchmark.A.test.noise.f1",
+    "raw": 0.8096740273396426,
+    "rendered": "0.810",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpANomAP": {
+    "json_path": "namespaces.benchmark.A.test.nominal.ap",
+    "raw": 0.8458295217297879,
+    "rendered": "0.846",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpANomF": {
+    "json_path": "namespaces.benchmark.A.test.nominal.f1",
+    "raw": 0.8803329864724245,
+    "rendered": "0.880",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpAPuAP": {
+    "json_path": "namespaces.benchmark.A.test.pile_up.ap",
+    "raw": 0.6470096171337756,
+    "rendered": "0.647",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpAPuF": {
+    "json_path": "namespaces.benchmark.A.test.pile_up.f1",
+    "raw": 0.6617012936103489,
+    "rendered": "0.662",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpAShpAP": {
+    "json_path": "namespaces.benchmark.A.test.shape_mismatch.ap",
+    "raw": 0.845685959180156,
+    "rendered": "0.846",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpAShpF": {
+    "json_path": "namespaces.benchmark.A.test.shape_mismatch.f1",
+    "raw": 0.88604898828541,
+    "rendered": "0.886",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpBNoiAP": {
+    "json_path": "namespaces.benchmark.B.test.noise.ap",
+    "raw": 0.6948808009417802,
+    "rendered": "0.695",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpBNoiF": {
+    "json_path": "namespaces.benchmark.B.test.noise.f1",
+    "raw": 0.8029197080291972,
+    "rendered": "0.803",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpBNomAP": {
+    "json_path": "namespaces.benchmark.B.test.nominal.ap",
+    "raw": 0.8465829168492554,
+    "rendered": "0.847",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpBNomF": {
+    "json_path": "namespaces.benchmark.B.test.nominal.f1",
+    "raw": 0.8847352024922118,
+    "rendered": "0.885",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpBPuAP": {
+    "json_path": "namespaces.benchmark.B.test.pile_up.ap",
+    "raw": 0.5533456521160725,
+    "rendered": "0.553",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpBPuF": {
+    "json_path": "namespaces.benchmark.B.test.pile_up.f1",
+    "raw": 0.6161698652511228,
+    "rendered": "0.616",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpBShpAP": {
+    "json_path": "namespaces.benchmark.B.test.shape_mismatch.ap",
+    "raw": 0.8455547321813669,
+    "rendered": "0.846",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpBShpF": {
+    "json_path": "namespaces.benchmark.B.test.shape_mismatch.f1",
+    "raw": 0.9073064340239912,
+    "rendered": "0.907",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpCNoiAP": {
+    "json_path": "namespaces.benchmark.C.test.noise.ap",
+    "raw": 0.8128549591544181,
+    "rendered": "0.813",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpCNoiF": {
+    "json_path": "namespaces.benchmark.C.test.noise.f1",
+    "raw": 0.7900763358778626,
+    "rendered": "0.790",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpCNomAP": {
+    "json_path": "namespaces.benchmark.C.test.nominal.ap",
+    "raw": 0.9058877476937263,
+    "rendered": "0.906",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpCNomF": {
+    "json_path": "namespaces.benchmark.C.test.nominal.f1",
+    "raw": 0.8632812500000001,
+    "rendered": "0.863",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpCPuAP": {
+    "json_path": "namespaces.benchmark.C.test.pile_up.ap",
+    "raw": 0.5498766486743656,
+    "rendered": "0.550",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpCPuF": {
+    "json_path": "namespaces.benchmark.C.test.pile_up.f1",
+    "raw": 0.6043194784026081,
+    "rendered": "0.604",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpCShpAP": {
+    "json_path": "namespaces.benchmark.C.test.shape_mismatch.ap",
+    "raw": 0.9160478369036847,
+    "rendered": "0.916",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpCShpF": {
+    "json_path": "namespaces.benchmark.C.test.shape_mismatch.f1",
+    "raw": 0.9008264462809917,
+    "rendered": "0.901",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDLayersPuAP": {
+    "json_path": "namespaces.benchmark: A minus B, pile-up AP",
+    "raw": 0.09366396501770313,
+    "rendered": "\\ensuremath{+0.094}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDLayersPuF": {
+    "json_path": "namespaces.benchmark: A minus B, pile-up F",
+    "raw": 0.04553142835922608,
+    "rendered": "\\ensuremath{+0.046}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDNetRefitPuAP": {
+    "json_path": "namespaces.benchmark: G minus A, pile-up AP",
+    "raw": 0.02404311894361999,
+    "rendered": "\\ensuremath{+0.024}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDNetRefitPuF": {
+    "json_path": "namespaces.benchmark: G minus A, pile-up F",
+    "raw": 0.0509860612555999,
+    "rendered": "\\ensuremath{+0.051}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDNoiAP": {
+    "json_path": "namespaces.benchmark.D.test.noise.ap",
+    "raw": 0.8154792260497636,
+    "rendered": "0.815",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDNoiF": {
+    "json_path": "namespaces.benchmark.D.test.noise.f1",
+    "raw": 0.8471337579617835,
+    "rendered": "0.847",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDNomAP": {
+    "json_path": "namespaces.benchmark.D.test.nominal.ap",
+    "raw": 0.9080873379447977,
+    "rendered": "0.908",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDNomF": {
+    "json_path": "namespaces.benchmark.D.test.nominal.f1",
+    "raw": 0.8950749464668094,
+    "rendered": "0.895",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDPuAP": {
+    "json_path": "namespaces.benchmark.D.test.pile_up.ap",
+    "raw": 0.5545792331410654,
+    "rendered": "0.555",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDPuF": {
+    "json_path": "namespaces.benchmark.D.test.pile_up.f1",
+    "raw": 0.6275659824046921,
+    "rendered": "0.628",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDRefitPuAP": {
+    "json_path": "namespaces.benchmark: E minus C, pile-up AP",
+    "raw": 0.08921667945709855,
+    "rendered": "\\ensuremath{+0.089}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDRefitPuF": {
+    "json_path": "namespaces.benchmark: E minus C, pile-up F",
+    "raw": 0.11820346817305671,
+    "rendered": "\\ensuremath{+0.118}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDShpAP": {
+    "json_path": "namespaces.benchmark.D.test.shape_mismatch.ap",
+    "raw": 0.9163173229176551,
+    "rendered": "0.916",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDShpF": {
+    "json_path": "namespaces.benchmark.D.test.shape_mismatch.f1",
+    "raw": 0.8774617067833699,
+    "rendered": "0.877",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDSupportPuAP": {
+    "json_path": "namespaces.benchmark: F minus E, pile-up AP",
+    "raw": 0.040178254332877694,
+    "rendered": "\\ensuremath{+0.040}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpDSupportPuF": {
+    "json_path": "namespaces.benchmark: F minus E, pile-up F",
+    "raw": 0.01852772752940257,
+    "rendered": "\\ensuremath{+0.019}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpENoiAP": {
+    "json_path": "namespaces.benchmark.E.test.noise.ap",
+    "raw": 0.7963757923864113,
+    "rendered": "0.796",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpENoiF": {
+    "json_path": "namespaces.benchmark.E.test.noise.f1",
+    "raw": 0.8258602711157457,
+    "rendered": "0.826",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpENomAP": {
+    "json_path": "namespaces.benchmark.E.test.nominal.ap",
+    "raw": 0.8893348914850536,
+    "rendered": "0.889",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpENomF": {
+    "json_path": "namespaces.benchmark.E.test.nominal.f1",
+    "raw": 0.86282722513089,
+    "rendered": "0.863",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpEPuAP": {
+    "json_path": "namespaces.benchmark.E.test.pile_up.ap",
+    "raw": 0.6390933281314641,
+    "rendered": "0.639",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpEPuF": {
+    "json_path": "namespaces.benchmark.E.test.pile_up.f1",
+    "raw": 0.7225229465756648,
+    "rendered": "0.723",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpEShpAP": {
+    "json_path": "namespaces.benchmark.E.test.shape_mismatch.ap",
+    "raw": 0.9050910085591557,
+    "rendered": "0.905",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpEShpF": {
+    "json_path": "namespaces.benchmark.E.test.shape_mismatch.f1",
+    "raw": 0.8733624454148471,
+    "rendered": "0.873",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpFNoiAP": {
+    "json_path": "namespaces.benchmark.F.test.noise.ap",
+    "raw": 0.7952259935785152,
+    "rendered": "0.795",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpFNoiF": {
+    "json_path": "namespaces.benchmark.F.test.noise.f1",
+    "raw": 0.8258602711157457,
+    "rendered": "0.826",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpFNomAP": {
+    "json_path": "namespaces.benchmark.F.test.nominal.ap",
+    "raw": 0.8948370970394647,
+    "rendered": "0.895",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpFNomF": {
+    "json_path": "namespaces.benchmark.F.test.nominal.f1",
+    "raw": 0.8731501057082451,
+    "rendered": "0.873",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpFPuAP": {
+    "json_path": "namespaces.benchmark.F.test.pile_up.ap",
+    "raw": 0.6792715824643418,
+    "rendered": "0.679",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpFPuF": {
+    "json_path": "namespaces.benchmark.F.test.pile_up.f1",
+    "raw": 0.7410506741050674,
+    "rendered": "0.741",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpFShpAP": {
+    "json_path": "namespaces.benchmark.F.test.shape_mismatch.ap",
+    "raw": 0.9130254932173313,
+    "rendered": "0.913",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpFShpF": {
+    "json_path": "namespaces.benchmark.F.test.shape_mismatch.f1",
+    "raw": 0.8743169398907104,
+    "rendered": "0.874",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpGNoiAP": {
+    "json_path": "namespaces.benchmark.G.test.noise.ap",
+    "raw": 0.6847412539277816,
+    "rendered": "0.685",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpGNoiF": {
+    "json_path": "namespaces.benchmark.G.test.noise.f1",
+    "raw": 0.8058761804826863,
+    "rendered": "0.806",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpGNomAP": {
+    "json_path": "namespaces.benchmark.G.test.nominal.ap",
+    "raw": 0.8357373279960368,
+    "rendered": "0.836",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpGNomF": {
+    "json_path": "namespaces.benchmark.G.test.nominal.f1",
+    "raw": 0.865702479338843,
+    "rendered": "0.866",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpGPuAP": {
+    "json_path": "namespaces.benchmark.G.test.pile_up.ap",
+    "raw": 0.6710527360773956,
+    "rendered": "0.671",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpGPuF": {
+    "json_path": "namespaces.benchmark.G.test.pile_up.f1",
+    "raw": 0.7126873548659488,
+    "rendered": "0.713",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpGShpAP": {
+    "json_path": "namespaces.benchmark.G.test.shape_mismatch.ap",
+    "raw": 0.8476513641827234,
+    "rendered": "0.848",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpGShpF": {
+    "json_path": "namespaces.benchmark.G.test.shape_mismatch.f1",
+    "raw": 0.9084967320261438,
+    "rendered": "0.908",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpHNoiAP": {
+    "json_path": "namespaces.benchmark.H.test.noise.ap",
+    "raw": 0.6999422550464671,
+    "rendered": "0.700",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpHNoiF": {
+    "json_path": "namespaces.benchmark.H.test.noise.f1",
+    "raw": 0.8045977011494252,
+    "rendered": "0.805",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpHNomAP": {
+    "json_path": "namespaces.benchmark.H.test.nominal.ap",
+    "raw": 0.8455728157778647,
+    "rendered": "0.846",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpHNomF": {
+    "json_path": "namespaces.benchmark.H.test.nominal.f1",
+    "raw": 0.8683127572016461,
+    "rendered": "0.868",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpHPuAP": {
+    "json_path": "namespaces.benchmark.H.test.pile_up.ap",
+    "raw": 0.6553128566321696,
+    "rendered": "0.655",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpHPuF": {
+    "json_path": "namespaces.benchmark.H.test.pile_up.f1",
+    "raw": 0.6877062706270626,
+    "rendered": "0.688",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpHShpAP": {
+    "json_path": "namespaces.benchmark.H.test.shape_mismatch.ap",
+    "raw": 0.8461875941562997,
+    "rendered": "0.846",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpHShpF": {
+    "json_path": "namespaces.benchmark.H.test.shape_mismatch.f1",
+    "raw": 0.9041394335511982,
+    "rendered": "0.904",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpLayersOtherAPmax": {
+    "json_path": "max over namespaces and non-pile-up regimes of |AP(B) - AP(A)|",
+    "raw": 0.00998649810625818,
+    "rendered": "0.010",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\CmpLayersOtherFmax": {
+    "json_path": "max over namespaces and non-pile-up regimes of |F1(B) - F1(A)|: removing the layers outside pile-up",
+    "raw": 0.02293842185660988,
+    "rendered": "0.023",
+    "source": "EXP-25 metrics.json"
+  },
   "\\CohBtop": {
     "json_path": "<h, h shifted by 5 samples> for (kappa, beta)=(3.2, 0.22)",
     "raw": 0.8968875234714819,
@@ -1216,6 +1660,12 @@
     "raw": 0.9674877764233123,
     "rendered": "0.97",
     "source": "EXP-14 kernel definition"
+  },
+  "\\CorrectedSameData": {
+    "json_path": "macro-F1(unrolled) - macro-F1(classical with its elevated-noise F1 replaced by EXP-02 arm B)",
+    "raw": 0.0535454119028016,
+    "rendered": "0.0535",
+    "source": "EXP-02 metrics.json + v3 analysis methods.*.f1"
   },
   "\\DFoneCIhalfMax": {
     "json_path": "largest paired 95% CI half-width over the eight Delta F1 cells of both runs, rounded UP to 3 d.p.",
@@ -4582,6 +5032,438 @@
     "raw": 0.811284046692607,
     "rendered": "0.811",
     "source": "fresh_confirmation_seed_9720000000 evaluation_summary.json"
+  },
+  "\\FrCmpANoiAP": {
+    "json_path": "namespaces.fresh.A.test.noise.ap",
+    "raw": 0.7571500757927369,
+    "rendered": "0.757",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpANoiF": {
+    "json_path": "namespaces.fresh.A.test.noise.f1",
+    "raw": 0.8346774193548387,
+    "rendered": "0.835",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpANomAP": {
+    "json_path": "namespaces.fresh.A.test.nominal.ap",
+    "raw": 0.8351537954643835,
+    "rendered": "0.835",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpANomF": {
+    "json_path": "namespaces.fresh.A.test.nominal.f1",
+    "raw": 0.8618556701030927,
+    "rendered": "0.862",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpAPuAP": {
+    "json_path": "namespaces.fresh.A.test.pile_up.ap",
+    "raw": 0.6296016849059543,
+    "rendered": "0.630",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpAPuF": {
+    "json_path": "namespaces.fresh.A.test.pile_up.f1",
+    "raw": 0.638983693591202,
+    "rendered": "0.639",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpAShpAP": {
+    "json_path": "namespaces.fresh.A.test.shape_mismatch.ap",
+    "raw": 0.8532527338668825,
+    "rendered": "0.853",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpAShpF": {
+    "json_path": "namespaces.fresh.A.test.shape_mismatch.f1",
+    "raw": 0.8782961460446247,
+    "rendered": "0.878",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpBNoiAP": {
+    "json_path": "namespaces.fresh.B.test.noise.ap",
+    "raw": 0.7484700080341591,
+    "rendered": "0.748",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpBNoiF": {
+    "json_path": "namespaces.fresh.B.test.noise.f1",
+    "raw": 0.837865055387714,
+    "rendered": "0.838",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpBNomAP": {
+    "json_path": "namespaces.fresh.B.test.nominal.ap",
+    "raw": 0.8328501491208581,
+    "rendered": "0.833",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpBNomF": {
+    "json_path": "namespaces.fresh.B.test.nominal.f1",
+    "raw": 0.8734439834024896,
+    "rendered": "0.873",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpBPuAP": {
+    "json_path": "namespaces.fresh.B.test.pile_up.ap",
+    "raw": 0.5408408195947906,
+    "rendered": "0.541",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpBPuF": {
+    "json_path": "namespaces.fresh.B.test.pile_up.f1",
+    "raw": 0.5975416336241078,
+    "rendered": "0.598",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpBShpAP": {
+    "json_path": "namespaces.fresh.B.test.shape_mismatch.ap",
+    "raw": 0.8490499273354949,
+    "rendered": "0.849",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpBShpF": {
+    "json_path": "namespaces.fresh.B.test.shape_mismatch.f1",
+    "raw": 0.9012345679012346,
+    "rendered": "0.901",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpCNoiAP": {
+    "json_path": "namespaces.fresh.C.test.noise.ap",
+    "raw": 0.8151426559530621,
+    "rendered": "0.815",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpCNoiF": {
+    "json_path": "namespaces.fresh.C.test.noise.f1",
+    "raw": 0.801470588235294,
+    "rendered": "0.801",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpCNomAP": {
+    "json_path": "namespaces.fresh.C.test.nominal.ap",
+    "raw": 0.8937891213285417,
+    "rendered": "0.894",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpCNomF": {
+    "json_path": "namespaces.fresh.C.test.nominal.f1",
+    "raw": 0.8518155053974484,
+    "rendered": "0.852",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpCPuAP": {
+    "json_path": "namespaces.fresh.C.test.pile_up.ap",
+    "raw": 0.5564305053137972,
+    "rendered": "0.556",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpCPuF": {
+    "json_path": "namespaces.fresh.C.test.pile_up.f1",
+    "raw": 0.6012195121951219,
+    "rendered": "0.601",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpCShpAP": {
+    "json_path": "namespaces.fresh.C.test.shape_mismatch.ap",
+    "raw": 0.9239778827890698,
+    "rendered": "0.924",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpCShpF": {
+    "json_path": "namespaces.fresh.C.test.shape_mismatch.f1",
+    "raw": 0.9067713444553483,
+    "rendered": "0.907",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDLayersPuAP": {
+    "json_path": "namespaces.fresh: A minus B, pile-up AP",
+    "raw": 0.08876086531116367,
+    "rendered": "\\ensuremath{+0.089}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDLayersPuF": {
+    "json_path": "namespaces.fresh: A minus B, pile-up F",
+    "raw": 0.04144205996709416,
+    "rendered": "\\ensuremath{+0.041}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDNetRefitPuAP": {
+    "json_path": "namespaces.fresh: G minus A, pile-up AP",
+    "raw": 0.01958263112939007,
+    "rendered": "\\ensuremath{+0.020}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDNetRefitPuF": {
+    "json_path": "namespaces.fresh: G minus A, pile-up F",
+    "raw": 0.05225095142233127,
+    "rendered": "\\ensuremath{+0.052}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDNoiAP": {
+    "json_path": "namespaces.fresh.D.test.noise.ap",
+    "raw": 0.8158046301581316,
+    "rendered": "0.816",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDNoiF": {
+    "json_path": "namespaces.fresh.D.test.noise.f1",
+    "raw": 0.8059424326833797,
+    "rendered": "0.806",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDNomAP": {
+    "json_path": "namespaces.fresh.D.test.nominal.ap",
+    "raw": 0.9046964305903513,
+    "rendered": "0.905",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDNomF": {
+    "json_path": "namespaces.fresh.D.test.nominal.f1",
+    "raw": 0.8605577689243028,
+    "rendered": "0.861",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDPuAP": {
+    "json_path": "namespaces.fresh.D.test.pile_up.ap",
+    "raw": 0.5521996528292361,
+    "rendered": "0.552",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDPuF": {
+    "json_path": "namespaces.fresh.D.test.pile_up.f1",
+    "raw": 0.5948072383949646,
+    "rendered": "0.595",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDRefitPuAP": {
+    "json_path": "namespaces.fresh: E minus C, pile-up AP",
+    "raw": 0.08120943330930708,
+    "rendered": "\\ensuremath{+0.081}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDRefitPuF": {
+    "json_path": "namespaces.fresh: E minus C, pile-up F",
+    "raw": 0.11496829439212397,
+    "rendered": "\\ensuremath{+0.115}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDShpAP": {
+    "json_path": "namespaces.fresh.D.test.shape_mismatch.ap",
+    "raw": 0.9241470348184265,
+    "rendered": "0.924",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDShpF": {
+    "json_path": "namespaces.fresh.D.test.shape_mismatch.f1",
+    "raw": 0.9009009009009009,
+    "rendered": "0.901",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDSupportPuAP": {
+    "json_path": "namespaces.fresh: F minus E, pile-up AP",
+    "raw": 0.03626324182562046,
+    "rendered": "\\ensuremath{+0.036}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpDSupportPuF": {
+    "json_path": "namespaces.fresh: F minus E, pile-up F",
+    "raw": 0.01033721054777803,
+    "rendered": "\\ensuremath{+0.010}",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpENoiAP": {
+    "json_path": "namespaces.fresh.E.test.noise.ap",
+    "raw": 0.8070563467065093,
+    "rendered": "0.807",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpENoiF": {
+    "json_path": "namespaces.fresh.E.test.noise.f1",
+    "raw": 0.8371628371628371,
+    "rendered": "0.837",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpENomAP": {
+    "json_path": "namespaces.fresh.E.test.nominal.ap",
+    "raw": 0.8756480317792449,
+    "rendered": "0.876",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpENomF": {
+    "json_path": "namespaces.fresh.E.test.nominal.f1",
+    "raw": 0.8565400843881857,
+    "rendered": "0.857",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpEPuAP": {
+    "json_path": "namespaces.fresh.E.test.pile_up.ap",
+    "raw": 0.6376399386231043,
+    "rendered": "0.638",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpEPuF": {
+    "json_path": "namespaces.fresh.E.test.pile_up.f1",
+    "raw": 0.7161878065872459,
+    "rendered": "0.716",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpEShpAP": {
+    "json_path": "namespaces.fresh.E.test.shape_mismatch.ap",
+    "raw": 0.9088617093019167,
+    "rendered": "0.909",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpEShpF": {
+    "json_path": "namespaces.fresh.E.test.shape_mismatch.f1",
+    "raw": 0.8802521008403361,
+    "rendered": "0.880",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpFNoiAP": {
+    "json_path": "namespaces.fresh.F.test.noise.ap",
+    "raw": 0.802847901221249,
+    "rendered": "0.803",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpFNoiF": {
+    "json_path": "namespaces.fresh.F.test.noise.f1",
+    "raw": 0.8393574297188754,
+    "rendered": "0.839",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpFNomAP": {
+    "json_path": "namespaces.fresh.F.test.nominal.ap",
+    "raw": 0.8889773079235771,
+    "rendered": "0.889",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpFNomF": {
+    "json_path": "namespaces.fresh.F.test.nominal.f1",
+    "raw": 0.8650371944739639,
+    "rendered": "0.865",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpFPuAP": {
+    "json_path": "namespaces.fresh.F.test.pile_up.ap",
+    "raw": 0.6739031804487248,
+    "rendered": "0.674",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpFPuF": {
+    "json_path": "namespaces.fresh.F.test.pile_up.f1",
+    "raw": 0.7265250171350239,
+    "rendered": "0.727",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpFShpAP": {
+    "json_path": "namespaces.fresh.F.test.shape_mismatch.ap",
+    "raw": 0.9075675533858412,
+    "rendered": "0.908",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpFShpF": {
+    "json_path": "namespaces.fresh.F.test.shape_mismatch.f1",
+    "raw": 0.881427072402938,
+    "rendered": "0.881",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpGNoiAP": {
+    "json_path": "namespaces.fresh.G.test.noise.ap",
+    "raw": 0.7402312138799358,
+    "rendered": "0.740",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpGNoiF": {
+    "json_path": "namespaces.fresh.G.test.noise.f1",
+    "raw": 0.8303030303030302,
+    "rendered": "0.830",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpGNomAP": {
+    "json_path": "namespaces.fresh.G.test.nominal.ap",
+    "raw": 0.8266645802725536,
+    "rendered": "0.827",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpGNomF": {
+    "json_path": "namespaces.fresh.G.test.nominal.f1",
+    "raw": 0.8663883089770354,
+    "rendered": "0.866",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpGPuAP": {
+    "json_path": "namespaces.fresh.G.test.pile_up.ap",
+    "raw": 0.6491843160353443,
+    "rendered": "0.649",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpGPuF": {
+    "json_path": "namespaces.fresh.G.test.pile_up.f1",
+    "raw": 0.6912346450135333,
+    "rendered": "0.691",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpGShpAP": {
+    "json_path": "namespaces.fresh.G.test.shape_mismatch.ap",
+    "raw": 0.8545358923890692,
+    "rendered": "0.855",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpGShpF": {
+    "json_path": "namespaces.fresh.G.test.shape_mismatch.f1",
+    "raw": 0.9020833333333333,
+    "rendered": "0.902",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpHNoiAP": {
+    "json_path": "namespaces.fresh.H.test.noise.ap",
+    "raw": 0.751482704107022,
+    "rendered": "0.751",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpHNoiF": {
+    "json_path": "namespaces.fresh.H.test.noise.f1",
+    "raw": 0.8298086606243706,
+    "rendered": "0.830",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpHNomAP": {
+    "json_path": "namespaces.fresh.H.test.nominal.ap",
+    "raw": 0.8306659249283829,
+    "rendered": "0.831",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpHNomF": {
+    "json_path": "namespaces.fresh.H.test.nominal.f1",
+    "raw": 0.8624999999999999,
+    "rendered": "0.862",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpHPuAP": {
+    "json_path": "namespaces.fresh.H.test.pile_up.ap",
+    "raw": 0.6433997253246551,
+    "rendered": "0.643",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpHPuF": {
+    "json_path": "namespaces.fresh.H.test.pile_up.f1",
+    "raw": 0.6804334491923942,
+    "rendered": "0.680",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpHShpAP": {
+    "json_path": "namespaces.fresh.H.test.shape_mismatch.ap",
+    "raw": 0.8543301443963444,
+    "rendered": "0.854",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\FrCmpHShpF": {
+    "json_path": "namespaces.fresh.H.test.shape_mismatch.f1",
+    "raw": 0.9039665970772444,
+    "rendered": "0.904",
+    "source": "EXP-25 metrics.json"
   },
   "\\FrDecDClsNoiAP": {
     "json_path": "paired_delta['Dec - Cls|noise'].ap_delta",
@@ -9083,6 +9965,12 @@
     "rendered": "0.854",
     "source": "fresh_oneshape_extreme_seed_9720000000 evaluation_summary.json"
   },
+  "\\FrSuppCmpRows": {
+    "json_path": "namespaces.fresh.<variant>.test: F1 per regime and pile-up AP",
+    "raw": null,
+    "rendered": "Per-atom estimator (reported) & 0.862 & 0.835 & 0.878 & 0.639 & 0.630 \\\\ \\quad without its layers & 0.873 & 0.838 & 0.901 & 0.598 & 0.541 \\\\ Wiener, radius-3 maxima, bank-shape refit & 0.852 & 0.801 & 0.907 & 0.601 & 0.556 \\\\ Wiener, all maxima, bank-shape refit & 0.861 & 0.806 & 0.901 & 0.595 & 0.552 \\\\ Wiener, radius-3 maxima, nominal refit & 0.857 & 0.837 & 0.880 & 0.716 & 0.638 \\\\ Wiener baseline (reported) & 0.865 & 0.839 & 0.881 & 0.727 & 0.674 \\\\ Per-atom network, nominal refit$^\\ast$ & 0.866 & 0.830 & 0.902 & 0.691 & 0.649 \\\\ Per-atom network, mean-shape refit$^\\ast$ & 0.862 & 0.830 & 0.904 & 0.680 & 0.643 \\\\",
+    "source": "EXP-25 metrics.json"
+  },
   "\\FrUnrDClsNoiAP": {
     "json_path": "paired_delta['Unr - Cls|noise'].ap_delta",
     "raw": 0.2912328201433132,
@@ -9497,17 +10385,191 @@
     "rendered": "74",
     "source": "V4 evaluation_summary.json (run 1) / regeneration run 2"
   },
+  "\\InjAboveMatched": {
+    "json_path": "cross_tabulation.injection_test.matched_with_coefficient_ge_cutoff",
+    "raw": 24,
+    "rendered": "24",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjAboveN": {
+    "json_path": "cross_tabulation.injection_test.n_coefficient_ge_cutoff",
+    "raw": 85,
+    "rendered": "85",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjAboveTrainN": {
+    "json_path": "training_range_and_native_kernel.injected_test_coefficients.n_above_training_max",
+    "raw": 163,
+    "rendered": "163",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjBelowMatched": {
+    "json_path": "n_coefficient_lt_cutoff * recall_coefficient_lt_cutoff",
+    "raw": 1.0,
+    "rendered": "109",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjBelowN": {
+    "json_path": "cross_tabulation.injection_test.n_coefficient_lt_cutoff (area below the cancelled miss, 14896 ADC)",
+    "raw": 109,
+    "rendered": "109",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCancelDist": {
+    "json_path": "cross_tabulation.injection_test.cancelled_cases[0].nearest_background_detection_distance",
+    "raw": 2,
+    "rendered": "2",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCfFP": {
+    "json_path": "counterfactual_signal_scale['400'].test.fp",
+    "raw": 0,
+    "rendered": "0",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCfFPmax": {
+    "json_path": "max test FP over post hoc scales >= 400",
+    "raw": 3,
+    "rendered": "3",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCfMidMiss": {
+    "json_path": "counterfactual_signal_scale['300'].test.fn",
+    "raw": 24,
+    "rendered": "24",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCfNScales": {
+    "json_path": "number of post hoc input scales >= 400 that were run",
+    "raw": 4,
+    "rendered": "4",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCfNoiseFP": {
+    "json_path": "counterfactual_signal_scale[noise-matched].test.fp",
+    "raw": 3,
+    "rendered": "3",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCfNoiseScale": {
+    "json_path": "post hoc scale whose scaled measured noise equals the training noise 0.06",
+    "raw": 560.0,
+    "rendered": "560",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCfScale": {
+    "json_path": "counterfactual_signal_scale key '400' (post hoc)",
+    "raw": 400,
+    "rendered": "400",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCfScaleHi": {
+    "json_path": "largest post hoc input scale",
+    "raw": 1000.0,
+    "rendered": "1000",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCleanLastArea": {
+    "json_path": "controlled_reruns.c1_clean_pulse_sweep_zero_background.last_area_before_first_failure",
+    "raw": 15500.0,
+    "rendered": "15\\,500",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCleanLastCoef": {
+    "json_path": "c1 last detected area * coefficient_per_adc_area",
+    "raw": 25.865454522754117,
+    "rendered": "25.9",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCleanMaxArea": {
+    "json_path": "max(controlled_reruns.c1_clean_pulse_sweep_zero_background.areas)",
+    "raw": 30000.0,
+    "rendered": "30\\,000",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCleanNAbove": {
+    "json_path": "controlled_reruns.c1_clean_pulse_sweep_zero_background.n_grid_above_first_failure (none detected)",
+    "raw": 58,
+    "rendered": "58",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCoefMax": {
+    "json_path": "training_range_and_native_kernel.injected_test_coefficients.max",
+    "raw": 45.60997438812358,
+    "rendered": "45.6",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCollapseMinPeakAdc": {
+    "json_path": "cross_tabulation.injection_test.min_peak_adc_among_collapse_misses, floored",
+    "raw": 3051.347597924988,
+    "rendered": "3\\,051",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjCollapseN": {
+    "json_path": "cross_tabulation.injection_test.n_missed_final_alpha_exactly_zero",
+    "raw": 60,
+    "rendered": "60",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjDownRecovered": {
+    "json_path": "controlled_reruns.a_downscale_missed_in_place.injection_test.recovered_when_scaled_to_median_matched_area",
+    "raw": 60,
+    "rendered": "60",
+    "source": "EXP-24 diagnosis.json"
+  },
   "\\InjMatchedBelowPct": {
     "json_path": "percent of matched test injections with a peak amplitude below the floored smallest missed one",
     "raw": 81.95488721804512,
     "rendered": "82",
     "source": "measured_injection_rev2 injection_truth.csv"
   },
+  "\\InjMedianMatchedArea": {
+    "json_path": "controlled_reruns.median_matched_area_test_adc",
+    "raw": 10336.0,
+    "rendered": "10\\,336",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjMidMatched": {
+    "json_path": "matched among them",
+    "raw": 78,
+    "rendered": "78",
+    "source": "measured_injection_rev2 injection_truth.csv + EXP-24"
+  },
+  "\\InjMidN": {
+    "json_path": "test injections with training max < coefficient < coefficient of the cancelled miss",
+    "raw": 78,
+    "rendered": "78",
+    "source": "measured_injection_rev2 injection_truth.csv + EXP-24"
+  },
   "\\InjMissedMinAdc": {
     "json_path": "min injected_peak_amplitude_adc of missed test injections, floored to 10 ADC",
     "raw": 2670.085990641521,
     "rendered": "2\\,670",
     "source": "measured_injection_rev2 injection_truth.csv"
+  },
+  "\\InjMissedN": {
+    "json_path": "cross_tabulation.injection_test.n_missed",
+    "raw": 61,
+    "rendered": "61",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjTestN": {
+    "json_path": "training_range_and_native_kernel.injected_test_coefficients.n_total",
+    "raw": 194,
+    "rendered": "194",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjValDownRecovered": {
+    "json_path": "controlled_reruns.a_downscale_missed_in_place.injection_validation.recovered_when_scaled_to_median_matched_area",
+    "raw": 46,
+    "rendered": "46",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\InjValMissedN": {
+    "json_path": "controlled_reruns.a_downscale_missed_in_place.injection_validation.n_missed",
+    "raw": 46,
+    "rendered": "46",
+    "source": "EXP-24 diagnosis.json"
   },
   "\\KappaInit": {
     "json_path": "kappa (learned initial response)",
@@ -9520,6 +10582,12 @@
     "raw": 96,
     "rendered": "96",
     "source": "V4 run_metadata.json"
+  },
+  "\\LineHiCoef": {
+    "json_path": "training_nominal_line_coefficients['1200.0_keV']",
+    "raw": 9.13572372312198,
+    "rendered": "9.1",
+    "source": "EXP-24 diagnosis.json"
   },
   "\\MatchTol": {
     "json_path": "rows[...].matching_tolerance_samples",
@@ -9952,6 +11020,18 @@
     "raw": 0.8421052631578947,
     "rendered": "0.842",
     "source": "peratom_moderate_seed_9780000000 evaluation_summary.json"
+  },
+  "\\NatHalfCoef": {
+    "json_path": "native_kernel_sweep.zero_noise.first_coefficient_with_code_below_half_truth",
+    "raw": 11.0,
+    "rendered": "11.0",
+    "source": "EXP-24 parts/step5_training_range.json"
+  },
+  "\\NatOverCoef": {
+    "json_path": "native_kernel_sweep.zero_noise.rows: first coefficient whose explained fraction is >= 1.10",
+    "raw": 7.0,
+    "rendered": "7.0",
+    "source": "EXP-24 parts/step5_training_range.json"
   },
   "\\NaxDAbAdjNoiAP": {
     "json_path": "paired_delta['Nax - AbAdj|noise'].ap_delta",
@@ -12089,11 +13169,29 @@
     "rendered": "\\ensuremath{-46}",
     "source": "peratom_moderate_refit_seed_9780000000 evaluation_summary.json"
   },
+  "\\PamNomEhiMax": {
+    "json_path": "max energy_error_kev, per-atom estimator, nominal test, matched 1200 keV events (all negative)",
+    "raw": -14.33163155959437,
+    "rendered": "\\ensuremath{-14}",
+    "source": "peratom_moderate_refit_seed_9780000000 truth_events.csv"
+  },
   "\\PamNomEmae": {
     "json_path": "rows[method=full_sdo_unroll,regime=nominal,split=test].energy_mae_kev",
     "raw": 47.752327639490204,
     "rendered": "48",
     "source": "peratom_moderate_refit_seed_9780000000 evaluation_summary.json"
+  },
+  "\\PamNomEmaeHi": {
+    "json_path": "mean |energy_error_kev|, per-atom estimator, nominal test, matched 1200 keV events",
+    "raw": 142.01197654223756,
+    "rendered": "142",
+    "source": "peratom_moderate_refit_seed_9780000000 truth_events.csv"
+  },
+  "\\PamNomEmaeMid": {
+    "json_path": "mean |energy_error_kev|, per-atom estimator, nominal test, matched 662 keV events",
+    "raw": 27.107563038312108,
+    "rendered": "27",
+    "source": "peratom_moderate_refit_seed_9780000000 truth_events.csv"
   },
   "\\PamNomF": {
     "json_path": "rows[method=full_sdo_unroll,regime=nominal,split=test].f1",
@@ -14063,6 +15161,12 @@
     "rendered": "\\ensuremath{-0.008}",
     "source": "V4 regime-trained run evaluation_summary.json"
   },
+  "\\SameDataNoiF": {
+    "json_path": "B_sigma_matched_4.8.f1 (classical elevated-noise test F1 with the sparsity constant 4.8)",
+    "raw": 0.6327396098388465,
+    "rendered": "0.6327",
+    "source": "EXP-02 metrics.json"
+  },
   "\\SampleRateMHz": {
     "json_path": "command: --sample-rate-hz, divided by 1e6",
     "raw": 1000000,
@@ -14567,22 +15671,46 @@
     "rendered": "4.4",
     "source": "V4 run_metadata.json"
   },
+  "\\SuppCmpRows": {
+    "json_path": "namespaces.benchmark.<variant>.test: F1 per regime and pile-up AP",
+    "raw": null,
+    "rendered": "Per-atom estimator (reported) & 0.880 & 0.810 & 0.886 & 0.662 & 0.647 \\\\ \\quad without its layers & 0.885 & 0.803 & 0.907 & 0.616 & 0.553 \\\\ Wiener, radius-3 maxima, bank-shape refit & 0.863 & 0.790 & 0.901 & 0.604 & 0.550 \\\\ Wiener, all maxima, bank-shape refit & 0.895 & 0.847 & 0.877 & 0.628 & 0.555 \\\\ Wiener, radius-3 maxima, nominal refit & 0.863 & 0.826 & 0.873 & 0.723 & 0.639 \\\\ Wiener baseline (reported) & 0.873 & 0.826 & 0.874 & 0.741 & 0.679 \\\\ Per-atom network, nominal refit$^\\ast$ & 0.866 & 0.806 & 0.908 & 0.713 & 0.671 \\\\ Per-atom network, mean-shape refit$^\\ast$ & 0.868 & 0.805 & 0.904 & 0.688 & 0.655 \\\\",
+    "source": "EXP-25 metrics.json"
+  },
+  "\\SuppInjDownRows": {
+    "json_path": "controlled_reruns.a_downscale_missed_in_place.<split>.recovered_per_scale_factor",
+    "raw": null,
+    "rendered": "0.30 & 60 & 46 \\\\ 0.40 & 60 & 46 \\\\ 0.50 & 60 & 46 \\\\ 0.60 & 59 & 45 \\\\ 0.65 & 50 & 40 \\\\ 0.70 & 40 & 33 \\\\ 0.75 & 33 & 23 \\\\ 0.80 & 24 & 15 \\\\ 0.85 & 20 & 15 \\\\ 0.90 & 15 & 12 \\\\ 0.95 & 6 & 5 \\\\ 1.00 & 0 & 0 \\\\",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\SuppInjLayerRows": {
+    "json_path": "layer_microscope.per_layer_median.missed: explained_fraction, active_atoms_pm18, alpha_p (initialization and layers 1-7)",
+    "raw": null,
+    "rendered": "init. & 0.996 & 1 & 1.000 \\\\ 1 & 0.994 & 1 & 0.998 \\\\ 2 & 1.006 & 5 & 1.000 \\\\ 3 & 0.895 & 1 & 0.894 \\\\ 4 & 1.426 & 21 & 1.000 \\\\ 5 & 0.000 & 0 & 0.000 \\\\ 6 & 3.694 & 27 & 1.000 \\\\ 7 & 0.000 & 0 & 0.000 \\\\",
+    "source": "EXP-24 diagnosis.json"
+  },
+  "\\SuppInjScaleRows": {
+    "json_path": "counterfactual_signal_scale.<s_y>: validation-selected threshold, validation F1, test TP/FP/FN/F1 (post hoc)",
+    "raw": null,
+    "rendered": "200 & 0.382 & 0.832 & 133 & 1 & 61 & 0.811 \\\\ 300 & 0.209 & 0.961 & 170 & 0 & 24 & 0.934 \\\\ 400 & 0.149 & 1.000 & 194 & 0 & 0 & 1.000 \\\\ 560 & 0.034 & 1.000 & 194 & 3 & 0 & 0.992 \\\\ 762 & 0.073 & 1.000 & 194 & 1 & 0 & 0.997 \\\\ 1000 & 0.043 & 1.000 & 194 & 2 & 0 & 0.995 \\\\",
+    "source": "EXP-24 diagnosis.json"
+  },
   "\\SuppMismatchRowsB": {
     "json_path": "curves.<arm>.average_precision at the seven levels",
     "raw": null,
-    "rendered": "Alternating solver & 0.478 & 0.613 & 0.444 & 0.128 & 0.044 & 0.016 & 0.002 \\\\ One-shape network & 0.887 & 0.948 & 0.966 & 0.941 & 0.875 & 0.843 & 0.654 \\\\ Per-atom estimator & 0.796 & 0.857 & 0.822 & 0.640 & 0.369 & 0.326 & 0.225 \\\\ Untrained deconv. & 0.681 & 0.858 & 0.893 & 0.826 & 0.689 & 0.597 & 0.488 \\\\ Untrained deconv.\\ + refit & 0.702 & 0.852 & 0.902 & 0.786 & 0.741 & 0.654 & 0.603 \\\\ ISTA, fixed dictionary & 0.880 & 0.949 & 0.971 & 0.953 & 0.894 & 0.848 & 0.647 \\\\ ISTA, oracle dictionary & 0.914 & 0.949 & 0.980 & 0.964 & 0.971 & 0.980 & 0.993 \\\\",
+    "rendered": "Alternating solver & 0.478 & 0.613 & 0.444 & 0.128 & 0.044 & 0.016 & 0.002 \\\\ One-shape network & 0.887 & 0.948 & 0.966 & 0.941 & 0.875 & 0.843 & 0.654 \\\\ Per-atom estimator & 0.796 & 0.857 & 0.822 & 0.640 & 0.369 & 0.326 & 0.225 \\\\ Wiener deconv. & 0.681 & 0.858 & 0.893 & 0.826 & 0.689 & 0.597 & 0.488 \\\\ Wiener deconv.\\ + refit & 0.702 & 0.852 & 0.902 & 0.786 & 0.741 & 0.654 & 0.603 \\\\ ISTA, fixed dictionary & 0.880 & 0.949 & 0.971 & 0.953 & 0.894 & 0.848 & 0.647 \\\\ ISTA, oracle dictionary & 0.914 & 0.949 & 0.980 & 0.964 & 0.971 & 0.980 & 0.993 \\\\",
     "source": "EXP-20 metrics_beta.json, metrics_beta_untrained_deconvolution.json, metrics_beta_peratom_refit_mixed.json"
   },
   "\\SuppMismatchRowsK": {
     "json_path": "curves.<arm>.average_precision at the seven levels",
     "raw": null,
-    "rendered": "Alternating solver & 0.400 & 0.613 & 0.378 & 0.098 & 0.020 & 0.005 & 0.000 \\\\ One-shape network & 0.942 & 0.948 & 0.872 & 0.620 & 0.254 & 0.038 & 0.008 \\\\ Per-atom estimator & 0.547 & 0.857 & 0.824 & 0.532 & 0.329 & 0.151 & 0.139 \\\\ Untrained deconv. & 0.772 & 0.858 & 0.687 & 0.315 & 0.079 & 0.019 & 0.017 \\\\ Untrained deconv.\\ + refit & 0.825 & 0.852 & 0.673 & 0.272 & 0.069 & 0.021 & 0.017 \\\\ ISTA, fixed dictionary & 0.949 & 0.949 & 0.869 & 0.599 & 0.226 & 0.037 & 0.007 \\\\ ISTA, oracle dictionary & 0.947 & 0.949 & 0.903 & 0.742 & 0.621 & 0.557 & 0.547 \\\\",
+    "rendered": "Alternating solver & 0.400 & 0.613 & 0.378 & 0.098 & 0.020 & 0.005 & 0.000 \\\\ One-shape network & 0.942 & 0.948 & 0.872 & 0.620 & 0.254 & 0.038 & 0.008 \\\\ Per-atom estimator & 0.547 & 0.857 & 0.824 & 0.532 & 0.329 & 0.151 & 0.139 \\\\ Wiener deconv. & 0.772 & 0.858 & 0.687 & 0.315 & 0.079 & 0.019 & 0.017 \\\\ Wiener deconv.\\ + refit & 0.825 & 0.852 & 0.673 & 0.272 & 0.069 & 0.021 & 0.017 \\\\ ISTA, fixed dictionary & 0.949 & 0.949 & 0.869 & 0.599 & 0.226 & 0.037 & 0.007 \\\\ ISTA, oracle dictionary & 0.947 & 0.949 & 0.903 & 0.742 & 0.621 & 0.557 & 0.547 \\\\",
     "source": "EXP-20 metrics_kappa.json, metrics_kappa_untrained_deconvolution.json, metrics_kappa_peratom_refit_mixed.json"
   },
   "\\SuppMismatchRowsL": {
     "json_path": "curves.<arm>.average_precision at the seven levels",
     "raw": null,
-    "rendered": "Alternating solver & 0.632 & 0.613 & 0.555 & 0.484 & 0.451 & 0.445 & 0.440 \\\\ One-shape network & 0.912 & 0.948 & 0.931 & 0.819 & 0.546 & 0.295 & 0.151 \\\\ Per-atom estimator & 0.683 & 0.857 & 0.879 & 0.779 & 0.631 & 0.550 & 0.478 \\\\ Untrained deconv. & 0.813 & 0.858 & 0.828 & 0.710 & 0.662 & 0.552 & 0.411 \\\\ Untrained deconv.\\ + refit & 0.867 & 0.852 & 0.824 & 0.662 & 0.628 & 0.510 & 0.381 \\\\ ISTA, fixed dictionary & 0.919 & 0.949 & 0.929 & 0.820 & 0.513 & 0.260 & 0.160 \\\\ ISTA, oracle dictionary & 0.938 & 0.949 & 0.968 & 0.925 & 0.921 & 0.867 & 0.890 \\\\",
+    "rendered": "Alternating solver & 0.632 & 0.613 & 0.555 & 0.484 & 0.451 & 0.445 & 0.440 \\\\ One-shape network & 0.912 & 0.948 & 0.931 & 0.819 & 0.546 & 0.295 & 0.151 \\\\ Per-atom estimator & 0.683 & 0.857 & 0.879 & 0.779 & 0.631 & 0.550 & 0.478 \\\\ Wiener deconv. & 0.813 & 0.858 & 0.828 & 0.710 & 0.662 & 0.552 & 0.411 \\\\ Wiener deconv.\\ + refit & 0.867 & 0.852 & 0.824 & 0.662 & 0.628 & 0.510 & 0.381 \\\\ ISTA, fixed dictionary & 0.919 & 0.949 & 0.929 & 0.820 & 0.513 & 0.260 & 0.160 \\\\ ISTA, oracle dictionary & 0.938 & 0.949 & 0.968 & 0.925 & 0.921 & 0.867 & 0.890 \\\\",
     "source": "EXP-20 metrics.json, metrics_line_untrained_deconvolution.json, metrics_line_peratom_refit_mixed.json"
   },
   "\\SuppPaGlobalM": {
@@ -15779,6 +16907,12 @@
     "rendered": "256",
     "source": "V4 run_metadata.json"
   },
+  "\\TrainCoefMax": {
+    "json_path": "training_range_and_native_kernel.training_coefficients.overall_max (20000 draws per training regime)",
+    "raw": 12.042177200317383,
+    "rendered": "12.0",
+    "source": "EXP-24 diagnosis.json"
+  },
   "\\TrueBetaHi": {
     "json_path": "max over levels of recovered_shape.unrolled_k7[level].true_beta",
     "raw": 0.22,
@@ -16073,11 +17207,35 @@
     "rendered": "\\ensuremath{-41}",
     "source": "V4 evaluation_summary.json"
   },
+  "\\UnrNomEhiMax": {
+    "json_path": "max energy_error_kev, one-shape network, nominal test, matched 1200 keV events",
+    "raw": 2309.731637712267,
+    "rendered": "\\ensuremath{+2\\,310}",
+    "source": "V4 truth_events.csv"
+  },
+  "\\UnrNomEhiMin": {
+    "json_path": "min energy_error_kev, one-shape network, nominal test, matched 1200 keV events",
+    "raw": -825.2600039087752,
+    "rendered": "\\ensuremath{-825}",
+    "source": "V4 truth_events.csv"
+  },
   "\\UnrNomEmae": {
     "json_path": "rows[method=full_sdo_unroll,regime=nominal,split=test].energy_mae_kev",
     "raw": 112.13721531775712,
     "rendered": "112",
     "source": "V4 evaluation_summary.json"
+  },
+  "\\UnrNomEmaeHi": {
+    "json_path": "mean |energy_error_kev|, full_sdo_unroll, nominal test, matched events of the 1200 keV line (>=900 keV)",
+    "raw": 449.07709812782025,
+    "rendered": "449",
+    "source": "V4 truth_events.csv"
+  },
+  "\\UnrNomEmaeMid": {
+    "json_path": "mean |energy_error_kev|, full_sdo_unroll, nominal test, matched events of the 662 keV line (300-900 keV)",
+    "raw": 53.23094612403297,
+    "rendered": "53",
+    "source": "V4 truth_events.csv"
   },
   "\\UnrNomF": {
     "json_path": "rows[method=full_sdo_unroll,regime=nominal,split=test].f1",
@@ -16102,6 +17260,12 @@
     "raw": 0.942,
     "rendered": "0.942",
     "source": "V4 evaluation_summary.json"
+  },
+  "\\UnrNomRecHi": {
+    "json_path": "recall of the 1200 keV line (>=900 keV), full_sdo_unroll, nominal test",
+    "raw": 0.9868421052631579,
+    "rendered": "0.987",
+    "source": "V4 truth_events.csv"
   },
   "\\UnrPuAP": {
     "json_path": "cells['Unr|pile_up'].ap_point",

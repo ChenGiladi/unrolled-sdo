@@ -3954,6 +3954,50 @@
       "role": "synthetic_data_or_data_contract"
     },
     {
+      "path": "experiments/EXP-02/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-03/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-05/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-06/exp06_timing.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-06/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-06/metrics_run1.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-06/metrics_run2.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-07/exp07_paired_timing.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-07/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/EXP-08/exp08_energy.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-08/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
       "path": "experiments/EXP-14/exp14_independent_replication.py",
       "role": "software_or_tests"
     },
@@ -4130,6 +4174,14 @@
       "role": "frozen_synthetic_evidence_or_model"
     },
     {
+      "path": "experiments/EXP-25/exp25_refit_components.py",
+      "role": "software_or_tests"
+    },
+    {
+      "path": "experiments/EXP-25/metrics.reference.json",
+      "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
       "path": "experiments/conference_audit/README.md",
       "role": "documentation_environment_or_verification"
     },
@@ -4188,6 +4240,10 @@
     {
       "path": "experiments/journal_audit/bootstrap_v4_9780000000.reference.json",
       "role": "frozen_synthetic_evidence_or_model"
+    },
+    {
+      "path": "experiments/journal_audit/make_journal_figures_20260925.py",
+      "role": "software_or_tests"
     },
     {
       "path": "experiments/journal_audit/numbers.reference.tex",
