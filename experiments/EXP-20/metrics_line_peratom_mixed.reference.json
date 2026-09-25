@@ -1,0 +1,416 @@
+{
+  "experiment": "EXP-20",
+  "status": "development-only, exploratory",
+  "preregistration": "not_for_submission/internal_audit/exp20_preregistration.md",
+  "direction": "line",
+  "levels": {
+    "-0.5": {
+      "kappa": 2.6,
+      "beta": 0.09999999999999999,
+      "corr_fixed_kernel": 0.9900801830816659,
+      "corr_bank_best": 0.9979492916803947
+    },
+    "+0.0": {
+      "kappa": 3.2,
+      "beta": 0.12,
+      "corr_fixed_kernel": 0.9940600416389194,
+      "corr_bank_best": 1.0
+    },
+    "+0.5": {
+      "kappa": 3.8000000000000003,
+      "beta": 0.13999999999999999,
+      "corr_fixed_kernel": 0.9942544203561475,
+      "corr_bank_best": 0.9985229519577585
+    },
+    "+1.0": {
+      "kappa": 4.4,
+      "beta": 0.16,
+      "corr_fixed_kernel": 0.992049532644987,
+      "corr_bank_best": 0.9948705400175015
+    },
+    "+1.5": {
+      "kappa": 5.0,
+      "beta": 0.18,
+      "corr_fixed_kernel": 0.9882976883229406,
+      "corr_bank_best": 0.9898619105453649
+    },
+    "+2.0": {
+      "kappa": 5.6,
+      "beta": 0.2,
+      "corr_fixed_kernel": 0.9835422221500336,
+      "corr_bank_best": 0.9840110313682457
+    },
+    "+2.5": {
+      "kappa": 6.2,
+      "beta": 0.22,
+      "corr_fixed_kernel": 0.9781398080213994,
+      "corr_bank_best": 0.9776496284683232
+    }
+  },
+  "theta_box": {
+    "kappa": [
+      1.5,
+      5.5
+    ],
+    "beta": [
+      0.06,
+      0.22
+    ]
+  },
+  "bank_kappas": [
+    2.8,
+    3.2,
+    3.6
+  ],
+  "bank_betas": [
+    0.09,
+    0.12,
+    0.15
+  ],
+  "proximal_kernel_fixed": [
+    3.5,
+    0.14
+  ],
+  "dev_seeds": [
+    7950000000,
+    7960000000,
+    7970000000
+  ],
+  "n_val": 32,
+  "n_test": 96,
+  "arms": [
+    "per_atom"
+  ],
+  "curves": {
+    "per_atom": {
+      "average_precision": {
+        "-0.5": 0.6692079055935126,
+        "+0.0": 0.8538097085256274,
+        "+0.5": 0.8896227518843842,
+        "+1.0": 0.8006420556330306,
+        "+1.5": 0.7176457008981315,
+        "+2.0": 0.6189726703173454,
+        "+2.5": 0.5299197411724968
+      },
+      "f1": {
+        "-0.5": 0.7817111311367405,
+        "+0.0": 0.8393027844370547,
+        "+0.5": 0.8617995065363487,
+        "+1.0": 0.8418067706186078,
+        "+1.5": 0.7925752249836178,
+        "+2.0": 0.7381120900225692,
+        "+2.5": 0.6568594414798818
+      },
+      "ap_drop_from_nominal": {
+        "-0.5": -0.1846018029321148,
+        "+0.0": 0.0,
+        "+0.5": 0.03581304335875679,
+        "+1.0": -0.05316765289259684,
+        "+1.5": -0.13616400762749592,
+        "+2.0": -0.23483703820828206,
+        "+2.5": -0.3238899673531306
+      },
+      "fallback_cells": 1
+    }
+  },
+  "contrasts_vs_unrolled_k7": {},
+  "recovered_shape": {
+    "per_atom": {
+      "-0.5": {
+        "true_kappa": 2.6,
+        "true_beta": 0.09999999999999999,
+        "recovered_kappa": 3.586619154533644,
+        "recovered_beta": 0.12674749489395298
+      },
+      "+0.0": {
+        "true_kappa": 3.2,
+        "true_beta": 0.12,
+        "recovered_kappa": 3.8511719478588264,
+        "recovered_beta": 0.13898935508941831
+      },
+      "+0.5": {
+        "true_kappa": 3.8000000000000003,
+        "true_beta": 0.13999999999999999,
+        "recovered_kappa": 4.043569768504606,
+        "recovered_beta": 0.14939661018562145
+      },
+      "+1.0": {
+        "true_kappa": 4.4,
+        "true_beta": 0.16,
+        "recovered_kappa": 4.199894099968926,
+        "recovered_beta": 0.158509917228438
+      },
+      "+1.5": {
+        "true_kappa": 5.0,
+        "true_beta": 0.18,
+        "recovered_kappa": 4.273279996739233,
+        "recovered_beta": 0.16312674892347448
+      },
+      "+2.0": {
+        "true_kappa": 5.6,
+        "true_beta": 0.2,
+        "recovered_kappa": 4.353586124975268,
+        "recovered_beta": 0.16919038724522006
+      },
+      "+2.5": {
+        "true_kappa": 6.2,
+        "true_beta": 0.22,
+        "recovered_kappa": 4.420286765826634,
+        "recovered_beta": 0.17297882168566622
+      }
+    }
+  },
+  "identical_peak_ordering_fraction": {
+    "-0.5": {},
+    "+0.0": {},
+    "+0.5": {},
+    "+1.0": {},
+    "+1.5": {},
+    "+2.0": {},
+    "+2.5": {}
+  },
+  "latency": {
+    "per_atom": {
+      "median_ms": 4.414732999975968,
+      "mean_ms": 4.590719220823303,
+      "n": 240
+    }
+  },
+  "per_cell": {
+    "per_atom|-0.5|7950000000": {
+      "average_precision": 0.6379701646521492,
+      "f1": 0.7558139534883721,
+      "precision": 0.8333333333333334,
+      "recall": 0.6914893617021277,
+      "tp": 65,
+      "fp": 13,
+      "fn": 29,
+      "threshold": 1.386576243726056,
+      "fallback": false
+    },
+    "per_atom|-0.5|7960000000": {
+      "average_precision": 0.7124010693644476,
+      "f1": 0.8433734939759036,
+      "precision": 0.9333333333333333,
+      "recall": 0.7692307692307693,
+      "tp": 70,
+      "fp": 5,
+      "fn": 21,
+      "threshold": 1.5518462855704855,
+      "fallback": false
+    },
+    "per_atom|-0.5|7970000000": {
+      "average_precision": 0.6572524827639412,
+      "f1": 0.745945945945946,
+      "precision": 0.7752808988764045,
+      "recall": 0.71875,
+      "tp": 69,
+      "fp": 20,
+      "fn": 27,
+      "threshold": 1.2057120845095715,
+      "fallback": false
+    },
+    "per_atom|+0.0|7950000000": {
+      "average_precision": 0.8931783974811509,
+      "f1": 0.8557213930348259,
+      "precision": 0.8269230769230769,
+      "recall": 0.8865979381443299,
+      "tp": 86,
+      "fp": 18,
+      "fn": 11,
+      "threshold": 1.3445049439208057,
+      "fallback": false
+    },
+    "per_atom|+0.0|7960000000": {
+      "average_precision": 0.8124121360013818,
+      "f1": 0.8020833333333333,
+      "precision": 0.7857142857142857,
+      "recall": 0.8191489361702128,
+      "tp": 77,
+      "fp": 21,
+      "fn": 17,
+      "threshold": 1.1113664002320296,
+      "fallback": false
+    },
+    "per_atom|+0.0|7970000000": {
+      "average_precision": 0.8558385920943494,
+      "f1": 0.8601036269430052,
+      "precision": 0.9222222222222223,
+      "recall": 0.8058252427184466,
+      "tp": 83,
+      "fp": 7,
+      "fn": 20,
+      "threshold": 2.0554859508651995,
+      "fallback": false
+    },
+    "per_atom|+0.5|7950000000": {
+      "average_precision": 0.8927642083829965,
+      "f1": 0.8205128205128205,
+      "precision": 0.7692307692307693,
+      "recall": 0.8791208791208791,
+      "tp": 80,
+      "fp": 24,
+      "fn": 11,
+      "threshold": 0.8870152193011531,
+      "fallback": false
+    },
+    "per_atom|+0.5|7960000000": {
+      "average_precision": 0.8509764955995738,
+      "f1": 0.8409090909090909,
+      "precision": 0.8409090909090909,
+      "recall": 0.8409090909090909,
+      "tp": 74,
+      "fp": 14,
+      "fn": 14,
+      "threshold": 1.3510569450492111,
+      "fallback": false
+    },
+    "per_atom|+0.5|7970000000": {
+      "average_precision": 0.9251275516705824,
+      "f1": 0.9239766081871346,
+      "precision": 0.9875,
+      "recall": 0.8681318681318682,
+      "tp": 79,
+      "fp": 1,
+      "fn": 12,
+      "threshold": 2.0166276034905355,
+      "fallback": false
+    },
+    "per_atom|+1.0|7950000000": {
+      "average_precision": 0.8324444399293398,
+      "f1": 0.8465608465608465,
+      "precision": 0.8602150537634409,
+      "recall": 0.8333333333333334,
+      "tp": 80,
+      "fp": 13,
+      "fn": 16,
+      "threshold": 1.3184182601462315,
+      "fallback": false
+    },
+    "per_atom|+1.0|7960000000": {
+      "average_precision": 0.7894828975830632,
+      "f1": 0.839779005524862,
+      "precision": 0.8941176470588236,
+      "recall": 0.7916666666666666,
+      "tp": 76,
+      "fp": 9,
+      "fn": 20,
+      "threshold": 2.0534075647440027,
+      "fallback": false
+    },
+    "per_atom|+1.0|7970000000": {
+      "average_precision": 0.779998829386689,
+      "f1": 0.8390804597701149,
+      "precision": 0.9240506329113924,
+      "recall": 0.7684210526315789,
+      "tp": 73,
+      "fp": 6,
+      "fn": 22,
+      "threshold": 1.7606943879867782,
+      "fallback": false
+    },
+    "per_atom|+1.5|7950000000": {
+      "average_precision": 0.7823546275209717,
+      "f1": 0.81437125748503,
+      "precision": 0.9444444444444444,
+      "recall": 0.7157894736842105,
+      "tp": 68,
+      "fp": 4,
+      "fn": 27,
+      "threshold": 2.684828916898504,
+      "fallback": false
+    },
+    "per_atom|+1.5|7960000000": {
+      "average_precision": 0.7171424099070978,
+      "f1": 0.8047337278106509,
+      "precision": 0.918918918918919,
+      "recall": 0.7157894736842105,
+      "tp": 68,
+      "fp": 6,
+      "fn": 27,
+      "threshold": 2.563070741239908,
+      "fallback": false
+    },
+    "per_atom|+1.5|7970000000": {
+      "average_precision": 0.653440065266325,
+      "f1": 0.7586206896551724,
+      "precision": 0.8461538461538461,
+      "recall": 0.6875,
+      "tp": 66,
+      "fp": 12,
+      "fn": 30,
+      "threshold": 2.2844458565237797,
+      "fallback": false
+    },
+    "per_atom|+2.0|7950000000": {
+      "average_precision": 0.5319425410245248,
+      "f1": 0.662251655629139,
+      "precision": 0.8064516129032258,
+      "recall": 0.5617977528089888,
+      "tp": 50,
+      "fp": 12,
+      "fn": 39,
+      "threshold": 2.775680565495546,
+      "fallback": false
+    },
+    "per_atom|+2.0|7960000000": {
+      "average_precision": 0.6332829048271111,
+      "f1": 0.7659574468085106,
+      "precision": 0.8275862068965517,
+      "recall": 0.7128712871287128,
+      "tp": 72,
+      "fp": 15,
+      "fn": 29,
+      "threshold": 2.0978496541713643,
+      "fallback": false
+    },
+    "per_atom|+2.0|7970000000": {
+      "average_precision": 0.6916925651004002,
+      "f1": 0.7861271676300577,
+      "precision": 0.8831168831168831,
+      "recall": 0.7083333333333334,
+      "tp": 68,
+      "fp": 9,
+      "fn": 28,
+      "threshold": 2.579509642555033,
+      "fallback": false
+    },
+    "per_atom|+2.5|7950000000": {
+      "average_precision": 0.5867819183617712,
+      "f1": 0.6984126984126984,
+      "precision": 0.7415730337078652,
+      "recall": 0.66,
+      "tp": 66,
+      "fp": 23,
+      "fn": 34,
+      "threshold": 2.3971486755498086,
+      "fallback": false
+    },
+    "per_atom|+2.5|7960000000": {
+      "average_precision": 0.48600530922102736,
+      "f1": 0.6368715083798884,
+      "precision": 0.6951219512195121,
+      "recall": 0.5876288659793815,
+      "tp": 57,
+      "fp": 25,
+      "fn": 40,
+      "threshold": 2.497407335102535,
+      "fallback": true
+    },
+    "per_atom|+2.5|7970000000": {
+      "average_precision": 0.5169719959346919,
+      "f1": 0.6352941176470588,
+      "precision": 0.72,
+      "recall": 0.5684210526315789,
+      "tp": 54,
+      "fp": 21,
+      "fn": 41,
+      "threshold": 2.7229436797115882,
+      "fallback": false
+    }
+  },
+  "instrumented_forward_max_abs_deviation": 0.0,
+  "wallclock_seconds": 16.274986743927002,
+  "checkpoint": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v2/model/unrolled_sdo_v2_parameters.json",
+  "per_atom_checkpoint": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/development_v2/peratom_wiener_mixed_l7_seed_20260725/unrolled_sdo_peratom_parameters.json"
+}

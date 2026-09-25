@@ -1,0 +1,606 @@
+{
+  "experiment": "EXP-21",
+  "status": "diagnostic; part A reads saved test predictions, part B uses validation traces only",
+  "ap_definition": "greedy descending-score matching within +/-5 samples; minimum peak distance 1",
+  "part_a": {
+    "Cls": {
+      "run": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v4/confirmation_seed_9780000000",
+      "method": "classical_sdo",
+      "ap": {
+        "nominal": 0.6285535108427523,
+        "noise": 0.597667794825084,
+        "shape_mismatch": 0.7622570064278698,
+        "pile_up": 0.6815275993638649
+      },
+      "nonzeros_per_trace": {
+        "nominal": 2.330078125,
+        "noise": 2.611328125,
+        "shape_mismatch": 1.677734375,
+        "pile_up": 11.26171875
+      },
+      "pile_up_recall_by_separation": {
+        "1-2": {
+          "recall": 0.7541528239202658,
+          "n": 301
+        },
+        "3-5": {
+          "recall": 0.8204419889502762,
+          "n": 362
+        },
+        "6-10": {
+          "recall": 0.764344262295082,
+          "n": 488
+        },
+        "11-20": {
+          "recall": 0.7321739130434782,
+          "n": 575
+        },
+        "21-40": {
+          "recall": 0.7702127659574468,
+          "n": 470
+        },
+        "41-inf": {
+          "recall": 0.749034749034749,
+          "n": 259
+        }
+      }
+    },
+    "Unr": {
+      "run": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v4/confirmation_seed_9780000000",
+      "method": "full_sdo_unroll",
+      "ap": {
+        "nominal": 0.9555951584184043,
+        "noise": 0.8989604193243491,
+        "shape_mismatch": 0.8822342217781527,
+        "pile_up": 0.28430019435036147
+      },
+      "nonzeros_per_trace": {
+        "nominal": 30.572265625,
+        "noise": 34.609375,
+        "shape_mismatch": 26.95703125,
+        "pile_up": 131.41015625
+      },
+      "pile_up_recall_by_separation": {
+        "1-2": {
+          "recall": 0.26578073089701,
+          "n": 301
+        },
+        "3-5": {
+          "recall": 0.34806629834254144,
+          "n": 362
+        },
+        "6-10": {
+          "recall": 0.41188524590163933,
+          "n": 488
+        },
+        "11-20": {
+          "recall": 0.41391304347826086,
+          "n": 575
+        },
+        "21-40": {
+          "recall": 0.37659574468085105,
+          "n": 470
+        },
+        "41-inf": {
+          "recall": 0.5212355212355212,
+          "n": 259
+        }
+      }
+    },
+    "Rt": {
+      "run": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v4/extreme_train_seed_9780000000",
+      "method": "full_sdo_unroll",
+      "ap": {
+        "nominal": 0.9551047848709867,
+        "noise": 0.8983254858585312,
+        "shape_mismatch": 0.8785638690927595,
+        "pile_up": 0.2724393351821987
+      },
+      "nonzeros_per_trace": {
+        "nominal": 29.21875,
+        "noise": 33.447265625,
+        "shape_mismatch": 25.83984375,
+        "pile_up": 127.732421875
+      },
+      "pile_up_recall_by_separation": {
+        "1-2": {
+          "recall": 0.25249169435215946,
+          "n": 301
+        },
+        "3-5": {
+          "recall": 0.30386740331491713,
+          "n": 362
+        },
+        "6-10": {
+          "recall": 0.3709016393442623,
+          "n": 488
+        },
+        "11-20": {
+          "recall": 0.40695652173913044,
+          "n": 575
+        },
+        "21-40": {
+          "recall": 0.33191489361702126,
+          "n": 470
+        },
+        "41-inf": {
+          "recall": 0.4594594594594595,
+          "n": 259
+        }
+      }
+    },
+    "Pam": {
+      "run": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v4/peratom_moderate_refit_seed_9780000000",
+      "method": "full_sdo_unroll",
+      "ap": {
+        "nominal": 0.845829521729788,
+        "noise": 0.7048672990480384,
+        "shape_mismatch": 0.8456859591801559,
+        "pile_up": 0.6470096171337755
+      },
+      "nonzeros_per_trace": {
+        "nominal": 1.4375,
+        "noise": 1.146484375,
+        "shape_mismatch": 1.55078125,
+        "pile_up": 8.01171875
+      },
+      "pile_up_recall_by_separation": {
+        "1-2": {
+          "recall": 0.46179401993355484,
+          "n": 301
+        },
+        "3-5": {
+          "recall": 0.5138121546961326,
+          "n": 362
+        },
+        "6-10": {
+          "recall": 0.5901639344262295,
+          "n": 488
+        },
+        "11-20": {
+          "recall": 0.7773913043478261,
+          "n": 575
+        },
+        "21-40": {
+          "recall": 0.8617021276595744,
+          "n": 470
+        },
+        "41-inf": {
+          "recall": 0.7992277992277992,
+          "n": 259
+        }
+      }
+    },
+    "Pax": {
+      "run": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v4/peratom_extreme_refit_seed_9780000000",
+      "method": "full_sdo_unroll",
+      "ap": {
+        "nominal": 0.8511254882358221,
+        "noise": 0.7354009278655662,
+        "shape_mismatch": 0.8424179569553705,
+        "pile_up": 0.639601235977829
+      },
+      "nonzeros_per_trace": {
+        "nominal": 1.29296875,
+        "noise": 1.103515625,
+        "shape_mismatch": 1.373046875,
+        "pile_up": 7.88671875
+      },
+      "pile_up_recall_by_separation": {
+        "1-2": {
+          "recall": 0.4584717607973422,
+          "n": 301
+        },
+        "3-5": {
+          "recall": 0.5,
+          "n": 362
+        },
+        "6-10": {
+          "recall": 0.5676229508196722,
+          "n": 488
+        },
+        "11-20": {
+          "recall": 0.7582608695652174,
+          "n": 575
+        },
+        "21-40": {
+          "recall": 0.8893617021276595,
+          "n": 470
+        },
+        "41-inf": {
+          "recall": 0.8108108108108109,
+          "n": 259
+        }
+      }
+    },
+    "Nam": {
+      "run": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v4/peratom_moderate_seed_9780000000",
+      "method": "full_sdo_unroll",
+      "ap": {
+        "nominal": 0.8444502718068961,
+        "noise": 0.6998904170627538,
+        "shape_mismatch": 0.8546789633735961,
+        "pile_up": 0.6563388954562365
+      },
+      "nonzeros_per_trace": {
+        "nominal": 18.296875,
+        "noise": 13.408203125,
+        "shape_mismatch": 19.8046875,
+        "pile_up": 46.365234375
+      },
+      "pile_up_recall_by_separation": {
+        "1-2": {
+          "recall": 0.5016611295681063,
+          "n": 301
+        },
+        "3-5": {
+          "recall": 0.580110497237569,
+          "n": 362
+        },
+        "6-10": {
+          "recall": 0.6557377049180327,
+          "n": 488
+        },
+        "11-20": {
+          "recall": 0.8156521739130435,
+          "n": 575
+        },
+        "21-40": {
+          "recall": 0.8978723404255319,
+          "n": 470
+        },
+        "41-inf": {
+          "recall": 0.8571428571428571,
+          "n": 259
+        }
+      }
+    },
+    "Nax": {
+      "run": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v4/peratom_extreme_seed_9780000000",
+      "method": "full_sdo_unroll",
+      "ap": {
+        "nominal": 0.8583600791469085,
+        "noise": 0.7346456364028972,
+        "shape_mismatch": 0.854565841250424,
+        "pile_up": 0.7106792846107786
+      },
+      "nonzeros_per_trace": {
+        "nominal": 18.607421875,
+        "noise": 13.7734375,
+        "shape_mismatch": 20.333984375,
+        "pile_up": 48.625
+      },
+      "pile_up_recall_by_separation": {
+        "1-2": {
+          "recall": 0.48172757475083056,
+          "n": 301
+        },
+        "3-5": {
+          "recall": 0.5359116022099447,
+          "n": 362
+        },
+        "6-10": {
+          "recall": 0.6045081967213115,
+          "n": 488
+        },
+        "11-20": {
+          "recall": 0.7704347826086957,
+          "n": 575
+        },
+        "21-40": {
+          "recall": 0.8723404255319149,
+          "n": 470
+        },
+        "41-inf": {
+          "recall": 0.7992277992277992,
+          "n": 259
+        }
+      }
+    },
+    "AbSh": {
+      "run": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v4/ablation_sharedshape_wiener_seed_9780000000",
+      "method": "full_sdo_unroll",
+      "ap": {
+        "nominal": 0.855122703860276,
+        "noise": 0.7232096304672964,
+        "shape_mismatch": 0.8557546468883152,
+        "pile_up": 0.7035223746566792
+      },
+      "nonzeros_per_trace": {
+        "nominal": 18.3359375,
+        "noise": 13.564453125,
+        "shape_mismatch": 20.078125,
+        "pile_up": 49.212890625
+      },
+      "pile_up_recall_by_separation": {
+        "1-2": {
+          "recall": 0.5083056478405316,
+          "n": 301
+        },
+        "3-5": {
+          "recall": 0.5552486187845304,
+          "n": 362
+        },
+        "6-10": {
+          "recall": 0.6229508196721312,
+          "n": 488
+        },
+        "11-20": {
+          "recall": 0.8034782608695652,
+          "n": 575
+        },
+        "21-40": {
+          "recall": 0.8829787234042553,
+          "n": 470
+        },
+        "41-inf": {
+          "recall": 0.8185328185328186,
+          "n": 259
+        }
+      }
+    },
+    "AbAdj": {
+      "run": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v4/ablation_peratom_adjoint_seed_9780000000",
+      "method": "full_sdo_unroll",
+      "ap": {
+        "nominal": 0.9638715562551189,
+        "noise": 0.8988325539570251,
+        "shape_mismatch": 0.8735874877159187,
+        "pile_up": 0.37735794794888416
+      },
+      "nonzeros_per_trace": {
+        "nominal": 13.0859375,
+        "noise": 26.59765625,
+        "shape_mismatch": 24.66796875,
+        "pile_up": 140.501953125
+      },
+      "pile_up_recall_by_separation": {
+        "1-2": {
+          "recall": 0.6046511627906976,
+          "n": 301
+        },
+        "3-5": {
+          "recall": 0.6767955801104972,
+          "n": 362
+        },
+        "6-10": {
+          "recall": 0.7069672131147541,
+          "n": 488
+        },
+        "11-20": {
+          "recall": 0.56,
+          "n": 575
+        },
+        "21-40": {
+          "recall": 0.44680851063829785,
+          "n": 470
+        },
+        "41-inf": {
+          "recall": 0.6177606177606177,
+          "n": 259
+        }
+      }
+    },
+    "ClsSo": {
+      "run": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v4/classical_support_only_shape_seed_9780000000",
+      "method": "classical_sdo",
+      "ap": {
+        "nominal": 0.6478028986578614,
+        "noise": 0.6366636032060765,
+        "shape_mismatch": 0.8165891753419281,
+        "pile_up": 0.5098620628862575
+      },
+      "nonzeros_per_trace": {
+        "nominal": 5.302734375,
+        "noise": 9.779296875,
+        "shape_mismatch": 4.4765625,
+        "pile_up": 39.037109375
+      },
+      "pile_up_recall_by_separation": {
+        "1-2": {
+          "recall": 0.1362126245847176,
+          "n": 301
+        },
+        "3-5": {
+          "recall": 0.1685082872928177,
+          "n": 362
+        },
+        "6-10": {
+          "recall": 0.15368852459016394,
+          "n": 488
+        },
+        "11-20": {
+          "recall": 0.12173913043478261,
+          "n": 575
+        },
+        "21-40": {
+          "recall": 0.23829787234042554,
+          "n": 470
+        },
+        "41-inf": {
+          "recall": 0.42857142857142855,
+          "n": 259
+        }
+      }
+    },
+    "Dec": {
+      "run": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v4/untrained_deconvolution_seed_9780000000",
+      "method": "untrained_deconvolution",
+      "ap": {
+        "nominal": 0.8502885641743031,
+        "noise": 0.7779253061682513,
+        "shape_mismatch": 0.8267705155325332,
+        "pile_up": 0.6607306157408365
+      },
+      "nonzeros_per_trace": {
+        "nominal": 138.59375,
+        "noise": 141.162109375,
+        "shape_mismatch": 133.46875,
+        "pile_up": 151.89453125
+      },
+      "pile_up_recall_by_separation": {
+        "1-2": {
+          "recall": 0.47840531561461797,
+          "n": 301
+        },
+        "3-5": {
+          "recall": 0.5552486187845304,
+          "n": 362
+        },
+        "6-10": {
+          "recall": 0.6168032786885246,
+          "n": 488
+        },
+        "11-20": {
+          "recall": 0.7843478260869565,
+          "n": 575
+        },
+        "21-40": {
+          "recall": 0.8468085106382979,
+          "n": 470
+        },
+        "41-inf": {
+          "recall": 0.806949806949807,
+          "n": 259
+        }
+      }
+    },
+    "DecR": {
+      "run": "/mnt/l/work/SCE/Research/RD/SCE_Unrolling_for_spectroscopy/03_manuscript_second_paper/code/results/controlled_benchmark_v4/untrained_deconvolution_refit_seed_9780000000",
+      "method": "untrained_deconvolution_refit",
+      "ap": {
+        "nominal": 0.8948370970394647,
+        "noise": 0.7952259935785152,
+        "shape_mismatch": 0.9130254932173313,
+        "pile_up": 0.6792715824643418
+      },
+      "nonzeros_per_trace": {
+        "nominal": 4.37890625,
+        "noise": 4.138671875,
+        "shape_mismatch": 3.87109375,
+        "pile_up": 7.958984375
+      },
+      "pile_up_recall_by_separation": {
+        "1-2": {
+          "recall": 0.43521594684385384,
+          "n": 301
+        },
+        "3-5": {
+          "recall": 0.4696132596685083,
+          "n": 362
+        },
+        "6-10": {
+          "recall": 0.5676229508196722,
+          "n": 488
+        },
+        "11-20": {
+          "recall": 0.7356521739130435,
+          "n": 575
+        },
+        "21-40": {
+          "recall": 0.7893617021276595,
+          "n": 470
+        },
+        "41-inf": {
+          "recall": 0.7992277992277992,
+          "n": 259
+        }
+      }
+    }
+  },
+  "part_b_validation_probes": {
+    "nominal": {
+      "one_shape_fixed_dictionary": {
+        "ap": 0.9480187250495076,
+        "nonzeros_per_trace": 30.6015625
+      },
+      "one_shape_oracle_shared_shape": {
+        "ap": 0.953669845498959,
+        "nonzeros_per_trace": 24.296875
+      },
+      "one_shape_oracle_per_atom_shapes": {
+        "ap": 0.950810676846305,
+        "nonzeros_per_trace": 21.625
+      },
+      "untrained_adaptive_deconvolution": {
+        "ap": 0.8367977585809551,
+        "nonzeros_per_trace": 136.95703125
+      },
+      "untrained_matched_filter": {
+        "ap": 0.7325573885698137,
+        "nonzeros_per_trace": 184.85546875
+      },
+      "median_estimated_eps": 0.07867608115194287
+    },
+    "noise": {
+      "one_shape_fixed_dictionary": {
+        "ap": 0.9058546646570768,
+        "nonzeros_per_trace": 36.05859375
+      },
+      "one_shape_oracle_shared_shape": {
+        "ap": 0.9084112528460498,
+        "nonzeros_per_trace": 30.5
+      },
+      "one_shape_oracle_per_atom_shapes": {
+        "ap": 0.9090067519226225,
+        "nonzeros_per_trace": 29.11328125
+      },
+      "untrained_adaptive_deconvolution": {
+        "ap": 0.8060897366751362,
+        "nonzeros_per_trace": 141.2109375
+      },
+      "untrained_matched_filter": {
+        "ap": 0.6357655943357838,
+        "nonzeros_per_trace": 183.390625
+      },
+      "median_estimated_eps": 0.44951752166530634
+    },
+    "shape_mismatch": {
+      "one_shape_fixed_dictionary": {
+        "ap": 0.8801848946252915,
+        "nonzeros_per_trace": 27.67578125
+      },
+      "one_shape_oracle_shared_shape": {
+        "ap": 0.8889727806492492,
+        "nonzeros_per_trace": 29.19140625
+      },
+      "one_shape_oracle_per_atom_shapes": {
+        "ap": 0.8583152400229193,
+        "nonzeros_per_trace": 29.69140625
+      },
+      "untrained_adaptive_deconvolution": {
+        "ap": 0.8607503177170073,
+        "nonzeros_per_trace": 131.4296875
+      },
+      "untrained_matched_filter": {
+        "ap": 0.9345370488683715,
+        "nonzeros_per_trace": 181.9921875
+      },
+      "median_estimated_eps": 0.06595057653176144
+    },
+    "pile_up": {
+      "one_shape_fixed_dictionary": {
+        "ap": 0.23055347299944776,
+        "nonzeros_per_trace": 122.78515625
+      },
+      "one_shape_oracle_shared_shape": {
+        "ap": 0.22813661369185603,
+        "nonzeros_per_trace": 120.77734375
+      },
+      "one_shape_oracle_per_atom_shapes": {
+        "ap": 0.37673230671211055,
+        "nonzeros_per_trace": 125.02734375
+      },
+      "untrained_adaptive_deconvolution": {
+        "ap": 0.6437820556855465,
+        "nonzeros_per_trace": 152.09765625
+      },
+      "untrained_matched_filter": {
+        "ap": 0.19423461656747354,
+        "nonzeros_per_trace": 227.0546875
+      },
+      "median_estimated_eps": 0.007885332606236185
+    }
+  },
+  "wallclock_seconds": 30.82286024093628
+}

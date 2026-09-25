@@ -1,11 +1,25 @@
 # Unrolled-SDO for time-domain gamma-ray spectroscopy
 
 Research code, frozen model, and synthetic evidence for the study by Chen Giladi,
-Yann Sepulcre, and Tom Trigano. The current conference version is **Classical versus
+Yann Sepulcre, and Tom Trigano. The conference version is **Classical versus
 Unrolled Sparse Double Optimization for Time-Domain Gamma-Ray Spectroscopy**
-(ICASSP 2027 preparation; EUSIPCO version retained as a fallback). The journal
-manuscript studies how comparator specification affects the apparent advantage
-of an unrolled sparse solver.
+(submitted to ICASSP 2027 as paper 14720; EUSIPCO version retained as a fallback).
+The journal manuscript studies why the unrolled network loses under pulse pile-up
+and what repairs it, and states the comparator specification such benchmarks need.
+
+## Journal revision (branch `journal/per-atom-deconvolution`)
+
+This branch adds the per-atom unrolled SDO of the journal manuscript: one Gamma
+shape per atom refined by damped Gauss-Newton steps, occurrence and energy updates
+along a regularized deconvolution of the residual whose regularization is the
+noise-to-pulse power ratio estimated from each signal, and a nonnegative
+least-squares refit of the occupied atoms. It also adds two untrained comparators,
+the same deconvolution without and with that refit, every benchmark run of the
+revision in two seed namespaces, the pile-up diagnosis, threshold-rule,
+response-mismatch, and development-variant experiments (EXP-20 to EXP-23), and a
+signal-level paired bootstrap. `experiments/journal_audit/README.md` lists what
+was added and the commands that re-run it. The default reproduction below still
+covers the conference results.
 
 The seven-layer estimator uses 32 exported continuous parameters and bounded
 trace-global Gamma-response updates in layers 1, 3, and 7. The released checkpoint

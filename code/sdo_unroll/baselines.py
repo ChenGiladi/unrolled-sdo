@@ -251,7 +251,63 @@ def nonnegative_ista(
     return result
 
 
+def adaptive_deconvolution(
+    signal: np.ndarray,
+    kernel: np.ndarray,
+    *,
+    scale: float = 2.0,
+    floor: float = 0.02,
+    refit: bool = False,
+) -> dict[str, Any]:
+    """Untrained, signal-adaptive regularized deconvolution (no learned quantity).
+
+    The Wiener-regularized inverse of the L2-normalised response is applied to the
+    signal on zero-padded (linear-lag) transforms, with regularization
+    ``scale * sigma^2 / max(mean(y^2) - sigma^2, floor * sigma^2)`` and ``sigma``
+    the robust per-trace noise estimate; the nonnegative part is the event score.
+    This is the untrained deconvolution probe of EXP-21, used as a comparator.
+
+    With ``refit`` the amplitudes of all positive local maxima of that score are refitted by
+    nonnegative least squares with the same response, as in the second phase of the
+    alternating solver and the final step of the per-atom estimator.
+    """
+
+    y = np.asarray(signal, dtype=np.float64).reshape(-1)
+    h = _normalise_kernel(kernel)
+    n_fft = 1 << (y.size + h.size - 2).bit_length()
+    transfer = np.fft.rfft(h, n_fft)
+    sigma2 = robust_noise_sigma(y) ** 2
+    eps = scale * sigma2 / max(float(np.mean(y * y)) - sigma2, floor * sigma2 + 1e-12)
+    deconvolved = np.fft.irfft(
+        np.conj(transfer) * np.fft.rfft(y, n_fft) / (np.abs(transfer) ** 2 + eps), n_fft
+    )[: y.size]
+    code = np.maximum(deconvolved, 0.0)
+    if refit:
+        from scipy.optimize import nnls
+        from scipy.signal import find_peaks
+
+        support, _ = find_peaks(code, height=np.nextafter(0.0, 1.0))
+        refitted = np.zeros_like(code)
+        if support.size:
+            design = np.zeros((y.size, support.size), dtype=np.float64)
+            for column, position in enumerate(support):
+                stop = min(y.size, int(position) + h.size)
+                design[position:stop, column] = h[: stop - position]
+            refitted[support] = nnls(design, y)[0]
+        code = refitted
+    operator = _FFTLinearConvolution(y.size, h)
+    return {
+        "score": code,
+        "code": code,
+        "reconstruction": operator.forward(code),
+        "kernel": operator.kernel,
+        "noise_sigma": float(np.sqrt(sigma2)),
+        "regularization": float(eps),
+    }
+
+
 __all__ = [
+    "adaptive_deconvolution",
     "adjoint_convolution_numpy",
     "causal_convolution_numpy",
     "connected_component_amplitudes",

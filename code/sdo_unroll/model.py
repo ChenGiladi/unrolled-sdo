@@ -599,3 +599,418 @@ def training_loss(
         "kernel_prior": float(prior.detach().cpu()),
     }
     return loss, parts
+
+
+# ---------------------------------------------------------------------------
+# Per-atom unrolled SDO with signal-adaptive deconvolution preconditioning
+# ---------------------------------------------------------------------------
+
+
+def per_atom_kernels(t: Tensor, kappa: Tensor, beta: Tensor) -> tuple[Tensor, Tensor, Tensor]:
+    """L2-normalized Gamma kernels and parameter derivatives for every atom.
+
+    ``kappa`` and ``beta`` have shape (batch, atoms); the three outputs have shape
+    (batch, atoms, kernel_length).
+    """
+
+    batch, atoms = kappa.shape
+    h, dh_kappa, dh_beta = gamma_kernel_with_derivatives(t, kappa.reshape(-1), beta.reshape(-1))
+    shape = (batch, atoms, -1)
+    return h.reshape(shape), dh_kappa.reshape(shape), dh_beta.reshape(shape)
+
+
+def per_atom_synthesis(code: Tensor, kernels: Tensor) -> Tensor:
+    """Apply D_Theta: atom m places its own kernel at sample m (causal, truncated)."""
+
+    batch, atoms, length = kernels.shape
+    contributions = code.reshape(batch, atoms, 1) * kernels
+    full = F.fold(
+        contributions.transpose(1, 2),
+        output_size=(1, atoms + length - 1),
+        kernel_size=(1, length),
+    )
+    return full.reshape(batch, 1, atoms + length - 1)[..., :atoms]
+
+
+def residual_windows(residual: Tensor, length: int) -> Tensor:
+    """Return r[m : m + length] for every atom m, shape (batch, atoms, length)."""
+
+    batch, _, samples = residual.shape
+    padded = F.pad(residual, (0, length - 1)).reshape(batch, 1, 1, samples + length - 1)
+    return F.unfold(padded, kernel_size=(1, length)).transpose(1, 2)
+
+
+def per_atom_analysis(residual: Tensor, kernels: Tensor) -> Tensor:
+    """Exact adjoint D_Theta^T of :func:`per_atom_synthesis`."""
+
+    windows = residual_windows(residual, kernels.shape[-1])
+    return (windows * kernels).sum(dim=-1).unsqueeze(1)
+
+
+def robust_noise_sigma_torch(y: Tensor) -> Tensor:
+    """Per-trace MAD noise estimate from first differences.
+
+    Matches :func:`sdo_unroll.baselines.robust_noise_sigma` for traces with an
+    odd number of first differences (every trace used here has 256 samples).
+    """
+
+    differences = torch.diff(y, dim=-1)
+    median = differences.median(dim=-1, keepdim=True).values
+    mad = (differences - median).abs().median(dim=-1, keepdim=True).values
+    sigma = mad / (0.6744897501960817 * math.sqrt(2.0))
+    fallback = differences.std(dim=-1, keepdim=True, unbiased=False) / math.sqrt(2.0)
+    return torch.where(sigma > 1e-12, sigma, fallback)
+
+
+def wiener_regularization(y: Tensor, floor: float = 0.02) -> Tensor:
+    """Noise-to-pulse power ratio sigma^2 / (P - sigma^2) estimated from each trace.
+
+    With a unit-norm pulse, the mean power of a trace is the pulse power per
+    sample plus sigma^2, so the ratio is the Wiener regularization of a white
+    sparse excitation.  Dense traces get a sharp inverse; noisy or empty traces
+    get a smooth, matched-filter-like response.
+    """
+
+    sigma2 = robust_noise_sigma_torch(y).square()
+    power = y.square().mean(dim=-1, keepdim=True)
+    return sigma2 / torch.clamp(power - sigma2, min=floor * sigma2 + 1e-12)
+
+
+def wiener_noise_gain(kernel: Tensor, eps: Tensor, nfft: int, unit_gain: bool) -> Tensor:
+    """Standard deviation of the operator output per unit of white input noise."""
+
+    power = torch.fft.rfft(kernel, n=nfft).abs().square()
+    ratio = power / (power + eps)
+    energy = torch.fft.irfft((ratio / (power + eps)).to(torch.fft.rfft(kernel, n=nfft).dtype), n=nfft)[..., :1]
+    gain = torch.sqrt(torch.clamp(energy, min=1e-30))
+    if unit_gain:
+        gain = gain / torch.fft.irfft(ratio.to(torch.fft.rfft(kernel, n=nfft).dtype), n=nfft)[..., :1]
+    return gain
+
+
+def wiener_deconvolution(
+    signal: Tensor, kernel: Tensor, eps: Tensor, nfft: int, unit_gain: bool = False
+) -> Tensor:
+    """Apply conj(H) / (|H|^2 + eps) through a zero-padded FFT (linear lags).
+
+    With ``unit_gain`` the operator is divided by its response at the onset of
+    an isolated pulse, the diagonal constraint of analytic-weight unrolling:
+    a pulse of coefficient c then reads c for every eps, from the inverse
+    filter (small eps) to the unit-gain matched filter (large eps).
+    """
+
+    samples = signal.shape[-1]
+    spectrum = torch.fft.rfft(signal, n=nfft)
+    transfer = torch.fft.rfft(kernel, n=nfft)
+    power = transfer.abs().square()
+    gain = torch.conj(transfer) / (power + eps)
+    out = torch.fft.irfft(spectrum * gain, n=nfft)[..., :samples]
+    if unit_gain:
+        ratio = (power / (power + eps)).to(spectrum.dtype)
+        onset = torch.fft.irfft(ratio, n=nfft)[..., :1]
+        out = out / onset
+    return out
+
+
+class PerAtomSDOUnroll(nn.Module):
+    """Unrolled SDO with one pulse shape per atom and deconvolution-preconditioned updates.
+
+    Atom m carries its own Gamma shape theta_m = (kappa_m, beta_m), initialized
+    from the best-matching template of the analytic bank and refined by damped
+    Gauss-Newton steps shrunk toward the trace's mean shape, as the classical
+    solver refines one shape per active atom.  The occurrence and energy
+    updates move along the residual deconvolved by a Wiener operator whose
+    regularization is the noise-to-pulse power ratio estimated from the trace
+    itself, so no energy mixture, noise level, or rate enters as a fixed
+    parameter.  ``preconditioner="adjoint"`` and ``shape_mode="shared"``
+    recover the plain-gradient and one-shape-per-trace ablations.
+    """
+
+    def __init__(
+        self,
+        n_layers: int = 7,
+        kernel_length: int = 96,
+        init_kappa: float = 3.2,
+        init_beta: float = 0.12,
+        init_step_alpha: float = 0.004,
+        max_step_alpha: float = 0.04,
+        init_step_energy: float = 0.5,
+        max_step_energy: float = 1.5,
+        init_sparsity_scale: float = 0.08,
+        init_step_theta: float = 0.3,
+        max_step_theta: float = 1.0,
+        init_shrinkage: float = 0.1,
+        init_eps_scale: float = 2.0,
+        init_detection_level: float = 0.12,
+        init_temperature: float = 0.04,
+        initialization_peak_radius: int = 3,
+        preconditioner: str = "wiener",
+        shape_mode: str = "per_atom",
+        shape_init: str = "bank",
+        marquardt: float = 0.01,
+        wiener_gain: str = "none",
+        occurrence_score: str = "amplitude",
+        max_kappa_step: float = 1.0,
+        max_beta_step: float = 0.05,
+        eps_floor: float = 0.02,
+    ) -> None:
+        super().__init__()
+        if preconditioner not in {"wiener", "adjoint"}:
+            raise ValueError("preconditioner must be 'wiener' or 'adjoint'")
+        if shape_mode not in {"per_atom", "shared"}:
+            raise ValueError("shape_mode must be 'per_atom' or 'shared'")
+        if shape_init not in {"bank", "shared"}:
+            raise ValueError("shape_init must be 'bank' or 'shared'")
+        if wiener_gain not in {"unit", "none"}:
+            raise ValueError("wiener_gain must be 'unit' or 'none'")
+        self.wiener_gain = wiener_gain
+        if occurrence_score not in {"snr", "amplitude"}:
+            raise ValueError("occurrence_score must be 'snr' or 'amplitude'")
+        self.occurrence_score = occurrence_score
+        self.n_layers = int(n_layers)
+        self.initialization_peak_radius = int(initialization_peak_radius)
+        self.preconditioner = preconditioner
+        self.shape_mode = shape_mode
+        self.shape_init = shape_init
+        self.marquardt = float(marquardt)
+        self.max_kappa_step = float(max_kappa_step)
+        self.max_beta_step = float(max_beta_step)
+        self.eps_floor = float(eps_floor)
+        self.max_step_alpha = float(max_step_alpha)
+        self.max_step_energy = float(max_step_energy)
+        self.max_step_theta = float(max_step_theta)
+        self.kernel = PhysicsGammaKernel(kernel_length, init_kappa, init_beta)
+        grid = [(kappa, beta) for kappa in (2.8, 3.2, 3.6) for beta in (0.09, 0.12, 0.15)]
+        bank = np.stack([gamma_kernel(kernel_length, k, b, normalization="l2") for k, b in grid])
+        self.register_buffer("initialization_bank", torch.from_numpy(bank))
+        self.register_buffer("bank_theta", torch.tensor(grid, dtype=torch.float32))
+        layers = self.n_layers
+        self.raw_steps_alpha = nn.Parameter(
+            torch.full((layers,), _logit(init_step_alpha / max_step_alpha), dtype=torch.float32)
+        )
+        self.raw_steps_energy = nn.Parameter(
+            torch.full((layers,), _logit(init_step_energy / max_step_energy), dtype=torch.float32)
+        )
+        self.raw_sparsity_scales = nn.Parameter(
+            torch.full((layers,), math.log(math.expm1(init_sparsity_scale)), dtype=torch.float32)
+        )
+        self.raw_steps_theta = nn.Parameter(
+            torch.full((layers,), _logit(init_step_theta / max_step_theta), dtype=torch.float32)
+        )
+        self.raw_shrinkage = nn.Parameter(
+            torch.full((layers,), _logit(init_shrinkage), dtype=torch.float32)
+        )
+        self.raw_eps_scales = nn.Parameter(
+            torch.full((layers + 1,), math.log(math.expm1(init_eps_scale)), dtype=torch.float32)
+        )
+        self.raw_detection_level = nn.Parameter(
+            torch.tensor(math.log(math.expm1(init_detection_level)), dtype=torch.float32)
+        )
+        self.raw_temperature = nn.Parameter(
+            torch.tensor(math.log(math.expm1(init_temperature)), dtype=torch.float32)
+        )
+
+    def constrained_parameters(self) -> dict[str, Tensor]:
+        return {
+            "steps_alpha": self.max_step_alpha * torch.sigmoid(self.raw_steps_alpha),
+            "steps_energy": self.max_step_energy * torch.sigmoid(self.raw_steps_energy),
+            "sparsity_scales": F.softplus(self.raw_sparsity_scales),
+            "steps_theta": self.max_step_theta * torch.sigmoid(self.raw_steps_theta),
+            "shrinkage": torch.sigmoid(self.raw_shrinkage),
+            "eps_scales": F.softplus(self.raw_eps_scales) + 1e-4,
+            "detection_level": F.softplus(self.raw_detection_level),
+            "temperature": F.softplus(self.raw_temperature) + 1e-4,
+        }
+
+    def _fft_length(self, samples: int) -> int:
+        needed = samples + self.kernel.length - 1
+        return 1 << (needed - 1).bit_length()
+
+    def _direction(
+        self, residual: Tensor, kernels: Tensor, shared_h: Tensor, eps: Tensor, nfft: int
+    ) -> Tensor:
+        if self.preconditioner == "wiener":
+            return wiener_deconvolution(residual, shared_h, eps, nfft, self.wiener_gain == "unit")
+        return per_atom_analysis(residual, kernels)
+
+    def _shape_step(
+        self,
+        kappa: Tensor,
+        beta: Tensor,
+        code: Tensor,
+        alpha: Tensor,
+        residual: Tensor,
+        dh_kappa: Tensor,
+        dh_beta: Tensor,
+        step: Tensor,
+        shrinkage: Tensor,
+    ) -> tuple[Tensor, Tensor]:
+        windows = residual_windows(residual, dh_kappa.shape[-1])
+        x = code.squeeze(1).unsqueeze(-1)
+        jk = x * dh_kappa
+        jb = x * dh_beta
+        a11 = (jk * jk).sum(-1)
+        a22 = (jb * jb).sum(-1)
+        a12 = (jk * jb).sum(-1)
+        b1 = (jk * windows).sum(-1)
+        b2 = (jb * windows).sum(-1)
+        if self.shape_mode == "shared":
+            a11, a22, a12, b1, b2 = (v.sum(dim=1, keepdim=True) for v in (a11, a22, a12, b1, b2))
+        a11d = a11 * (1.0 + self.marquardt) + 1e-12
+        a22d = a22 * (1.0 + self.marquardt) + 1e-12
+        det = a11d * a22d - a12.square()
+        d_kappa = torch.clamp((a22d * b1 - a12 * b2) / det, -self.max_kappa_step, self.max_kappa_step)
+        d_beta = torch.clamp((a11d * b2 - a12 * b1) / det, -self.max_beta_step, self.max_beta_step)
+        bounds = self.kernel.bounds
+        if self.shape_mode == "shared":
+            kappa = kappa + step * d_kappa
+            beta = beta + step * d_beta
+        else:
+            gate = alpha.squeeze(1)
+            weights = code.squeeze(1)
+            total = torch.clamp(weights.sum(dim=1, keepdim=True), min=1e-8)
+            kappa_bar = (weights * kappa).sum(dim=1, keepdim=True) / total
+            beta_bar = (weights * beta).sum(dim=1, keepdim=True) / total
+            kappa = kappa + step * gate * d_kappa - shrinkage * gate * (kappa - kappa_bar)
+            beta = beta + step * gate * d_beta - shrinkage * gate * (beta - beta_bar)
+        kappa = torch.clamp(kappa, bounds.kappa_min, bounds.kappa_max)
+        beta = torch.clamp(beta, bounds.beta_min, bounds.beta_max)
+        return kappa, beta
+
+    def forward(self, y: Tensor, *, return_history: bool = False) -> dict[str, Any]:
+        if y.ndim == 2:
+            y = y[:, None, :]
+        if y.ndim != 3 or y.shape[1] != 1:
+            raise ValueError("y must have shape (batch, samples) or (batch, 1, samples)")
+        batch, _, samples = y.shape
+        p = {k: v.to(dtype=y.dtype) for k, v in self.constrained_parameters().items()}
+        t = self.kernel.t
+        kappa0, beta0 = self.kernel.physical_parameters()
+        shared_h = self.kernel().to(dtype=y.dtype)
+        nfft = self._fft_length(samples)
+        eps_hat = wiener_regularization(y, self.eps_floor).detach()
+
+        bank = self.initialization_bank.to(device=y.device, dtype=y.dtype)
+        bank_correlation = torch.stack([adjoint_convolution(y, atom) for atom in bank], dim=0)
+        if self.preconditioner == "wiener":
+            eps0 = p["eps_scales"][0] * eps_hat
+            detect = wiener_deconvolution(y, shared_h, eps0, nfft, self.wiener_gain == "unit")
+        else:
+            detect = bank_correlation.amax(dim=0)
+        radius = self.initialization_peak_radius
+        pooled = F.max_pool1d(detect, kernel_size=2 * radius + 1, stride=1, padding=radius)
+        peak_mask = (detect >= pooled - 1e-7).to(y.dtype)
+        score = detect
+        if self.occurrence_score == "snr":
+            # occurrence from the signal-to-noise ratio of the amplitude estimate; energy keeps amplitude units
+            if self.preconditioner == "wiener":
+                noise_gain = wiener_noise_gain(shared_h, eps0, nfft, self.wiener_gain == "unit")
+            else:
+                noise_gain = torch.ones_like(eps_hat)
+            score = detect / (robust_noise_sigma_torch(y).detach() * noise_gain + 1e-12)
+        alpha = torch.sigmoid((score - p["detection_level"]) / p["temperature"]) * peak_mask
+        energy = F.relu(detect)
+        if self.shape_mode == "per_atom" and self.shape_init == "bank":
+            best = bank_correlation.argmax(dim=0).squeeze(1)
+            theta = self.bank_theta.to(device=y.device, dtype=y.dtype)[best]
+            kappa, beta = theta[..., 0], theta[..., 1]
+        else:
+            kappa = kappa0.to(dtype=y.dtype).expand(batch, samples).clone()
+            beta = beta0.to(dtype=y.dtype).expand(batch, samples).clone()
+        kernels, dh_kappa, dh_beta = per_atom_kernels(t.to(y.device), kappa, beta)
+        history: list[dict[str, Tensor]] = []
+        if return_history:
+            history.append({"alpha": alpha, "energy": energy})
+
+        for layer in range(self.n_layers):
+            eps = p["eps_scales"][layer + 1] * eps_hat
+            code = alpha * energy
+            residual = y - per_atom_synthesis(code, kernels)
+            direction = self._direction(residual, kernels, shared_h, eps, nfft)
+            lambda_delta, poisson_penalty = FullSDOUnroll._lambda_and_penalty(alpha)
+            alpha = torch.clamp(
+                alpha
+                + p["steps_alpha"][layer] * energy * direction
+                - p["steps_alpha"][layer] * p["sparsity_scales"][layer] * poisson_penalty,
+                min=0.0,
+                max=1.0,
+            )
+            code = alpha * energy
+            residual = y - per_atom_synthesis(code, kernels)
+            direction = self._direction(residual, kernels, shared_h, eps, nfft)
+            energy = F.relu(energy + p["steps_energy"][layer] * alpha * direction)
+            code = alpha * energy
+            residual = y - per_atom_synthesis(code, kernels)
+            kappa, beta = self._shape_step(
+                kappa,
+                beta,
+                code,
+                alpha,
+                residual,
+                dh_kappa,
+                dh_beta,
+                p["steps_theta"][layer],
+                p["shrinkage"][layer],
+            )
+            kernels, dh_kappa, dh_beta = per_atom_kernels(t.to(y.device), kappa, beta)
+            if return_history:
+                history.append({"alpha": alpha, "energy": energy})
+
+        code = alpha * energy
+        reconstruction = per_atom_synthesis(code, kernels)
+        lambda_delta, _ = FullSDOUnroll._lambda_and_penalty(alpha)
+        out: dict[str, Any] = {
+            "alpha": alpha,
+            "energy": energy,
+            "code": code,
+            "reconstruction": reconstruction,
+            "lambda_delta": lambda_delta,
+            "kernel": shared_h,
+            "kernels": kernels,
+            "kappa": kappa0,
+            "beta": beta0,
+            "atom_kappa": kappa,
+            "atom_beta": beta,
+            "eps_hat": eps_hat,
+            **p,
+        }
+        if return_history:
+            out["history"] = history
+        return out
+
+    def export_parameters(self) -> dict[str, Any]:
+        self.eval()
+        with torch.no_grad():
+            p = self.constrained_parameters()
+            kappa, beta = self.kernel.physical_parameters()
+            h = self.kernel()
+        return {
+            "format_version": 1,
+            "model": "PerAtomSDOUnroll",
+            "variant": "per_atom_deconvolution",
+            "n_layers": self.n_layers,
+            "initialization_peak_radius": self.initialization_peak_radius,
+            "preconditioner": self.preconditioner,
+            "shape_mode": self.shape_mode,
+            "shape_init": self.shape_init,
+            "marquardt": self.marquardt,
+            "wiener_gain": self.wiener_gain,
+            "occurrence_score": self.occurrence_score,
+            "max_kappa_step": self.max_kappa_step,
+            "max_beta_step": self.max_beta_step,
+            "eps_floor": self.eps_floor,
+            "kernel_length": int(h.numel()),
+            "kernel_normalization": "l2",
+            "kappa": float(kappa.cpu()),
+            "beta": float(beta.cpu()),
+            "kernel": h.cpu().numpy().tolist(),
+            "initialization_bank": self.initialization_bank.cpu().numpy().tolist(),
+            "bank_theta": self.bank_theta.cpu().numpy().tolist(),
+            "kernel_bounds": {
+                "kappa_min": self.kernel.bounds.kappa_min,
+                "kappa_max": self.kernel.bounds.kappa_max,
+                "beta_min": self.kernel.bounds.beta_min,
+                "beta_max": self.kernel.bounds.beta_max,
+            },
+            **{key: value.cpu().numpy().tolist() for key, value in p.items()},
+        }

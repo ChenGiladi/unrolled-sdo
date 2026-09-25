@@ -272,63 +272,65 @@ def measured_figure(
     if matched.size != int(test["tp"]) or missed.size != int(test["fn"]):
         raise ValueError("truth-event status counts disagree with injection summary")
 
-    fig, axes = plt.subplots(1, 2, figsize=(10.1, 4.25), constrained_layout=True)
-    x = np.arange(len(categories), dtype=np.float64)
-    width = 0.36
-    axes[0].bar(
-        x - width / 2,
-        validation_values,
-        width,
-        color=COLORS["light_blue"],
-        edgecolor="#333333",
-        linewidth=0.5,
-        hatch="//",
-        label=f"Validation ({int(validation['injection_truth_events'])} injections)",
-    )
-    axes[0].bar(
-        x + width / 2,
-        test_values,
-        width,
-        color=COLORS["blue"],
-        edgecolor="#333333",
-        linewidth=0.5,
-        label=f"Test ({int(test['injection_truth_events'])} injections)",
-    )
-    axes[0].scatter(
-        [1.0],
-        [metric_gate],
-        marker="_",
-        s=180,
-        linewidths=2.2,
-        color=COLORS["red"],
-        label=f"Prespecified test-recall criterion ({metric_gate:g})",
-        zorder=5,
-    )
-    axes[0].set_xticks(x, categories)
-    axes[0].set_ylim(0.0, 1.05)
-    axes[0].set_ylabel("Incremental detection metric")
-    axes[0].set_title("Known injections on measured backgrounds")
-    axes[0].grid(axis="y", alpha=0.25)
-    axes[0].set_axisbelow(True)
-    axes[0].legend(frameon=True, edgecolor="#CCCCCC", loc="lower left")
+    # drawn at the final printed width with the fonts of the other journal figures
+    journal_rc = {"font.family": "DejaVu Sans", "font.size": 8, "axes.labelsize": 8, "xtick.labelsize": 7.5,
+                  "ytick.labelsize": 7.5, "legend.fontsize": 7.5, "axes.linewidth": 0.6}
+    with plt.rc_context(journal_rc):
+        fig, axes = plt.subplots(1, 2, figsize=(7.0, 2.75), constrained_layout=True)
+        x = np.arange(len(categories), dtype=np.float64)
+        width = 0.36
+        axes[0].bar(
+            x - width / 2,
+            validation_values,
+            width,
+            color=COLORS["light_blue"],
+            edgecolor="#333333",
+            linewidth=0.5,
+            hatch="//",
+            label=f"Validation ({int(validation['injection_truth_events'])} injections)",
+        )
+        axes[0].bar(
+            x + width / 2,
+            test_values,
+            width,
+            color=COLORS["blue"],
+            edgecolor="#333333",
+            linewidth=0.5,
+            label=f"Test ({int(test['injection_truth_events'])} injections)",
+        )
+        # the criterion applies to the test recall only, so the marker spans the test bar
+        axes[0].hlines(
+            metric_gate,
+            x[1],
+            x[1] + width,
+            colors=COLORS["red"],
+            linewidth=2.0,
+            label=f"Prespecified test-recall criterion ({metric_gate:g})",
+            zorder=5,
+        )
+        axes[0].set_xticks(x, categories)
+        axes[0].set_ylim(0.0, 1.05)
+        axes[0].set_ylabel("Score")
+        axes[0].grid(axis="y", alpha=0.25)
+        axes[0].set_axisbelow(True)
+        axes[0].legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.12), ncol=2)
 
-    for values, label, color, linestyle in (
-        (matched, f"Matched (n={matched.size})", COLORS["blue"], "-"),
-        (missed, f"Missed (n={missed.size})", COLORS["orange"], "--"),
-    ):
-        xx, yy = empirical_cdf(values)
-        axes[1].step(xx, yy, where="post", color=color, linestyle=linestyle, linewidth=2, label=label)
-    axes[1].set_xlabel("Injected peak amplitude (ADC)")
-    axes[1].set_ylabel("Empirical cumulative fraction")
-    axes[1].set_ylim(0.0, 1.02)
-    axes[1].set_title("Test outcome versus injection amplitude")
-    axes[1].grid(alpha=0.25)
-    axes[1].set_axisbelow(True)
-    axes[1].legend(frameon=True, edgecolor="#CCCCCC", loc="lower right")
-    fig.suptitle(
-        "Paired-injection diagnostic on measured backgrounds",
-        fontsize=14,
-    )
+        for values, label, color, linestyle in (
+            (matched, f"Matched (n={matched.size})", COLORS["blue"], "-"),
+            (missed, f"Missed (n={missed.size})", COLORS["gray"], "--"),
+        ):
+            xx, yy = empirical_cdf(values)
+            axes[1].step(xx, yy, where="post", color=color, linestyle=linestyle, linewidth=1.5, label=label)
+        axes[1].set_xlabel("Injected peak amplitude (ADC)")
+        axes[1].set_ylabel("Empirical cumulative fraction")
+        axes[1].set_ylim(0.0, 1.02)
+        axes[1].grid(alpha=0.25)
+        axes[1].set_axisbelow(True)
+        axes[1].legend(frameon=False, loc="upper left")
+        # panel labels only; the descriptive text belongs to the caption
+        for ax, label in zip(axes, ("(a)", "(b)")):
+            ax.annotate(label, xy=(0, 1), xycoords="axes fraction", xytext=(0, 4), textcoords="offset points",
+                        fontweight="bold", fontsize=9, ha="left", va="bottom")
     outputs = save_both(fig, output / "real_data_agreement")
     return outputs, [manifest_path, summary_path, truth_path]
 

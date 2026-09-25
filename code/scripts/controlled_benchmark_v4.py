@@ -53,10 +53,14 @@ from sdo_unroll.classical_sdo import (  # noqa: E402
     run_classical_sdo,
     solver_seed_for_trace,
 )
-from sdo_unroll.inference import find_events  # noqa: E402
+from sdo_unroll.inference import _gamma_kernel_derivatives_numpy, find_events  # noqa: E402
 
 
-METHODS = ("classical_sdo", "full_sdo_unroll")
+# untrained_deconvolution is an untrained comparator: the regularized deconvolution of the
+# per-atom network with the nominal response and no learned quantity (EXP-21 probe);
+# untrained_deconvolution_refit adds a nonnegative least-squares refit of its local maxima.
+UNTRAINED_METHODS = ("untrained_deconvolution", "untrained_deconvolution_refit")
+METHODS = ("classical_sdo", "full_sdo_unroll") + UNTRAINED_METHODS
 THRESHOLD_F1_SLACK = 0.02
 THRESHOLD_MINIMUM_PRECISION = 0.80
 
@@ -102,6 +106,8 @@ class SigmaAdaptiveClassicalSDOConfig(ClassicalSDOConfig):
             raise ValueError("invalid kappa bounds")
         if self.beta_bounds[0] >= self.beta_bounds[1]:
             raise ValueError("invalid beta bounds")
+        if self.shape_mode not in {"per_atom", "shared", "support_only"}:
+            raise ValueError("shape_mode must be per_atom, shared, or support_only")
 
 
 def raw_adc_from_record(record: evaluation.TraceRecord) -> np.ndarray:
@@ -170,6 +176,19 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--minimum-distance", type=int, default=1)
     parser.add_argument("--tolerance", type=int, default=5)
     parser.add_argument("--runtime-repeats", type=int, default=1)
+    parser.add_argument(
+        "--methods",
+        nargs="+",
+        choices=METHODS,
+        default=["classical_sdo", "full_sdo_unroll"],
+        help="arms to run; every arm sees the same TraceRecords",
+    )
+    parser.add_argument(
+        "--classical-shape-mode",
+        choices=("per_atom", "shared", "support_only"),
+        default="per_atom",
+        help="per_atom = preserved solver; shared/support_only are shape ablations",
+    )
     parser.add_argument(
         "--validation-only",
         action="store_true",
@@ -417,7 +436,7 @@ def infer_records(
             outputs.append(_classical_inference_record(result))
             assert classical_details is not None
             classical_details.append(result)
-        elif method == "full_sdo_unroll":
+        elif method == "full_sdo_unroll" or method in UNTRAINED_METHODS:
             outputs.append(
                 evaluation.timed_inference(
                     method,
@@ -584,7 +603,16 @@ def main() -> None:
     classical_config = SigmaAdaptiveClassicalSDOConfig(
         init_kappa=float(nominal.kappa_mean),
         init_beta=float(nominal.beta_mean),
+        shape_mode=args.classical_shape_mode,
     )
+    methods = tuple(method for method in METHODS if method in args.methods)
+    # the untrained comparator uses the nominal response of the generator, not a learned one
+    nominal_kernel = _gamma_kernel_derivatives_numpy(
+        int(kernel.size), float(nominal.kappa_mean), float(nominal.beta_mean)
+    )[0]
+    method_kernel = {
+        method: (nominal_kernel if method in UNTRAINED_METHODS else kernel) for method in methods
+    }
     classical_config.validate()
     if not np.isclose(classical_config.sparsity_scale, SPARSITY_BASE_SCALE):
         raise ValueError("revision-4 template must inherit the revision-3 sparsity_scale")
@@ -619,7 +647,7 @@ def main() -> None:
     evaluation.save_synthetic_inputs(output, validation_groups)
 
     outputs: dict[str, dict[str, dict[str, list[evaluation.InferenceRecord]]]] = {
-        "validation": {method: {} for method in METHODS}
+        "validation": {method: {} for method in methods}
     }
     classical_details: dict[str, dict[str, list[ClassicalSDOResult]]] = {
         "validation": {}
@@ -627,14 +655,14 @@ def main() -> None:
     thresholds: dict[str, float] = {}
     threshold_details: dict[str, dict[str, Any]] = {}
     threshold_rows: list[dict[str, Any]] = []
-    for method in METHODS:
+    for method in methods:
         for regime, records in validation_groups.items():
             print(f"validation inference {method}/{regime}", flush=True)
             method_outputs, details = infer_records(
                 method,
                 records,
                 parameters=parameters,
-                kernel=kernel,
+                kernel=method_kernel[method],
                 classical_config=classical_config,
                 solver_seed_base=args.seed,
                 runtime_repeats=int(settings["runtime_repeats"]),
@@ -699,16 +727,16 @@ def main() -> None:
         print("thresholds frozen; generated shared synthetic test TraceRecords", flush=True)
         evaluation.save_synthetic_inputs(output, test_groups)
         split_groups["test"] = test_groups
-        outputs["test"] = {method: {} for method in METHODS}
+        outputs["test"] = {method: {} for method in methods}
         classical_details["test"] = {}
-        for method in METHODS:
+        for method in methods:
             for regime, records in test_groups.items():
                 print(f"test inference {method}/{regime}", flush=True)
                 method_outputs, details = infer_records(
                     method,
                     records,
                     parameters=parameters,
-                    kernel=kernel,
+                    kernel=method_kernel[method],
                     classical_config=classical_config,
                     solver_seed_base=args.seed,
                     runtime_repeats=int(settings["runtime_repeats"]),
@@ -721,7 +749,8 @@ def main() -> None:
     sparsity_by_trace = {row["trace_id"]: float(row["sparsity_scale"]) for row in sparsity_rows}
     if len(sparsity_by_trace) != len(sparsity_rows):
         raise RuntimeError("duplicate trace_id in the sigma-adaptive sparsity ledger")
-    evaluation.write_csv(output / "classical_sparsity_scale.csv", sparsity_rows)
+    if sparsity_rows:
+        evaluation.write_csv(output / "classical_sparsity_scale.csv", sparsity_rows)
 
     summary_rows: list[dict[str, Any]] = []
     trace_rows: list[dict[str, Any]] = []
@@ -729,7 +758,7 @@ def main() -> None:
     prediction_rows: list[dict[str, Any]] = []
     extraction_rows: list[dict[str, Any]] = []
     for split, groups in split_groups.items():
-        for method in METHODS:
+        for method in methods:
             all_processed: list[evaluation.ProcessedPrediction] = []
             all_extraction: list[dict[str, Any]] = []
             for regime, records in groups.items():
@@ -819,7 +848,8 @@ def main() -> None:
         "command": sys.argv,
         "requested_arguments": requested_arguments,
         "effective_settings": settings,
-        "methods": list(METHODS),
+        "methods": list(methods),
+        "classical_shape_mode": args.classical_shape_mode,
         "same_input_policy": (
             "each method receives the same in-memory TraceRecord and raw signal array for a trace"
         ),

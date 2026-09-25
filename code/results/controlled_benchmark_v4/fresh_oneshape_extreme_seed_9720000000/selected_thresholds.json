@@ -1,0 +1,21 @@
+{
+  "full_sdo_unroll": {
+    "criterion": "lowest threshold within 0.02 absolute of maximum pooled nominal-validation micro-F1 and with precision >= 0.80; if no near-optimal candidate reaches 0.80 precision, use the lowest threshold within 0.02 of maximum micro-F1",
+    "selection_details": {
+      "eligible_candidate_count": 12,
+      "f1_slack": 0.02,
+      "maximum_validation_f1": 0.9094922737306843,
+      "minimum_precision": 0.8,
+      "precision_floor_fallback_used": false,
+      "selected_validation_f1": 0.8941176470588236,
+      "selected_validation_precision": 0.8571428571428571,
+      "selected_validation_recall": 0.9344262295081968
+    },
+    "selection_regimes": [
+      "nominal"
+    ],
+    "selection_split": "synthetic_validation",
+    "test_statistics_used": false,
+    "threshold": 0.3637855195450915
+  }
+}
